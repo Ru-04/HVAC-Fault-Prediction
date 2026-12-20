@@ -1,0 +1,16 @@
+# Python 3.12.10, Windows 11 x64 (CPU only: TensorFlow has no native Windows GPU support).
+# Versions are those installed and tested with tests/test_environment.py.
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+matplotlib==3.11.2
+seaborn==0.13.2
+# Not 1.10.0: Windows Smart App Control blocked one of its compiled files.
+scikit-learn==1.8.0
+xgboost==3.4.1
+tensorflow==2.22.0
+keras==3.16.0
+shap==0.54.1
+jupyter==1.1.1
+ipykernel==7.4.0
+pytest==9.2.0

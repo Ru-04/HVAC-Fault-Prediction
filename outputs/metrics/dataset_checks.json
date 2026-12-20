@@ -1,0 +1,599 @@
+{
+  "labels_by_split": {
+    "train": {
+      "rows": 31488,
+      "fault_rows": 1080,
+      "fault_percent": 3.43,
+      "scored_rows": 29024,
+      "positive_rows": 10752,
+      "positive_percent": 37.0,
+      "fault_episodes": 8
+    },
+    "val": {
+      "rows": 10464,
+      "fault_rows": 416,
+      "fault_percent": 3.98,
+      "scored_rows": 8591,
+      "positive_rows": 4032,
+      "positive_percent": 46.9,
+      "fault_episodes": 3
+    },
+    "test": {
+      "rows": 10464,
+      "fault_rows": 432,
+      "fault_percent": 4.13,
+      "scored_rows": 8688,
+      "positive_rows": 4032,
+      "positive_percent": 46.4,
+      "fault_episodes": 3
+    }
+  },
+  "quality": {
+    "raw": {
+      "rows": 52216,
+      "duplicate_timestamps": 40,
+      "missing_cells": 1407,
+      "sensors": {
+        "Outdoor_Temp_C": {
+          "min": 0.58,
+          "max": 46.44,
+          "mean": 27.34,
+          "std": 4.44,
+          "missing": 144
+        },
+        "Indoor_Temp_C": {
+          "min": 21.31,
+          "max": 25.6,
+          "mean": 23.7,
+          "std": 0.37,
+          "missing": 144
+        },
+        "Humidity_%": {
+          "min": -999.0,
+          "max": 139.15,
+          "mean": 64.78,
+          "std": 13.45,
+          "missing": 169
+        },
+        "Chiller_Load_%": {
+          "min": -22.28,
+          "max": 134.67,
+          "mean": 61.83,
+          "std": 12.5,
+          "missing": 158
+        },
+        "Supply_Air_Temp_C": {
+          "min": -999.0,
+          "max": 17.0,
+          "mean": 14.47,
+          "std": 12.57,
+          "missing": 178
+        },
+        "Return_Air_Temp_C": {
+          "min": 19.61,
+          "max": 24.04,
+          "mean": 21.85,
+          "std": 0.39,
+          "missing": 140
+        },
+        "Power_kW": {
+          "min": -999.0,
+          "max": 765.81,
+          "mean": 316.86,
+          "std": 77.06,
+          "missing": 173
+        },
+        "COP": {
+          "min": 0.0,
+          "max": 22.0,
+          "mean": 4.97,
+          "std": 0.38,
+          "missing": 147
+        },
+        "Vibration_mm_s": {
+          "min": -1.0,
+          "max": 2.77,
+          "mean": 1.01,
+          "std": 0.25,
+          "missing": 154
+        }
+      }
+    },
+    "clean": {
+      "rows": 52416,
+      "duplicate_timestamps": 0,
+      "gap_rows": 240,
+      "missing_cells_outside_gaps": 0,
+      "sensors": {
+        "Outdoor_Temp_C": {
+          "min": 13.8,
+          "max": 38.4,
+          "mean": 27.34,
+          "std": 4.43,
+          "missing": 240
+        },
+        "Indoor_Temp_C": {
+          "min": 22.5,
+          "max": 25.6,
+          "mean": 23.7,
+          "std": 0.37,
+          "missing": 240
+        },
+        "Humidity_%": {
+          "min": 31.0,
+          "max": 99.0,
+          "mean": 64.84,
+          "std": 10.74,
+          "missing": 240
+        },
+        "Chiller_Load_%": {
+          "min": 27.0,
+          "max": 100.0,
+          "mean": 61.84,
+          "std": 12.48,
+          "missing": 240
+        },
+        "Supply_Air_Temp_C": {
+          "min": 13.3,
+          "max": 17.0,
+          "mean": 14.63,
+          "std": 0.41,
+          "missing": 240
+        },
+        "Return_Air_Temp_C": {
+          "min": 20.6,
+          "max": 23.8,
+          "mean": 21.85,
+          "std": 0.39,
+          "missing": 240
+        },
+        "Power_kW": {
+          "min": 133.0,
+          "max": 588.0,
+          "mean": 316.97,
+          "std": 76.44,
+          "missing": 240
+        },
+        "COP": {
+          "min": 3.3,
+          "max": 6.04,
+          "mean": 4.97,
+          "std": 0.36,
+          "missing": 240
+        },
+        "Vibration_mm_s": {
+          "min": 0.01,
+          "max": 2.77,
+          "mean": 1.01,
+          "std": 0.25,
+          "missing": 240
+        }
+      }
+    }
+  },
+  "cleaning": {
+    "invalid": {
+      "injected": 30,
+      "removed": 30
+    },
+    "outlier": {
+      "injected": 60,
+      "removed": 59,
+      "vibration_outliers_left_in_by_design": 1
+    },
+    "frozen": {
+      "injected": 171,
+      "removed": 130
+    },
+    "good_readings_removed_as_frozen": 18,
+    "good_readings_removed_as_spikes": {
+      "count": 15,
+      "during_disturbance_degradation_or_fault": 15
+    },
+    "imputation_of_missing_cells": {
+      "COP": {
+        "cells": 147,
+        "mean_abs_error": 0.094,
+        "sensor_std": 0.364
+      },
+      "Chiller_Load_%": {
+        "cells": 158,
+        "mean_abs_error": 2.247,
+        "sensor_std": 12.483
+      },
+      "Humidity_%": {
+        "cells": 169,
+        "mean_abs_error": 1.751,
+        "sensor_std": 10.74
+      },
+      "Indoor_Temp_C": {
+        "cells": 144,
+        "mean_abs_error": 0.112,
+        "sensor_std": 0.367
+      },
+      "Outdoor_Temp_C": {
+        "cells": 144,
+        "mean_abs_error": 0.331,
+        "sensor_std": 4.435
+      },
+      "Power_kW": {
+        "cells": 173,
+        "mean_abs_error": 13.994,
+        "sensor_std": 76.435
+      },
+      "Return_Air_Temp_C": {
+        "cells": 140,
+        "mean_abs_error": 0.163,
+        "sensor_std": 0.386
+      },
+      "Supply_Air_Temp_C": {
+        "cells": 178,
+        "mean_abs_error": 0.196,
+        "sensor_std": 0.409
+      },
+      "Vibration_mm_s": {
+        "cells": 154,
+        "mean_abs_error": 0.12,
+        "sensor_std": 0.248
+      }
+    }
+  },
+  "iqr_flag_percent_train": {
+    "healthy": {
+      "Vibration_mm_s": 0.21,
+      "COP": 0.01,
+      "Supply_Air_Temp_C": 0.33,
+      "Power_kW": 0.02
+    },
+    "degradation": {
+      "Vibration_mm_s": 7.11,
+      "COP": 0.39,
+      "Supply_Air_Temp_C": 8.21,
+      "Power_kW": 0.46
+    },
+    "fault": {
+      "Vibration_mm_s": 31.39,
+      "COP": 8.8,
+      "Supply_Air_Temp_C": 27.5,
+      "Power_kW": 3.24
+    }
+  },
+  "fault_progression_train": [
+    {
+      "event": "E01",
+      "type": "mechanical",
+      "Vibration_mm_s before": 1.01,
+      "COP before": 4.81,
+      "Supply_Air_Temp_C before": 14.24,
+      "Indoor_Temp_C before": 23.88,
+      "Chiller_Load_% before": 70.66,
+      "Vibration_mm_s last_3_days": 1.55,
+      "COP last_3_days": 4.33,
+      "Supply_Air_Temp_C last_3_days": 14.44,
+      "Indoor_Temp_C last_3_days": 23.94,
+      "Chiller_Load_% last_3_days": 80.19,
+      "Vibration_mm_s after_repair": 0.81,
+      "COP after_repair": 4.97,
+      "Supply_Air_Temp_C after_repair": 14.29,
+      "Indoor_Temp_C after_repair": 23.84,
+      "Chiller_Load_% after_repair": 69.94
+    },
+    {
+      "event": "E02",
+      "type": "heat_transfer",
+      "Vibration_mm_s before": 0.79,
+      "COP before": 5.03,
+      "Supply_Air_Temp_C before": 14.3,
+      "Indoor_Temp_C before": 23.82,
+      "Chiller_Load_% before": 66.88,
+      "Vibration_mm_s last_3_days": 0.84,
+      "COP last_3_days": 4.41,
+      "Supply_Air_Temp_C last_3_days": 14.7,
+      "Indoor_Temp_C last_3_days": 23.89,
+      "Chiller_Load_% last_3_days": 66.65,
+      "Vibration_mm_s after_repair": 0.95,
+      "COP after_repair": 4.93,
+      "Supply_Air_Temp_C after_repair": 14.37,
+      "Indoor_Temp_C after_repair": 23.78,
+      "Chiller_Load_% after_repair": 64.79
+    },
+    {
+      "event": "E03",
+      "type": "cooling",
+      "Vibration_mm_s before": 1.01,
+      "COP before": 5.12,
+      "Supply_Air_Temp_C before": 14.42,
+      "Indoor_Temp_C before": 23.62,
+      "Chiller_Load_% before": 63.79,
+      "Vibration_mm_s last_3_days": 1.07,
+      "COP last_3_days": 4.78,
+      "Supply_Air_Temp_C last_3_days": 16.05,
+      "Indoor_Temp_C last_3_days": 24.28,
+      "Chiller_Load_% last_3_days": 70.32,
+      "Vibration_mm_s after_repair": 0.91,
+      "COP after_repair": 5.1,
+      "Supply_Air_Temp_C after_repair": 14.55,
+      "Indoor_Temp_C after_repair": 23.62,
+      "Chiller_Load_% after_repair": 59.12
+    },
+    {
+      "event": "E04",
+      "type": "mechanical",
+      "Vibration_mm_s before": 0.9,
+      "COP before": 5.36,
+      "Supply_Air_Temp_C before": 14.62,
+      "Indoor_Temp_C before": 23.49,
+      "Chiller_Load_% before": 55.32,
+      "Vibration_mm_s last_3_days": 1.91,
+      "COP last_3_days": 5.04,
+      "Supply_Air_Temp_C last_3_days": 14.7,
+      "Indoor_Temp_C last_3_days": 23.44,
+      "Chiller_Load_% last_3_days": 57.2,
+      "Vibration_mm_s after_repair": 0.84,
+      "COP after_repair": 5.29,
+      "Supply_Air_Temp_C after_repair": 14.59,
+      "Indoor_Temp_C after_repair": 23.39,
+      "Chiller_Load_% after_repair": 51.58
+    },
+    {
+      "event": "E05",
+      "type": "heat_transfer",
+      "Vibration_mm_s before": 1.1,
+      "COP before": 5.28,
+      "Supply_Air_Temp_C before": 14.59,
+      "Indoor_Temp_C before": 23.39,
+      "Chiller_Load_% before": 52.2,
+      "Vibration_mm_s last_3_days": 0.71,
+      "COP last_3_days": 4.78,
+      "Supply_Air_Temp_C last_3_days": 14.99,
+      "Indoor_Temp_C last_3_days": 23.38,
+      "Chiller_Load_% last_3_days": 53.45,
+      "Vibration_mm_s after_repair": 0.64,
+      "COP after_repair": 5.3,
+      "Supply_Air_Temp_C after_repair": 14.62,
+      "Indoor_Temp_C after_repair": 23.42,
+      "Chiller_Load_% after_repair": 51.56
+    },
+    {
+      "event": "E06",
+      "type": "mechanical",
+      "Vibration_mm_s before": 0.83,
+      "COP before": 5.2,
+      "Supply_Air_Temp_C before": 14.57,
+      "Indoor_Temp_C before": 23.47,
+      "Chiller_Load_% before": 52.33,
+      "Vibration_mm_s last_3_days": 1.58,
+      "COP last_3_days": 4.89,
+      "Supply_Air_Temp_C last_3_days": 14.7,
+      "Indoor_Temp_C last_3_days": 23.36,
+      "Chiller_Load_% last_3_days": 50.23,
+      "Vibration_mm_s after_repair": 0.86,
+      "COP after_repair": 5.26,
+      "Supply_Air_Temp_C after_repair": 14.56,
+      "Indoor_Temp_C after_repair": 23.45,
+      "Chiller_Load_% after_repair": 53.14
+    },
+    {
+      "event": "E07",
+      "type": "cooling",
+      "Vibration_mm_s before": 0.82,
+      "COP before": 5.35,
+      "Supply_Air_Temp_C before": 14.54,
+      "Indoor_Temp_C before": 23.48,
+      "Chiller_Load_% before": 54.8,
+      "Vibration_mm_s last_3_days": 0.99,
+      "COP last_3_days": 4.69,
+      "Supply_Air_Temp_C last_3_days": 15.68,
+      "Indoor_Temp_C last_3_days": 24.26,
+      "Chiller_Load_% last_3_days": 61.95,
+      "Vibration_mm_s after_repair": 0.86,
+      "COP after_repair": 5.49,
+      "Supply_Air_Temp_C after_repair": 14.61,
+      "Indoor_Temp_C after_repair": 23.45,
+      "Chiller_Load_% after_repair": 52.88
+    },
+    {
+      "event": "E08",
+      "type": "heat_transfer",
+      "Vibration_mm_s before": 0.88,
+      "COP before": 5.38,
+      "Supply_Air_Temp_C before": 14.55,
+      "Indoor_Temp_C before": 23.5,
+      "Chiller_Load_% before": 54.13,
+      "Vibration_mm_s last_3_days": 1.06,
+      "COP last_3_days": 4.57,
+      "Supply_Air_Temp_C last_3_days": 14.73,
+      "Indoor_Temp_C last_3_days": 23.65,
+      "Chiller_Load_% last_3_days": 63.72,
+      "Vibration_mm_s after_repair": 0.99,
+      "COP after_repair": 5.2,
+      "Supply_Air_Temp_C after_repair": 14.5,
+      "Indoor_Temp_C after_repair": 23.57,
+      "Chiller_Load_% after_repair": 58.57
+    }
+  ],
+  "single_signal_auc_train": {
+    "Outdoor_Temp_C": {
+      "all_faults": 0.537,
+      "mechanical": 0.546,
+      "heat_transfer": 0.506,
+      "cooling": 0.571
+    },
+    "Indoor_Temp_C": {
+      "all_faults": 0.551,
+      "mechanical": 0.546,
+      "heat_transfer": 0.513,
+      "cooling": 0.753
+    },
+    "Humidity_%": {
+      "all_faults": 0.517,
+      "mechanical": 0.549,
+      "heat_transfer": 0.505,
+      "cooling": 0.505
+    },
+    "Chiller_Load_%": {
+      "all_faults": 0.533,
+      "mechanical": 0.505,
+      "heat_transfer": 0.534,
+      "cooling": 0.571
+    },
+    "Supply_Air_Temp_C": {
+      "all_faults": 0.678,
+      "mechanical": 0.572,
+      "heat_transfer": 0.634,
+      "cooling": 0.904
+    },
+    "Return_Air_Temp_C": {
+      "all_faults": 0.551,
+      "mechanical": 0.54,
+      "heat_transfer": 0.512,
+      "cooling": 0.746
+    },
+    "Power_kW": {
+      "all_faults": 0.509,
+      "mechanical": 0.532,
+      "heat_transfer": 0.567,
+      "cooling": 0.517
+    },
+    "COP": {
+      "all_faults": 0.629,
+      "mechanical": 0.529,
+      "heat_transfer": 0.731,
+      "cooling": 0.624
+    },
+    "Vibration_mm_s": {
+      "all_faults": 0.608,
+      "mechanical": 0.8,
+      "heat_transfer": 0.595,
+      "cooling": 0.625
+    },
+    "Output_per_load": {
+      "all_faults": 0.741,
+      "mechanical": 0.729,
+      "heat_transfer": 0.678,
+      "cooling": 0.854
+    },
+    "Power_per_load": {
+      "all_faults": 0.567,
+      "mechanical": 0.64,
+      "heat_transfer": 0.621,
+      "cooling": 0.74
+    },
+    "Outdoor_Temp_C (24h mean)": {
+      "all_faults": 0.564,
+      "mechanical": 0.586,
+      "heat_transfer": 0.511,
+      "cooling": 0.609
+    },
+    "Indoor_Temp_C (24h mean)": {
+      "all_faults": 0.552,
+      "mechanical": 0.592,
+      "heat_transfer": 0.513,
+      "cooling": 0.829
+    },
+    "Humidity_% (24h mean)": {
+      "all_faults": 0.51,
+      "mechanical": 0.55,
+      "heat_transfer": 0.525,
+      "cooling": 0.502
+    },
+    "Chiller_Load_% (24h mean)": {
+      "all_faults": 0.533,
+      "mechanical": 0.526,
+      "heat_transfer": 0.549,
+      "cooling": 0.597
+    },
+    "Supply_Air_Temp_C (24h mean)": {
+      "all_faults": 0.738,
+      "mechanical": 0.64,
+      "heat_transfer": 0.697,
+      "cooling": 0.947
+    },
+    "Return_Air_Temp_C (24h mean)": {
+      "all_faults": 0.559,
+      "mechanical": 0.58,
+      "heat_transfer": 0.514,
+      "cooling": 0.835
+    },
+    "Power_kW (24h mean)": {
+      "all_faults": 0.504,
+      "mechanical": 0.581,
+      "heat_transfer": 0.602,
+      "cooling": 0.547
+    },
+    "COP (24h mean)": {
+      "all_faults": 0.62,
+      "mechanical": 0.517,
+      "heat_transfer": 0.743,
+      "cooling": 0.642
+    },
+    "Vibration_mm_s (24h mean)": {
+      "all_faults": 0.614,
+      "mechanical": 0.818,
+      "heat_transfer": 0.623,
+      "cooling": 0.665
+    },
+    "Output_per_load (24h mean)": {
+      "all_faults": 0.809,
+      "mechanical": 0.81,
+      "heat_transfer": 0.754,
+      "cooling": 0.888
+    },
+    "Power_per_load (24h mean)": {
+      "all_faults": 0.616,
+      "mechanical": 0.722,
+      "heat_transfer": 0.629,
+      "cooling": 0.824
+    }
+  },
+  "threshold_rules_train": {
+    "vibration 24h mean, high": {
+      "budget_0.5": {
+        "faults": 8,
+        "detected": 4,
+        "early": 3.0,
+        "mean_lead_days": 9.119791666666666,
+        "false_alerts_per_month": 0.46402439024390246
+      },
+      "budget_1.0": {
+        "faults": 8,
+        "detected": 5,
+        "early": 4.0,
+        "mean_lead_days": 10.560416666666665,
+        "false_alerts_per_month": 0.9280487804878049
+      }
+    },
+    "COP 24h mean, low": {
+      "budget_0.5": {
+        "faults": 8,
+        "detected": 7,
+        "early": 3.0,
+        "mean_lead_days": 7.251488095238094,
+        "false_alerts_per_month": 0.46402439024390246
+      },
+      "budget_1.0": {
+        "faults": 8,
+        "detected": 8,
+        "early": 4.0,
+        "mean_lead_days": 7.239583333333333,
+        "false_alerts_per_month": 0.8352439024390244
+      }
+    },
+    "output per load 24h mean, low": {
+      "budget_0.5": {
+        "faults": 8,
+        "detected": 7,
+        "early": 5.0,
+        "mean_lead_days": 9.130952380952381,
+        "false_alerts_per_month": 0.37121951219512195
+      },
+      "budget_1.0": {
+        "faults": 8,
+        "detected": 8,
+        "early": 6.0,
+        "mean_lead_days": 8.799479166666668,
+        "false_alerts_per_month": 0.9280487804878049
+      }
+    }
+  }
+}

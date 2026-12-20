@@ -1,0 +1,9 @@
+# Confidential assignment text: kept out of version history
+*.docx
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# Derived from the raw data, rebuilt by the pipeline
+data/processed/
+data/scenarios/

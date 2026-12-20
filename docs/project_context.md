@@ -1,0 +1,65 @@
+# Project context
+
+A running record of what happened. Scope and done-criteria are in [SCOPE.md](SCOPE.md).
+
+## Current position
+M0 to M2 done. M3 is complete and waiting at Gate G2 ([G2_review.md](G2_review.md)). No features or models yet.
+
+## Decisions
+| Date | Decision | Reason |
+|------|----------|--------|
+| 2026-12-19 | 18 months of data, about 14 faults | 6 months gives too few test events and too high a positive share |
+| 2026-12-19 | Sample rows calibrate the simulator and are not copied | Their 2-hour drift contradicts gradual degradation |
+| 2026-12-20 | Python 3.12.10 (user's change from 3.11) | Available locally; compatibility verified |
+| 2026-12-20 | D4: 0.5 false alerts per month primary, 1 as trade-off; D5: all three models committed | User decision at G1 |
+| 2026-12-20 | scikit-learn 1.8.0 | 1.10.0 was blocked by Windows Smart App Control |
+
+## Completed
+### M0: setup
+- **Built:** `.venv`, `requirements.txt`, folder structure, environment tests.
+- **Verified:** `pytest tests/test_environment.py` gave 4 passed (rolling windows, Random Forest and plotting, XGBoost with early stopping and SHAP additivity, LSTM fit, save and reload). A notebook kernel ran on 3.12.10 (checked with pandas and XGBoost).
+- **Observed:** the first load of TensorFlow after installing was slow, and one Keras test run stalled for 10 minutes and was stopped. Later runs passed. The cause was not established.
+- **Be ready to explain:** why versions are pinned; why a smoke test is more than an import check.
+
+### M1: specification (approved at G1, 2026-12-20)
+- **Built:** [data_generation_spec.md](data_generation_spec.md), [data_generation_prompt.md](data_generation_prompt.md).
+- **Verified by calculation:** the formulas give COP 5.10 and 317 kW for sample row 1 (sample 5.1, 320) and 4.53 and 357 kW for row 8 (sample 4.5, 355). The schedule gives 1,928 fault rows (3.68%) and 37.0%, 44.3%, 40.5% positive in train, validation and test.
+- **Found:** a no-skill notifier every 14 days detects 100% of faults, 50% early, at 1.08 to 1.34 false alerts per month.
+
+### M2: data generation
+- **Built:** `src/generate_data.py`, `config/generation_config.json`, raw CSV and metadata.
+- **Verified:** 8 generation tests passed. 52,216 raw rows, 14 episodes, 3.68% fault rows, same seed reproduces.
+- **Be ready to explain:** why one seed spawns separate streams; why the hidden variable is not a feature.
+
+### M3: cleaning and exploration (awaiting G2)
+- **Built:** `src/preprocessing.py`, `src/dataset_checks.py`, `src/eda.py`, `src/evaluation.py` (label and alert rules only), notebook 01, [data_quality_report.md](data_quality_report.md).
+- **Verified:** 20 tests passed in total; notebook runs top to bottom.
+- **Found:** no training efficiency dip is clear of a fault; a one-ratio rule detects 7 of 8 training faults; supply air alone reaches AUC 0.95 on cooling faults.
+- **Errors caught and corrected:** a cleaning score counted flagged vibration as removed; a figure showed post-repair recovery as an "efficiency dip".
+- **Be ready to explain:** why cleaning is causal; why vibration spikes are kept; why global IQR is rejected.
+
+## Reproduce
+```
+python src/generate_data.py
+python src/preprocessing.py
+python src/dataset_checks.py
+python src/eda.py
+pytest tests
+```
+
+## Known environment issues
+- scikit-learn is held at 1.8.0: Windows Smart App Control blocked a file in 1.10.0. No security setting was changed.
+- One Keras test run stalled for 10 minutes on first use after installation. Later runs passed. Cause unknown.
+
+## Assumptions
+Listed with [A] labels in the specification.
+
+## Limitations
+- Synthetic data only; the same people write the simulator and the models.
+- Three validation and three test faults; eight training faults.
+- TensorFlow runs on CPU only.
+
+## Open questions (Gate G2)
+1. Place temporary dips in fault-free periods and regenerate?
+2. Accept the ratio-rule and supply-air weaknesses with an added baseline and per-type reporting?
+3. Approve M4?

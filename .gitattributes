@@ -1,0 +1,2 @@
+# Keep bytes exactly as written, so data checksums hold on Windows
+* -text
