@@ -1,0 +1,71 @@
+feature,group,calculation,meaning,window,expected_contribution,limitation,tags
+outdoor_temp,sensor,cleaned reading,outdoor air temperature,current,operating state and context for the other features,mostly follows weather and time of day,
+indoor_temp,sensor,cleaned reading,indoor space temperature,current,operating state and context for the other features,mostly follows weather and time of day,
+humidity,sensor,cleaned reading,relative humidity,current,operating state and context for the other features,mostly follows weather and time of day,
+load,sensor,cleaned reading,compressor load as a share of available capacity,current,operating state and context for the other features,mostly follows weather and time of day,load
+supply_temp,sensor,cleaned reading,supply air temperature,current,operating state and context for the other features,mostly follows weather and time of day,
+return_temp,sensor,cleaned reading,return air temperature,current,operating state and context for the other features,mostly follows weather and time of day,
+power,sensor,cleaned reading,electrical power drawn,current,operating state and context for the other features,mostly follows weather and time of day,
+cop,sensor,cleaned reading,efficiency (cooling out / electricity in),current,operating state and context for the other features,mostly follows weather and time of day,
+vibration,sensor,cleaned reading,vibration level of the machine,current,operating state and context for the other features,mostly follows weather and time of day,
+cooling_dt,physical,return_temp - supply_temp,temperature the air gives up across the system,current,falls when less heat is removed,"no airflow sensor, so not a heat balance",
+outdoor_indoor_dt,physical,outdoor_temp - indoor_temp,heat pressure on the building,current,separates hot days from weak cooling,mostly weather,
+power_per_load,physical,power / load,electricity needed per point of load,current,rises with fouling and other efficiency loss,also moves with COP at part load,load
+cooling_output_kw,physical,power x cop,cooling being delivered,current,demand actually met,noise of two sensors multiplies,capacity_ratio
+output_per_load,physical,power x cop / load,"delivered cooling per point of load, close to available capacity here",current,falls when capacity is lost,equals capacity because of how the simulator defines load,capacity_ratio
+cop_dev,residual,"cop - linear expectation from outdoor temp, its square, humidity, hour",efficiency beyond what the weather explains,current,removes normal operating variation so deterioration stands out,linear fit on healthy training rows; unseen conditions look abnormal,
+supply_dev,residual,"supply_temp - linear expectation from outdoor temp, its square, humidity, hour",supply air warmth beyond what the weather explains,current,removes normal operating variation so deterioration stands out,linear fit on healthy training rows; unseen conditions look abnormal,
+indoor_dev,residual,"indoor_temp - linear expectation from outdoor temp, its square, humidity, hour",indoor warmth beyond what the weather explains,current,removes normal operating variation so deterioration stands out,linear fit on healthy training rows; unseen conditions look abnormal,
+vibration_dev,residual,"vibration - linear expectation from outdoor temp, its square, humidity, hour",vibration beyond what the weather explains,current,removes normal operating variation so deterioration stands out,linear fit on healthy training rows; unseen conditions look abnormal,
+cop_load_resid,residual,"cop - linear expectation from outdoor temp, its square, humidity, hour, load, load squared",efficiency beyond what weather and load explain,current,removes normal operating variation so deterioration stands out,linear fit on healthy training rows; unseen conditions look abnormal,load
+power_load_resid,residual,"power - linear expectation from outdoor temp, its square, humidity, hour, load, load squared",power draw beyond what weather and load explain,current,removes normal operating variation so deterioration stands out,linear fit on healthy training rows; unseen conditions look abnormal,load
+hour_sin,calendar,sin(2 pi hour / 24),time of day or week,current,normal daily and weekly pattern,"no date or season feature, to avoid learning the fault schedule",
+hour_cos,calendar,cos(2 pi hour / 24),time of day or week,current,normal daily and weekly pattern,"no date or season feature, to avoid learning the fault schedule",
+is_weekend,calendar,Saturday or Sunday,time of day or week,current,normal daily and weekly pattern,"no date or season feature, to avoid learning the fault schedule",
+suspect_spike,quality,sensors flagged for a sudden jump,how far to trust the readings,current vs previous 2 h,lets a model discount doubtful readings,"data quality is injected at random here, so little signal is expected",
+suspect_frozen,quality,sensors repeating one value for 2 h or more,how far to trust the readings,2 h,lets a model discount doubtful readings,"data quality is injected at random here, so little signal is expected",
+imputed_24h,quality,filled values in the last day,how far to trust the readings,24 h,lets a model discount doubtful readings,"data quality is injected at random here, so little signal is expected",
+vibration_lag_1h,lag,vibration 1h earlier,vibration level of the machine,1h,lets a model compare now with the recent past,"raw lag, so weather and noise remain",
+vibration_lag_6h,lag,vibration 6h earlier,vibration level of the machine,6h,lets a model compare now with the recent past,"raw lag, so weather and noise remain",
+vibration_lag_1d,lag,vibration 1d earlier,vibration level of the machine,1d,lets a model compare now with the recent past,"raw lag, so weather and noise remain",
+cop_lag_1h,lag,cop 1h earlier,efficiency (cooling out / electricity in),1h,lets a model compare now with the recent past,"raw lag, so weather and noise remain",
+cop_lag_6h,lag,cop 6h earlier,efficiency (cooling out / electricity in),6h,lets a model compare now with the recent past,"raw lag, so weather and noise remain",
+cop_lag_1d,lag,cop 1d earlier,efficiency (cooling out / electricity in),1d,lets a model compare now with the recent past,"raw lag, so weather and noise remain",
+supply_temp_lag_1h,lag,supply_temp 1h earlier,supply air temperature,1h,lets a model compare now with the recent past,"raw lag, so weather and noise remain",
+supply_temp_lag_6h,lag,supply_temp 6h earlier,supply air temperature,6h,lets a model compare now with the recent past,"raw lag, so weather and noise remain",
+supply_temp_lag_1d,lag,supply_temp 1d earlier,supply air temperature,1d,lets a model compare now with the recent past,"raw lag, so weather and noise remain",
+vibration_mean_24h,rolling,"mean of vibration, last 24 h",vibration level of the machine,24 h,removes the daily cycle and most noise,reacts about half a day late,
+cop_dev_mean_24h,rolling,"mean of cop_dev, last 24 h",efficiency beyond what the weather explains,24 h,removes the daily cycle and most noise,reacts about half a day late,
+supply_dev_mean_24h,rolling,"mean of supply_dev, last 24 h",supply air warmth beyond what the weather explains,24 h,removes the daily cycle and most noise,reacts about half a day late,
+indoor_dev_mean_24h,rolling,"mean of indoor_dev, last 24 h",indoor warmth beyond what the weather explains,24 h,removes the daily cycle and most noise,reacts about half a day late,
+power_per_load_mean_24h,rolling,"mean of power_per_load, last 24 h",electricity needed per point of load,24 h,removes the daily cycle and most noise,reacts about half a day late,load
+output_per_load_mean_24h,rolling,"mean of output_per_load, last 24 h","delivered cooling per point of load, close to available capacity here",24 h,removes the daily cycle and most noise,reacts about half a day late,capacity_ratio
+cooling_dt_mean_24h,rolling,"mean of cooling_dt, last 24 h",temperature the air gives up across the system,24 h,removes the daily cycle and most noise,reacts about half a day late,
+vibration_std_24h,rolling,"standard deviation of vibration, last 24 h",variability of vibration level of the machine,24 h,erratic behaviour can precede a mechanical fault,also rises during harmless disturbances,
+cop_dev_std_24h,rolling,"standard deviation of cop_dev, last 24 h",variability of efficiency beyond what the weather explains,24 h,erratic behaviour can precede a mechanical fault,also rises during harmless disturbances,
+vibration_mean_7d,rolling,"mean of vibration, last 7 days",vibration level of the machine,7 d,sustained level; short dips are diluted,"slow to react, and keeps a repaired fault for a week",
+cop_dev_mean_7d,rolling,"mean of cop_dev, last 7 days",efficiency beyond what the weather explains,7 d,sustained level; short dips are diluted,"slow to react, and keeps a repaired fault for a week",
+supply_dev_mean_7d,rolling,"mean of supply_dev, last 7 days",supply air warmth beyond what the weather explains,7 d,sustained level; short dips are diluted,"slow to react, and keeps a repaired fault for a week",
+power_per_load_mean_7d,rolling,"mean of power_per_load, last 7 days",electricity needed per point of load,7 d,sustained level; short dips are diluted,"slow to react, and keeps a repaired fault for a week",load
+output_per_load_mean_7d,rolling,"mean of output_per_load, last 7 days","delivered cooling per point of load, close to available capacity here",7 d,sustained level; short dips are diluted,"slow to react, and keeps a repaired fault for a week",capacity_ratio
+vibration_change_3d,change,24 h mean now minus 24 h mean 3 days earlier,rate of change of vibration level of the machine,4 d,deterioration shows as a persistent one-way change,"a step (set point, dip) also looks like change",
+vibration_change_7d,change,24 h mean now minus 24 h mean 7 days earlier,rate of change of vibration level of the machine,8 d,deterioration shows as a persistent one-way change,"a step (set point, dip) also looks like change",
+cop_dev_change_3d,change,24 h mean now minus 24 h mean 3 days earlier,rate of change of efficiency beyond what the weather explains,4 d,deterioration shows as a persistent one-way change,"a step (set point, dip) also looks like change",
+cop_dev_change_7d,change,24 h mean now minus 24 h mean 7 days earlier,rate of change of efficiency beyond what the weather explains,8 d,deterioration shows as a persistent one-way change,"a step (set point, dip) also looks like change",
+supply_dev_change_3d,change,24 h mean now minus 24 h mean 3 days earlier,rate of change of supply air warmth beyond what the weather explains,4 d,deterioration shows as a persistent one-way change,"a step (set point, dip) also looks like change",
+supply_dev_change_7d,change,24 h mean now minus 24 h mean 7 days earlier,rate of change of supply air warmth beyond what the weather explains,8 d,deterioration shows as a persistent one-way change,"a step (set point, dip) also looks like change",
+output_per_load_change_3d,change,24 h mean now minus 24 h mean 3 days earlier,"rate of change of delivered cooling per point of load, close to available capacity here",4 d,deterioration shows as a persistent one-way change,"a step (set point, dip) also looks like change",capacity_ratio
+output_per_load_change_7d,change,24 h mean now minus 24 h mean 7 days earlier,"rate of change of delivered cooling per point of load, close to available capacity here",8 d,deterioration shows as a persistent one-way change,"a step (set point, dip) also looks like change",capacity_ratio
+vibration_slope_3d,trend,least-squares slope of vibration per day,trend of vibration level of the machine,3 d,gradual degradation gives a steady slope,a single step inside the window also gives a slope,
+vibration_slope_7d,trend,least-squares slope of vibration per day,trend of vibration level of the machine,7 d,gradual degradation gives a steady slope,a single step inside the window also gives a slope,
+cop_dev_slope_3d,trend,least-squares slope of cop_dev per day,trend of efficiency beyond what the weather explains,3 d,gradual degradation gives a steady slope,a single step inside the window also gives a slope,
+cop_dev_slope_7d,trend,least-squares slope of cop_dev per day,trend of efficiency beyond what the weather explains,7 d,gradual degradation gives a steady slope,a single step inside the window also gives a slope,
+supply_dev_slope_3d,trend,least-squares slope of supply_dev per day,trend of supply air warmth beyond what the weather explains,3 d,gradual degradation gives a steady slope,a single step inside the window also gives a slope,
+supply_dev_slope_7d,trend,least-squares slope of supply_dev per day,trend of supply air warmth beyond what the weather explains,7 d,gradual degradation gives a steady slope,a single step inside the window also gives a slope,
+vibration_24h_minus_7d,short_long,24 h mean minus 7 day mean,recent departure in vibration level of the machine,7 d,picks up acceleration,returns to zero if the change stops,
+cop_dev_24h_minus_7d,short_long,24 h mean minus 7 day mean,recent departure in efficiency beyond what the weather explains,7 d,picks up acceleration,returns to zero if the change stops,
+supply_dev_24h_minus_7d,short_long,24 h mean minus 7 day mean,recent departure in supply air warmth beyond what the weather explains,7 d,picks up acceleration,returns to zero if the change stops,
+vibration_high_share_3d,sustained,share of the last 3 days with vibration_dev beyond the healthy 95th percentile,how long abnormality has lasted,3 d,separates a spike from a lasting problem,the limit comes from one year of healthy data,
+cop_low_share_3d,sustained,share of the last 3 days with cop_dev beyond the healthy 95th percentile,how long abnormality has lasted,3 d,separates a spike from a lasting problem,the limit comes from one year of healthy data,
+supply_high_share_3d,sustained,share of the last 3 days with supply_dev beyond the healthy 95th percentile,how long abnormality has lasted,3 d,separates a spike from a lasting problem,the limit comes from one year of healthy data,
+vibration_std_ratio,short_long,24 h std of vibration / 7 day std,change in variability,7 d,vibration becomes erratic as parts wear,noisy when the weekly spread is small,

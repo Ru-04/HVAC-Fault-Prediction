@@ -53,12 +53,21 @@ M0 to M2 done. M3 has been corrected after the first G2 review and is waiting at
 - **Errors caught and corrected:** a check crashed on missing values; the overlap figure and its numbers selected different rows; two new tests assumed a flag-only band and a harmless load step that the cleaner does not have.
 - **Be ready to explain:** why v2 is harder; why the capacity ratio is so informative here; what the 0.95 did and did not mean; why 33 to 7 is optimistic.
 
+### M4: features, target and split
+- **Built:** `src/features.py` (70 causal features and `docs/feature_dictionary.md`), `src/dataset.py` (label, purge, unknown outcomes), notebook 02.
+- **Decisions:** expected-reading regressions fitted on healthy training rows only; no date or season features; onsets come from the observed `Fault` column, not simulator metadata; first 7 days are warm-up; an outcome is unknown if a gap of 12 h or more lies in the next 14 days **[assumption: shorter gaps cannot hide a whole episode]**.
+- **Effect on scored rows:** train 29,024 to 28,352 (warm-up), validation 8,591 to 8,456 (48 h gap), test unchanged at 8,688.
+- **Ablation sets:** all 70, no capacity ratios 64, no load-derived 58. A test confirms no feature in the last set reacts to the load reading. Vibration and supply air temperature still carry weak load information.
+- **Verified:** 8 feature and target tests passed (future readings never change past features; training-only fitting; no dependence on `Fault`; labels match the event schedule; purge).
+- **Be ready to explain:** why purge 14 days; why unknown is not 0; why residual features; why raw weather columns are a risk.
+
 ## Reproduce
 ```
 python src/generate_data.py
 python src/generate_data.py --config config/generation_config_v1.json
 python src/preprocessing.py
 python src/dataset_checks.py
+python src/features.py
 python src/eda.py
 python src/version_compare.py
 python src/cleaning_audit.py --label after

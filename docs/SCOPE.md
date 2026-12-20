@@ -101,8 +101,8 @@ Models are not required to beat them; the comparison is reported as measured.
 | M1 Data specification | 1 | **G1** | Done |
 | M2 Data generation | 2 | | Done |
 | M3 Cleaning and EDA | 3 | **G2** | Done (G2 approved) |
-| M4 Features, target, split | 4, 5 | | In progress |
-| M5 Modeling | 6 | **G3** | Not started |
+| M4 Features, target, split | 4, 5 | | Done |
+| M5 Modeling | 6 | **G3** | In progress |
 | M6 Evaluation and interpretability | 7 | | Not started |
 | M7 Robustness test | 8 | | Not started |
 | M8 Report and delivery | | | Not started |
@@ -165,14 +165,14 @@ Status values: Not started, In progress, Awaiting approval, Done.
 **Be ready to answer:** Why this fill method? How did you tell a sensor error from a real fault signal?
 
 ### M4: Features, target and split
-- [ ] [M] `src/features.py`: physical, lag, rolling, rate of change, calendar
-- [ ] [S] Trend slopes, short/long ratios, abnormality duration, variability change; 40 to 70 features in total
-- [ ] [C] Residuals from a normal-operation baseline fitted on training data
-- [ ] [M] Feature groups tagged for the ablation in M6 (capacity ratios; load and its derivatives)
-- [ ] [M] Feature table with formula, meaning, expected value, limitation
-- [ ] [M] Target and split per section 4
-- [ ] [M] Tests: changing future values leaves past features unchanged; split order; label windows; no metadata columns
-- [ ] [M] `notebooks/02_feature_engineering.ipynb`
+- [x] [M] `src/features.py`: physical, lag, rolling, rate of change, calendar
+- [x] [S] Trend slopes, short/long ratios, abnormality duration, variability change; 40 to 70 features in total
+- [x] [C] Residuals from a normal-operation baseline fitted on training data
+- [x] [M] Feature groups tagged for the ablation in M6 (capacity ratios; load and its derivatives)
+- [x] [M] Feature table with formula, meaning, expected value, limitation
+- [x] [M] Target and split per section 4
+- [x] [M] Tests: changing future values leaves past features unchanged; split order; label windows; no metadata columns
+- [x] [M] `notebooks/02_feature_engineering.ipynb`
 
 **Done when:** leakage tests pass and event counts per split are recorded.
 **Be ready to answer:** Why 14 days? Why purge? Why is the positive share so different from the `Fault` share?
