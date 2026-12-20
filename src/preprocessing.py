@@ -12,6 +12,8 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
+from generate_data import data_paths, load_config
+
 ROOT = Path(__file__).resolve().parents[1]
 SENSORS = [
     "Outdoor_Temp_C", "Indoor_Temp_C", "Humidity_%", "Chiller_Load_%", "Supply_Air_Temp_C",
@@ -25,14 +27,19 @@ LIMITS = {
     "Chiller_Load_%": (0, 100), "Supply_Air_Temp_C": (0, 35), "Return_Air_Temp_C": (5, 40),
     "Power_kW": (1, 1500), "COP": (0.5, 12), "Vibration_mm_s": (0, 20),
 }
-FROZEN_RUN = 8                    # identical readings (2 h) before a sensor is called frozen
+# Two tiers: a suspicious reading gets an indicator; only strong evidence removes it.
+FROZEN_FLAG_RUN = 8               # identical readings (2 h) before a sensor is flagged
+FALSE_RUNS_ALLOWED = 0.1          # expected natural runs long enough to be removed, per sensor
+SATURATION = {"Chiller_Load_%": 100, "Humidity_%": 100}   # a flat line here is real
 SPIKE_WINDOW = 8                  # previous 2 h
-SPIKE_THRESHOLD = 8               # robust standard deviations
-FLAG_ONLY = ["Vibration_mm_s"]    # short vibration bursts can be real, so they are kept
+SPIKE_THRESHOLD = 8               # robust standard deviations: flag
+SPIKE_REMOVE_MARGIN = 2.0         # times the 99.9th percentile of training jumps: remove
+FLAG_ONLY = ["Vibration_mm_s"]    # short vibration bursts can be real, so they are never removed
 FFILL_LIMIT = 4                   # carry a value forward for at most 1 h
 
 
-def load_raw(path=ROOT / "data" / "raw" / "hvac_raw.csv"):
+def load_raw(path=None):
+    path = path or data_paths(load_config()["data_version"])[0]
     raw = pd.read_csv(path, parse_dates=["Timestamp"])
     raw[SENSORS + ["Fault"]] = raw[SENSORS + ["Fault"]].apply(pd.to_numeric, errors="coerce")
     return raw
@@ -55,14 +62,22 @@ def invalid_mask(data):
     return mask
 
 
-def frozen_mask(data):
-    """True from the FROZEN_RUN-th identical reading onwards (earlier ones cannot be known yet)."""
-    mask = pd.DataFrame(False, index=data.index, columns=SENSORS)
+def run_length(value):
+    """How many identical readings in a row end at this one (causal)."""
+    run = value.ne(value.shift()).cumsum()
+    return (value.groupby(run).cumcount() + 1).where(value.notna(), 0)
+
+
+def frozen_masks(data, remove_run):
+    """(flagged, removable). Earlier readings of a run cannot be known to be frozen yet."""
+    flagged = pd.DataFrame(False, index=data.index, columns=SENSORS)
+    removable = flagged.copy()
     for sensor in SENSORS:
-        value = data[sensor]
-        run = value.ne(value.shift()).cumsum()
-        mask[sensor] = (value.groupby(run).cumcount() + 1 >= FROZEN_RUN) & value.notna()
-    return mask
+        length = run_length(data[sensor])
+        saturated = data[sensor] == SATURATION.get(sensor, np.nan)
+        flagged[sensor] = (length >= FROZEN_FLAG_RUN) & ~saturated
+        removable[sensor] = (length >= remove_run[sensor]) & ~saturated
+    return flagged, removable
 
 
 def spike_residual(data):
@@ -72,13 +87,27 @@ def spike_residual(data):
 
 
 def fit_params(data, train_end=TRAIN_END):
-    """Learn the spike scale and the historical medians from training rows only."""
+    """Learn run lengths, spike thresholds and historical medians from training rows only."""
     train = data[data.index < train_end]
+
+    # A sensor that often repeats naturally needs a longer run before it is called frozen:
+    # choose N so that (repeat probability)^(N-1) x rows stays below FALSE_RUNS_ALLOWED.
+    remove_run = {}
+    for sensor in SENSORS:
+        value = train[sensor]
+        both = value.notna() & value.shift().notna()
+        repeat = float(np.clip((value == value.shift())[both].mean(), 1e-6, 0.99))
+        needed = int(np.ceil(np.log(FALSE_RUNS_ALLOWED / len(train)) / np.log(repeat))) + 1
+        remove_run[sensor] = max(FROZEN_FLAG_RUN, needed)
+
     residual = spike_residual(data).loc[train.index]
     scale = (residual - residual.median()).abs().median() * 1.4826
+    flag_at = SPIKE_THRESHOLD * scale
+    remove_at = np.maximum(flag_at, SPIKE_REMOVE_MARGIN * residual.abs().quantile(0.999))
     medians = train[SENSORS].groupby([train.index.month, train.index.hour]).median()
     hourly = train[SENSORS].groupby(train.index.hour).median()
-    return {"spike_scale": scale.to_dict(), "month_hour_median": medians, "hour_median": hourly}
+    return {"frozen_remove_run": remove_run, "spike_flag_at": flag_at.to_dict(),
+            "spike_remove_at": remove_at.to_dict(), "month_hour_median": medians, "hour_median": hourly}
 
 
 def clean(raw, params=None):
@@ -87,15 +116,16 @@ def clean(raw, params=None):
 
     invalid = invalid_mask(data)
     data[SENSORS] = data[SENSORS].mask(invalid)
-    frozen = frozen_mask(data)
-    data[SENSORS] = data[SENSORS].mask(frozen)
-
     params = params or fit_params(data)
-    threshold = SPIKE_THRESHOLD * pd.Series(params["spike_scale"])
-    spike = spike_residual(data).abs() > threshold
-    replace = spike.copy()
-    replace[FLAG_ONLY] = False
-    data[SENSORS] = data[SENSORS].mask(replace)
+
+    frozen, frozen_out = frozen_masks(data, params["frozen_remove_run"])
+    data[SENSORS] = data[SENSORS].mask(frozen_out)
+
+    jump = spike_residual(data).abs()
+    spike = jump > pd.Series(params["spike_flag_at"])
+    spike_out = jump > pd.Series(params["spike_remove_at"])
+    spike_out[FLAG_ONLY] = False
+    data[SENSORS] = data[SENSORS].mask(spike_out)
 
     # Imputation: short carry-forward, then the training median for that month and hour.
     # Rows lost in a timestamp gap are left empty rather than invented.
@@ -109,11 +139,18 @@ def clean(raw, params=None):
 
     data["Fault"] = data["Fault"].astype("Int64")
     data["is_gap"] = is_gap
+    # Indicators a model may use: they depend only on current and earlier readings.
+    data["n_suspect_spike"] = spike.sum(axis=1)
+    data["n_suspect_frozen"] = frozen.sum(axis=1)
+    data["n_imputed"] = missing.sum(axis=1)
 
     flags = []
-    for name, mask in [("invalid", invalid), ("frozen", frozen), ("spike", spike), ("imputed", missing)]:
+    for name, mask, removed in [("invalid", invalid, invalid), ("frozen", frozen | frozen_out, frozen_out),
+                                ("spike", spike | spike_out, spike_out), ("imputed", missing, missing)]:
         hits = mask.stack()
-        flags.append(pd.DataFrame(hits[hits].index.tolist(), columns=["Timestamp", "column"]).assign(flag=name))
+        cells = hits[hits].index
+        action = np.where(removed.stack().loc[cells], "filled" if name == "imputed" else "removed", "kept")
+        flags.append(pd.DataFrame(cells.tolist(), columns=["Timestamp", "column"]).assign(flag=name, action=action))
     return data, pd.concat(flags, ignore_index=True), params
 
 
@@ -123,11 +160,13 @@ def main():
     data, flags, params = clean(load_raw())
     data.to_csv(out / "hvac_clean.csv", date_format="%Y-%m-%d %H:%M", lineterminator="\n")
     flags.to_csv(out / "quality_flags.csv", index=False, date_format="%Y-%m-%d %H:%M", lineterminator="\n")
-    saved = {"fitted_on": f"rows before {TRAIN_END}", "spike_scale": params["spike_scale"],
-             "frozen_run": FROZEN_RUN, "spike_threshold": SPIKE_THRESHOLD, "ffill_limit": FFILL_LIMIT}
+    saved = {"fitted_on": f"rows before {TRAIN_END}", "ffill_limit": FFILL_LIMIT,
+             **{k: params[k] for k in ["frozen_remove_run", "spike_flag_at", "spike_remove_at"]}}
     (out / "cleaning_params.json").write_text(json.dumps(saved, indent=2))
     print(f"rows {len(data)}, gap rows {int(data['is_gap'].sum())}")
-    print(flags["flag"].value_counts().to_string())
+    print(flags.groupby(["flag", "action"]).size().to_string())
+    print("frozen run needed to remove:", params["frozen_remove_run"])
+    print("spike removal thresholds:", {k: round(v, 2) for k, v in params["spike_remove_at"].items()})
 
 
 if __name__ == "__main__":

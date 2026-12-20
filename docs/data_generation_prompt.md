@@ -32,3 +32,13 @@ These replace the six-month period, the 17,376 rows and the 8 episodes above.
 
 > Confirm: formulas distinguish physical relationships from assumptions; demand, capacity, delivered cooling, COP and power stay consistent; load behaviour when demand exceeds capacity is defined; faults vary in duration, severity, affected sensors and recovery; temporary non-fault abnormalities overlap genuine degradation; progression differs between episodes; no single sensor threshold identifies all upcoming faults; onsets and split boundaries support 14-day prediction and lead-time evaluation; report actual positive prevalence; keep hidden metadata out of model input; fault durations and 1 to 5% prevalence are reasonable; the test period is not explored. Implement the generator with seed 42 and produce one continuous CSV with all five scenarios, an immutable raw file, configuration, fault metadata and corruption log.
 
+
+## Corrective requirements after the first G2 review (2026-12-20)
+
+> Approve regenerating the dataset with temporary efficiency and capacity dips occurring in fault-free periods, including periods outside the 14-day future-fault window. Vary their intensity, duration, affected sensors and recovery patterns. Preserve the current raw dataset as a previous version. Do not overwrite it. Record all generation changes and create a reproducible updated dataset.
+
+On cooling separability the review asked for realistic variations only where justified:
+
+> Do not deliberately make the dataset harder by introducing unreasonable physical behaviour.
+
+The assistant added supply set-point changes in response. These produced data version v2 (specification section 16).

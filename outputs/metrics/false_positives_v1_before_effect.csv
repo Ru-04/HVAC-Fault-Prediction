@@ -1,0 +1,10 @@
+,max_24h_mean_difference,as_share_of_sensor_std
+Outdoor_Temp_C,0.01,0.002
+Indoor_Temp_C,0.03,0.082
+Humidity_%,0.208,0.019
+Chiller_Load_%,0.938,0.075
+Supply_Air_Temp_C,0.004,0.01
+Return_Air_Temp_C,0.053,0.138
+Power_kW,4.568,0.06
+COP,0.053,0.147
+Vibration_mm_s,0.003,0.01

@@ -2,7 +2,7 @@
 
 One continuous series for one simulated chiller. Every number is in config/generation_config.json.
 
-    python src/generate_data.py                 # writes data/raw and data/metadata
+    python src/generate_data.py                 # writes data/raw/<version> and data/metadata/<version>
     python src/generate_data.py --seed 7 --out some_folder
 """
 
@@ -172,7 +172,8 @@ def random_start(rng, i, length, ranges, n):
 def temporary_abnormalities(index, config, rng, episodes):
     """Disturbances that change sensor readings without leading to a fault."""
     n, ranges, spec = len(index), split_ranges(index, config), config["disturbances"]
-    extra = {name: np.zeros(n) for name in ["heat_c", "occupancy", "demand", "vibration", "efficiency_loss", "capacity_loss"]}
+    extra = {name: np.zeros(n) for name in ["heat_c", "occupancy", "demand", "vibration", "efficiency_loss",
+                                            "capacity_loss", "supply_temp", "indoor_temp"]}
     bias = {sensor: np.zeros(n) for sensor in config["sensor_bias_size"]}
     records = []
 
@@ -182,6 +183,8 @@ def temporary_abnormalities(index, config, rng, episodes):
     targets = {"heatwave": "heat_c", "high_occupancy": "occupancy", "sudden_demand": "demand",
                "vibration_spike": "vibration", "efficiency_dip": "efficiency_loss", "capacity_dip": "capacity_loss"}
     for kind, target in targets.items():
+        if "placement" in spec[kind]:
+            continue          # sustained dips are placed below, away from real faults
         for i in range(spec[kind]["count"]):
             length = steps(uniform(rng, spec[kind]["hours"]))
             start = random_start(rng, i, length, ranges, n)
@@ -234,7 +237,89 @@ def temporary_abnormalities(index, config, rng, episodes):
         free[max(0, start - margin) : start + total + margin] = False
         record("false_precursor", start, start + total, peak, fault_type)
 
+    records += sustained_dips(index, config, rng, episodes, extra, ranges)
+    records += setpoint_changes(index, config, rng, extra, ranges)
     return extra, bias, precursor, precursor_d, records
+
+
+def fault_free_mask(index, episodes, keep_out_of_warning_window):
+    """Rows clear of every degradation-to-recovery period (and optionally the 14 days before onset)."""
+    free = np.ones(len(index), dtype=bool)
+    for episode in episodes:
+        first = episode["degradation_start"]
+        if keep_out_of_warning_window:
+            first = min(first, episode["onset"] - pd.Timedelta(days=14))
+        low = max(0, index.searchsorted(first) - STEPS_PER_DAY)
+        free[low : index.searchsorted(episode["recovery_end"]) + STEPS_PER_DAY] = False
+    return free
+
+
+def dip_shape(length, rise, recovery):
+    """Gradual or sudden onset, then a step, linear or exponential recovery."""
+    shape = np.ones(length)
+    shape[:rise] = np.arange(1, rise + 1) / rise
+    fall = max(1, int(0.3 * length))
+    x = np.arange(1, fall + 1) / fall
+    if recovery == "linear":
+        shape[-fall:] *= 1 - x
+    elif recovery == "exponential":
+        shape[-fall:] *= np.exp(-3 * x)
+    return shape
+
+
+def sustained_dips(index, config, rng, episodes, extra, ranges):
+    """Temporary efficiency and capacity losses that never coincide with a real fault episode.
+
+    The first of each kind in every split also stays outside the 14-day warning window, so each
+    split has harmless dips carrying the label 0.
+    """
+    records, used = [], np.zeros(len(index), dtype=bool)
+    for kind in ["efficiency_dip", "capacity_dip"]:
+        spec = config["disturbances"][kind]
+        if "placement" not in spec:
+            continue
+        for i in range(spec["count"]):
+            length = steps(uniform(rng, spec["hours"]))
+            low, high = ranges[i] if i < len(ranges) else (0, len(index))
+            free = fault_free_mask(index, episodes, keep_out_of_warning_window=i < len(ranges)) & ~used
+            blocked = np.concatenate([[0], np.cumsum(~free)])
+            candidates = np.flatnonzero((blocked[length:] - blocked[:-length]) == 0)
+            candidates = candidates[(candidates >= low) & (candidates + length <= high)]
+            if not len(candidates):
+                raise ValueError(f"No fault-free window for {kind} {i + 1}")
+            start = int(rng.choice(candidates))
+            used[max(0, start - STEPS_PER_DAY) : start + length + STEPS_PER_DAY] = True
+
+            size = uniform(rng, spec["size"])
+            rise = min(length // 2, steps(uniform(rng, spec["rise_hours"])))
+            recovery = str(rng.choice(spec["recovery"]))
+            shape = dip_shape(length, rise, recovery)
+            extra[spec["effect"]][start : start + length] += size * shape
+            side = {name: uniform(rng, bounds) for name, bounds in spec["side_effects"].items()}
+            for name, value in side.items():
+                extra[name][start : start + length] += value * shape
+            records.append({"kind": kind, "start": index[start], "end": index[start + length - 1],
+                            "size": round(size, 3), "sensor": "", "rise_hours": rise / STEPS_PER_HOUR,
+                            "recovery": recovery, **{f"side_{k}": round(v, 3) for k, v in side.items()}})
+    return records
+
+
+def setpoint_changes(index, config, rng, extra, ranges):
+    """Operators raise or lower the supply set point for days: normal practice, not a fault."""
+    spec = config["disturbances"].get("setpoint_change")
+    if spec is None:
+        return []
+    records, n = [], len(index)
+    for i in range(spec["count"]):
+        length = steps(uniform(rng, spec["hours"]))
+        start = random_start(rng, i, length, ranges, n)
+        offset = uniform(rng, spec["size"]) * float(rng.choice([-1, 1]))
+        shape = trapezoid(length, steps(uniform(rng, spec["ramp_hours"])))
+        extra["supply_temp"][start : start + length] += offset * shape
+        extra["efficiency_loss"][start : start + length] -= offset * spec["efficiency_per_degree"] * shape
+        records.append({"kind": "setpoint_change", "start": index[start], "end": index[start + length - 1],
+                        "size": round(offset, 3), "sensor": "Supply_Air_Temp_C"})
+    return records
 
 
 # ---------------------------------------------------------------- normal operation
@@ -289,9 +374,9 @@ def normal_operation(outdoor, humidity, occupancy, effects, extra, config, rng):
            * (1 - effects["efficiency_loss"] - extra["efficiency_loss"]))
     power = cooling_kw / cop
 
-    supply = c["supply_setpoint_c"] - 2.0 * (demand - 0.62) + 6 * unmet + effects["supply_temp"]
+    supply = c["supply_setpoint_c"] - 2.0 * (demand - 0.62) + 6 * unmet + effects["supply_temp"] + extra["supply_temp"]
     indoor = trailing_average(c["indoor_base_c"] + 0.06 * (outdoor_lag - 28) + 0.6 * (occupancy - 0.5)
-                              + 8 * unmet + effects["indoor_temp"], 1)
+                              + 8 * unmet + effects["indoor_temp"] + extra["indoor_temp"], 1)
 
     v = c["vibration"]
     vibration = (v["base"] + v["per_part_load"] * load + daily_ar1(rng, n, 0.85, v["drift_sigma"]) + effects["vibration"]
@@ -451,16 +536,24 @@ def generate(config, seed=None):
     }
 
 
+def data_paths(version, out=ROOT / "data"):
+    """Where one data version lives. Each version has its own folder and is never overwritten."""
+    return Path(out) / "raw" / version / "hvac_raw.csv", Path(out) / "metadata" / version
+
+
 def save(tables, config, seed, out):
-    raw_dir, meta_dir = out / "raw", out / "metadata"
-    raw_dir.mkdir(parents=True, exist_ok=True)
+    version = config["data_version"]
+    raw_path, meta_dir = data_paths(version, out)
+    raw_path.parent.mkdir(parents=True, exist_ok=True)
     meta_dir.mkdir(parents=True, exist_ok=True)
-    raw_path = raw_dir / "hvac_raw.csv"
-    tables["raw"].to_csv(raw_path, index=False, date_format="%Y-%m-%d %H:%M", lineterminator="\n")
+    content = tables["raw"].to_csv(index=False, date_format="%Y-%m-%d %H:%M", lineterminator="\n").encode()
+    if raw_path.exists() and raw_path.read_bytes() != content:
+        raise SystemExit(f"{raw_path} already holds different data. Raise data_version in the config instead.")
+    raw_path.write_bytes(content)
     for name in ["fault_events", "disturbances", "row_scenarios", "corruption_log"]:
         tables[name].to_csv(meta_dir / f"{name}.csv", index=False, lineterminator="\n")
-    summary = {"seed": seed, "raw_rows": len(tables["raw"]), "rows_before_corruption": len(tables["clean_truth"]),
-               "raw_sha256": hashlib.sha256(raw_path.read_bytes()).hexdigest()}
+    summary = {"data_version": version, "seed": seed, "raw_rows": len(tables["raw"]),
+               "rows_before_corruption": len(tables["clean_truth"]), "raw_sha256": hashlib.sha256(content).hexdigest()}
     (meta_dir / "generation_summary.json").write_text(json.dumps(summary, indent=2))
     return summary
 

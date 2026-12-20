@@ -1,4 +1,5 @@
 {
+  "data_version": "v2",
   "period": {"start": "2026-01-01 00:00", "end": "2027-06-30 23:45", "freq": "15min"},
   "seed": 42,
   "splits": {
@@ -58,8 +59,9 @@
     "sudden_demand": {"count": 15, "hours": [1, 4], "size": [0.10, 0.20]},
     "vibration_spike": {"count": 60, "hours": [0.25, 2], "size": [0.5, 1.5]},
     "sensor_bias": {"count": 10, "hours": [2, 12]},
-    "efficiency_dip": {"count": 8, "hours": [24, 120], "size": [0.05, 0.12]},
-    "capacity_dip": {"count": 8, "hours": [24, 96], "size": [0.05, 0.12]},
+    "efficiency_dip": {"count": 8, "hours": [24, 144], "size": [0.04, 0.14], "placement": "fault_free", "effect": "efficiency_loss", "rise_hours": [1, 36], "recovery": ["step", "linear", "exponential"], "side_effects": {"supply_temp": [0.0, 0.5], "vibration": [0.0, 0.15]}},
+    "capacity_dip": {"count": 8, "hours": [24, 120], "size": [0.05, 0.15], "placement": "fault_free", "effect": "capacity_loss", "rise_hours": [1, 36], "recovery": ["step", "linear", "exponential"], "side_effects": {"supply_temp": [0.2, 1.0], "indoor_temp": [0.0, 0.5], "efficiency_loss": [0.0, 0.04]}},
+    "setpoint_change": {"count": 14, "hours": [48, 336], "size": [0.3, 1.0], "ramp_hours": [0.5, 4], "efficiency_per_degree": 0.02},
     "false_precursor": {"count": 6, "days": [5, 15], "size": [0.3, 0.6]}
   },
   "sensor_bias_size": {"Outdoor_Temp_C": [1.0, 2.0], "Indoor_Temp_C": [0.7, 1.5], "Supply_Air_Temp_C": [0.7, 1.5], "Return_Air_Temp_C": [0.7, 1.5], "Power_kW": [20, 40], "Vibration_mm_s": [0.2, 0.5]},

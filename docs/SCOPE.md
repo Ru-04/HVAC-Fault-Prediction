@@ -1,6 +1,6 @@
 # HVAC Chiller Fault Prediction: Scope and Milestones
 
-**Version:** 1.1 (approved)
+**Version:** 1.2 (1.1 approved; 1.2 records the G2 corrective actions)
 **Last updated:** 2026-12-20
 
 ## 0. How to use this document
@@ -84,7 +84,14 @@ The load definition, climate and meaning of `Fault = 1` are set out in [data_gen
 
 **Reported for each model:** precision, recall, F1, average precision (with the positive share as the no-skill line), confusion matrix, fault detection rate, share detected early, mean and median lead time, false positive rate, false alerts per month, share of time in alert, training time, prediction time.
 
-**Comparators:** every model is compared with an always-alert baseline and a simple vibration threshold, on the same timestamps. Also a no-skill notifier that re-alerts on a fixed period.
+**Comparators**, on the same timestamps as the models:
+- always alert;
+- a no-skill notifier that re-alerts on a fixed period;
+- single thresholds on 24 h vibration, supply-air temperature and output per load (threshold chosen on validation).
+
+Models are not required to beat them; the comparison is reported as measured.
+
+**Per fault type:** report detected and early as counts (for example 1 of 1). Say how small each sample is.
 
 ## 6. Status
 
@@ -93,7 +100,7 @@ The load definition, climate and meaning of `Fault = 1` are set out in [data_gen
 | M0 Setup and scope | | | Done |
 | M1 Data specification | 1 | **G1** | Done |
 | M2 Data generation | 2 | | Done |
-| M3 Cleaning and EDA | 3 | **G2** | Awaiting approval |
+| M3 Cleaning and EDA | 3 | **G2** | Awaiting approval (second submission) |
 | M4 Features, target, split | 4, 5 | | Not started |
 | M5 Modeling | 6 | **G3** | Not started |
 | M6 Evaluation and interpretability | 7 | | Not started |
@@ -144,6 +151,15 @@ Status values: Not started, In progress, Awaiting approval, Done.
 - [x] [M] Critical review: unrealistic relations, too-easy faults, event coverage, leakage
 - [x] [M] `notebooks/01_data_exploration.ipynb`
 
+**G2 corrective actions (first submission not fully approved, 2026-12-20)**
+- [x] [M] Data version v2: dips in fault-free periods; v1 preserved and reproducible
+- [x] [M] Output-per-load dependency explained; threshold rule kept as baseline
+- [x] [M] Cooling separability explained with overlap and event counts
+- [x] [M] Cleaning false positives traced; two-tier rules with indicator columns
+- [x] [M] Dataset re-validated; tests updated and added
+- [x] [M] Local Git repository, no remote, data versions identified
+- [x] [M] Updated [G2_review.md](G2_review.md)
+
 **Done when:** every cleaning step has a written reason.
 **Gate G2:** approve data quality and realism before features or models.
 **Be ready to answer:** Why this fill method? How did you tell a sensor error from a real fault signal?
@@ -152,6 +168,7 @@ Status values: Not started, In progress, Awaiting approval, Done.
 - [ ] [M] `src/features.py`: physical, lag, rolling, rate of change, calendar
 - [ ] [S] Trend slopes, short/long ratios, abnormality duration, variability change; 40 to 70 features in total
 - [ ] [C] Residuals from a normal-operation baseline fitted on training data
+- [ ] [M] Feature groups tagged for the ablation in M6 (capacity ratios; load and its derivatives)
 - [ ] [M] Feature table with formula, meaning, expected value, limitation
 - [ ] [M] Target and split per section 4
 - [ ] [M] Tests: changing future values leaves past features unchanged; split order; label windows; no metadata columns
@@ -180,7 +197,8 @@ Status values: Not started, In progress, Awaiting approval, Done.
 - [ ] [M] Test prediction CSV: timestamp, label if known, score, model, alert status, for every test timestamp
 - [ ] [M] Test for prediction output format
 - [ ] [S] XGBoost SHAP summary and one explained prediction; Random Forest importance; LSTM loss curves
-- [ ] [C] Probability calibration; feature ablation; walk-forward backtest for more test events
+- [ ] [M] Ablation: (a) all features; (b) without `Output_per_load`, `Cooling_Output_Estimate` and derivatives; (c) also without `Chiller_Load_%` and derivatives. Same timestamps; thresholds chosen on validation
+- [ ] [C] Probability calibration; other ablations; walk-forward backtest for more test events
 - [ ] [M] `notebooks/04_model_evaluation.ipynb`
 
 **Done when:** results come from one run of frozen models, reported as measured.
@@ -208,8 +226,8 @@ Record in `project_context.md`: what was built, why, key concepts, assumptions, 
 ## 8. Project layout
 
 ```
-config/      generation_config.json
-data/        raw/  processed/  metadata/
+config/      generation_config.json (v2)  generation_config_v1.json
+data/        raw/<version>/  metadata/<version>/  processed/  scenarios/
 notebooks/   01 to 04
 src/         generate_data, preprocessing, features, train_models, evaluation
 tests/
@@ -227,7 +245,8 @@ The assignment suggests 3 to 4 hours. The [M] plus [S] scope is much larger than
 
 | Risk | Response |
 |------|----------|
-| Faults too easy because we wrote the simulator | Overlap, disturbances, vibration-threshold baseline, review at G2 |
+| Faults too easy because we wrote the simulator | Overlap, disturbances, threshold baselines, review at G2 |
+| Models close to chance on v2 | Report as measured. Do not tune the simulator after seeing model results |
 | Few validation and test events | Report counts beside every rate; do not over-rank models |
 | Threshold unstable on about 3 validation faults | Check sensitivity around the chosen value |
 | Model learns the fault schedule | Irregular spacing; no absolute date features |
@@ -239,3 +258,4 @@ The assignment suggests 3 to 4 hours. The [M] plus [S] scope is much larger than
 | 2026-12-19 | 0.9 | First draft |
 | 2026-12-20 | 1.0 | D1 to D3 approved (D3 changed to Python 3.12); D4, D5 taken as approved. Rule 11 refined to spawned generators. Added the undetermined-alert rule |
 | 2026-12-20 | 1.1 | G1 passed. D4 set to 0.5 (primary) and 1 per month; D5 approved. Rule 7 extended. LSTM removed from the cut order. No-skill comparator added |
+| 2026-12-20 | 1.2 | G2 corrective actions: data version v2 (fault-free dips, set-point changes); two-tier cleaning; supply-air and output-per-load baselines; feature ablation moved from [C] to [M]; per-type counts; local Git |

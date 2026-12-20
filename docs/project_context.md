@@ -3,7 +3,7 @@
 A running record of what happened. Scope and done-criteria are in [SCOPE.md](SCOPE.md).
 
 ## Current position
-M0 to M2 done. M3 is complete and waiting at Gate G2 ([G2_review.md](G2_review.md)). No features or models yet.
+M0 to M2 done. M3 has been corrected after the first G2 review and is waiting at Gate G2 again ([G2_review.md](G2_review.md)). Current data version: **v2**. No features or models yet.
 
 ## Decisions
 | Date | Decision | Reason |
@@ -13,6 +13,10 @@ M0 to M2 done. M3 is complete and waiting at Gate G2 ([G2_review.md](G2_review.m
 | 2026-12-20 | Python 3.12.10 (user's change from 3.11) | Available locally; compatibility verified |
 | 2026-12-20 | D4: 0.5 false alerts per month primary, 1 as trade-off; D5: all three models committed | User decision at G1 |
 | 2026-12-20 | scikit-learn 1.8.0 | 1.10.0 was blocked by Windows Smart App Control |
+| 2026-12-20 | Data version v2; v1 kept | G2 review: no harmless dips in training (user decision) |
+| 2026-12-20 | Two-tier cleaning (flag or remove) | G2 review: 33 good readings removed (user request) |
+| 2026-12-20 | Feature ablation on capacity ratios and load is required | G2 review (user decision) |
+| 2026-12-20 | Local Git, no remote | User decision; assignment confidentiality |
 
 ## Completed
 ### M0: setup
@@ -38,28 +42,40 @@ M0 to M2 done. M3 is complete and waiting at Gate G2 ([G2_review.md](G2_review.m
 - **Errors caught and corrected:** a cleaning score counted flagged vibration as removed; a figure showed post-repair recovery as an "efficiency dip".
 - **Be ready to explain:** why cleaning is causal; why vibration spikes are kept; why global IQR is rejected.
 
+### M3 corrections (awaiting G2 again)
+- **Built:** data version v2; `src/cleaning_audit.py`, `src/version_compare.py`; versioned data folders; new tests (`test_data_versions.py`, `test_diagnostics.py`).
+- **Changed:** cleaner now flags or removes and adds three indicator columns; `dataset_checks.py` adds no-skill, capacity-dependency and cooling-overlap measures.
+- **Verified:** 38 tests passed; notebook 01 runs top to bottom; v1 reproduces byte for byte.
+- **Found:** in v2 no single-threshold rule is far above chance. Output per load equals simulated capacity by construction. Good readings removed fell from 33 to 7, scored on the data that motivated the change.
+- **Errors caught and corrected:** a check crashed on missing values; the overlap figure and its numbers selected different rows; two new tests assumed a flag-only band and a harmless load step that the cleaner does not have.
+- **Be ready to explain:** why v2 is harder; why the capacity ratio is so informative here; what the 0.95 did and did not mean; why 33 to 7 is optimistic.
+
 ## Reproduce
 ```
 python src/generate_data.py
+python src/generate_data.py --config config/generation_config_v1.json
 python src/preprocessing.py
 python src/dataset_checks.py
 python src/eda.py
+python src/version_compare.py
+python src/cleaning_audit.py --label after
 pytest tests
 ```
 
 ## Known environment issues
 - scikit-learn is held at 1.8.0: Windows Smart App Control blocked a file in 1.10.0. No security setting was changed.
 - One Keras test run stalled for 10 minutes on first use after installation. Later runs passed. Cause unknown.
+- 2026-12-20: Application Control blocked a matplotlib file once during a parallel test run (3 environment tests failed; four other processes wrote no output, cause unknown). An immediate re-run passed all 38. No security setting was changed. M8 (clean run from a fresh environment) should watch for this.
 
 ## Assumptions
 Listed with [A] labels in the specification.
 
 ## Limitations
 - Synthetic data only; the same people write the simulator and the models.
-- Three validation and three test faults; eight training faults.
+- Three validation and three test faults; eight training faults (two of them cooling).
+- Harmless dips are placed using the fault schedule, so they never coincide with degradation.
 - TensorFlow runs on CPU only.
 
 ## Open questions (Gate G2)
-1. Place temporary dips in fault-free periods and regenerate?
-2. Accept the ratio-rule and supply-air weaknesses with an added baseline and per-type reporting?
-3. Approve M4?
+1. Keep v2, or change the set-point changes or dips (G2_review.md, section 4)?
+2. Approve M4?

@@ -295,3 +295,23 @@ If a check fails, the simulator may be changed **before any model is trained**, 
 - The occupancy index is limited to 0 to 1.3.
 - Air temperatures are not energy-balanced with cooling output, because no airflow is simulated.
 
+
+## 16. Version 2 (after the first G2 review)
+
+Version 1 is kept unchanged (`config/generation_config_v1.json`, `data/raw/v1/`). Fault events, fault effects, seed, splits and corruption settings are the same in both. All values below are simulation assumptions.
+
+**Efficiency and capacity dips** (8 of each, replacing the v1 placement)
+
+| | Efficiency dip | Capacity dip |
+|--|----------------|--------------|
+| Duration | 1 to 6 days | 1 to 5 days |
+| Size | efficiency −4 to −14% | capacity −5 to −15% |
+| Build-up | 1 to 36 h | 1 to 36 h |
+| Recovery | step, linear or exponential over the last 30% | same |
+| Side effects | supply air 0 to +0.5 °C, vibration 0 to +0.15 mm/s | supply air +0.2 to +1.0 °C, indoor 0 to +0.5 °C, efficiency 0 to −4% |
+
+Placement: never inside a degradation-to-recovery period (one day margin), and no two dips overlap. The first of each kind in every split also avoids the 14 days before any onset. **Limitation:** placement uses the fault schedule, so a harmless dip never coincides with real degradation.
+
+**Supply set-point changes** (14, new): 2 to 14 days, ±0.3 to ±1.0 °C, ramp 0.5 to 4 h. Each degree higher gives 2% better efficiency, and the reverse. They may coincide with degradation, as operator actions do. Set point is not one of the output columns.
+
+**Versioning:** `data_version` in the config names the output folder. The generator refuses to replace a raw file with different content.

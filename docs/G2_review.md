@@ -1,117 +1,209 @@
-# Gate G2: dataset review
+# Gate G2: updated dataset review (data version v2)
 
-**Status:** awaiting approval. No features, models or test evaluation have been started.
+**Date:** 2026-12-20. **Status:** awaiting your approval. M4 has not started: no features, models, tuning or test evaluation.
 
-## Recommendation
+The first submission is kept in [G2_review_v1.md](G2_review_v1.md).
 
-**Suitable for model development after one fix.** Sustained temporary dips must be placed in fault-free periods (issue 1). The other issues can be carried forward as stated limitations.
+## 1. Recommendation
 
-## 1. Dataset summary
+**Ready for feature engineering, if you accept that version 2 is much harder than version 1.** The data now holds what it was missing: harmless sustained dips in every split. No single-threshold rule is now far above chance. Feature engineering and models may improve on that, but nothing here shows that they will.
 
-| Item | Value |
-|------|-------|
-| File | `data/raw/hvac_raw.csv`, seed 42, SHA-256 in `data/metadata/generation_summary.json` |
-| Period | 2026-01-01 to 2027-06-30 |
-| Rows | 52,216 raw; 52,416 cleaned |
-| Faults | 14 episodes: 5 mechanical, 5 heat transfer, 4 cooling; split 8 / 3 / 3 |
-| `Fault = 1` | 1,928 rows, 3.68% |
-| Disturbances | 60 vibration spikes, 20 high occupancy, 15 sudden demand, 10 sensor bias, 8 efficiency dips, 8 capacity dips, 6 false precursors, 5 heatwaves |
-| Scenario subsets (training only) | normal 9,962; mechanical 5,752; heat transfer 6,228; cooling 4,692; temporary 4,854 rows, in `data/scenarios/` |
+I recommend keeping v2 as it is and reporting whatever the models achieve. Section 4 gives the evidence and the alternatives.
 
-Data quality: [data_quality_report.md](data_quality_report.md). Figures and observations: [01_data_exploration.ipynb](../notebooks/01_data_exploration.ipynb).
+## 2. Original findings and what was done
 
-## 2. Verification results
+| # | Finding | Action | Outcome |
+|---|---------|--------|---------|
+| 1 | No training efficiency dip was clear of a real fault | New version v2: dips placed away from every degradation-to-recovery period | Training: 3 efficiency and 5 capacity dips, all outside every 14-day warning window |
+| 2 | Output per load nearly exposes hidden capacity | Dependency analysed; kept as baseline; ablation added to scope | It follows from how load is defined (section 5) |
+| 3 | Supply air too clean for cooling faults | Added set-point changes; measured overlap; added supply baseline | AUC 0.95 → 0.83 (section 6) |
+| 4 | 33 good readings removed by the cleaner | Each one traced; two-tier rules | 33 → 7 (section 7) |
+| 5 | Dataset needed re-validation | Checks re-run, tests added | Section 8 |
+| 6 | No version control | Local Git repository, no remote | Section 11 |
 
-`pytest tests`: **20 passed** (environment 4, generation 8, cleaning 4, alert rules 4).
+## 3. Before and after
 
-| Checked | Result |
-|---------|--------|
-| Same seed reproduces; another seed differs | Pass |
-| Schema is the 11 required columns; no metadata columns | Pass |
-| 14 independent episodes; `Fault` matches the event metadata | Pass |
-| Delivered cooling = min(demand, capacity); power = cooling / COP; load saturates at 100% (115 cleaned rows) | Pass |
-| At least 5 healthy days between episodes; every onset has its full 14-day window scored | Pass |
-| Future rows do not change earlier cleaned values; parameters fitted on training only | Pass |
+Fault schedule, `Fault` column and labels are identical in v1 and v2 (tested).
 
-Acceptance checks from the specification, training data only:
+| Item | v1 | v2 |
+|------|----|----|
+| Raw / cleaned rows | 52,216 / 52,416 | 52,216 / 52,416 |
+| Fault episodes (train / validation / test) | 8 / 3 / 3 | 8 / 3 / 3 |
+| `Fault = 1` rows | 1,928 (3.68%) | 1,928 (3.68%) |
+| Positive share of scored rows | 37.0 / 46.9 / 46.4% | 37.0 / 46.9 / 46.4% |
+| Set-point changes | 0 | 14 |
+| Training rows: healthy | 9,962 | 6,460 |
+| Training rows: temporary disturbance | 4,854 | 8,356 |
+| Training rows: degradation / fault / recovery | 14,784 / 1,080 / 808 | 14,784 / 1,080 / 808 |
 
-| Check | Result |
-|-------|--------|
-| No single raw or 24 h sensor signal above ROC AUC 0.85 | **Pass overall** (best raw sensor 0.74, best ratio 0.81). **Fails for one type:** supply air reaches 0.95 on cooling faults |
-| Vibration threshold alone does not catch most faults early | Pass: 3 of 8 at 0.5 false alerts per month |
-| Disturbances overlap real degradation | Partly: vibration and COP yes, supply air no |
+Dips clear of every fault episode, out of all dips:
 
-## 3. Fault events
+| Split | Efficiency v1 | Efficiency v2 | Capacity v1 | Capacity v2 |
+|-------|---------------|---------------|-------------|-------------|
+| Train | 0 of 5 | 3 of 3 | 1 of 3 | 5 of 5 |
+| Validation | 1 of 2 | 2 of 2 | 2 of 4 | 2 of 2 |
+| Test | 1 of 1 | 3 of 3 | 1 of 1 | 1 of 1 |
 
-| ID | Split | Type | Degradation starts | Onset | Fault ends |
-|----|-------|------|--------------------|-------|------------|
-| E01 | train | mechanical | 2026-01-18 | 2026-02-08 | 2026-02-09 |
-| E02 | train | heat transfer | 2026-03-02 | 2026-03-14 | 2026-03-14 |
-| E03 | train | cooling | 2026-03-30 | 2026-04-29 | 2026-05-01 |
-| E04 | train | mechanical | 2026-05-24 | 2026-05-30 | 2026-05-31 |
-| E05 | train | heat transfer | 2026-06-22 | 2026-07-10 | 2026-07-11 |
-| E06 | train | mechanical | 2026-07-23 | 2026-08-17 | 2026-08-20 |
-| E07 | train | cooling | 2026-09-07 | 2026-09-21 | 2026-09-22 |
-| E08 | train | heat transfer | 2026-10-03 | 2026-10-31 | 2026-11-02 |
-| E09 | val | mechanical | 2026-12-13 | 2026-12-23 | 2026-12-24 |
-| E10 | val | heat transfer | 2027-01-02 | 2027-01-24 | 2027-01-27 |
-| E11 | val | cooling | 2027-02-07 | 2027-02-24 | 2027-02-25 |
-| E12 | test | mechanical | 2027-03-29 | 2027-04-14 | 2027-04-16 |
-| E13 | test | cooling | 2027-05-03 | 2027-05-14 | 2027-05-15 |
-| E14 | test | heat transfer | 2027-05-23 | 2027-06-14 | 2027-06-16 |
+The new dips differ in size, duration (1 to 6 days), build-up time (1 to 36 hours), recovery shape (step, linear, exponential) and effect on other sensors. Settings are in `config/generation_config.json`.
 
-## 4. Five scenarios
+## 4. Difficulty: v2 is much harder
 
-| Scenario | Figure | What it shows |
-|----------|--------|---------------|
-| Normal | [05](../outputs/figures/05_scenario_normal.png) | Daily cycles; power follows load |
-| Mechanical | [06](../outputs/figures/06_scenario_mechanical.png) | Vibration level and spread rise; COP evidence is late |
-| Heat transfer | [07](../outputs/figures/07_scenario_heat_transfer.png) | COP declines with partial recoveries |
-| Cooling | [08](../outputs/figures/08_scenario_cooling.png) | Supply and indoor temperature rise, very cleanly |
-| Temporary | [09](../outputs/figures/09_scenario_temporary.png) | Spikes, false precursors and heatwaves beside real degradation |
+Best single-threshold rule on training data: faults warned at least 7 days early, out of 8 (faults detected in brackets). The threshold is chosen on the same data, so these are optimistic.
 
-Side by side: [10](../outputs/figures/10_scenario_comparison.png). Fault timeline: [04](../outputs/figures/04_fault_timeline.png).
+| Rule (24 h mean) | v1, 0.5 false alerts/month | v2, 0.5 | v1, 1.0 | v2, 1.0 |
+|------------------|----------------------------|---------|---------|---------|
+| Vibration high | 3 (4) | 3 (4) | 4 (5) | 4 (5) |
+| COP low | 3 (7) | 3 (6) | 4 (8) | 3 (6) |
+| Output per load low | 5 (7) | 2 (4) | 6 (8) | 4 (7) |
+| Supply air high | 5 (7) | 1 (2) | 5 (7) | 1 (3) |
+| **No skill:** alert every N days, sensors ignored | 1.6 (3.1) | 1.6 (3.1) | 3.1 (6.2) | 3.1 (6.2) |
 
-## 5. Realism issues, most serious first
+With 8 faults, a difference of one or two is not meaningful. So in v2 no rule is clearly better than chance at early warning.
 
-**1. Training has almost no sustained dip without a fault.** All 5 training efficiency dips overlap real fault episodes, and no capacity dip lies fully inside training and clear of one. A model could learn that a dip means a fault. The 3 false precursors are the only sustained harmless examples.
-**Fix:** place efficiency and capacity dips only in fault-free periods. Tested in memory: 8 of 8 training dips become clear, and the threshold rules below barely change.
+**Which change did this?** Two variants were built in memory (`src/version_compare.py`):
 
-**2. One ratio nearly exposes the hidden capacity.** A single threshold on 24 h output per load (COP × power / load) detects 7 of 8 training faults, 5 at least 7 days early, at 0.37 false alerts per month. It is tuned on the same data, so optimistic. It follows from defining load against available capacity. In memory, more capacity drift or weaker fault effects only reduced "early" from 5 to 4.
-**Proposal:** keep it, and make this rule a required baseline that every model must beat.
+| Variant | Cooling AUC (supply air) | Output-per-load rule, 0.5 | Supply rule, 0.5 / 1.0 |
+|---------|--------------------------|---------------------------|------------------------|
+| v1 | 0.95 | 5 (7) | 5 (7) / 5 (7) |
+| v1 + set-point changes | 0.93 | 5 (7) | 3 (5) / 4 (7) |
+| v2 without set-point changes | 0.89 | 2 (4) | 1 (2) / 3 (5) |
+| v2 | 0.83 | 2 (4) | 1 (2) / 1 (3) |
 
-**3. Supply air is too clean for cooling faults** (AUC 0.95). Almost nothing else moves it. Added setpoint changes gave 0.93; effects cut to about half gave 0.89.
-**Proposal:** report results per fault type and claim no model skill from cooling faults.
+The **dips you asked for** cause most of the change. A harmless capacity dip looks like lost capacity to any one-signal rule, so it raises false alerts and forces the threshold up.
 
-**4. Faults are tidier than real ones.** Every fault has a smooth lead-up, there are three patterns, and the unit never shuts down.
+| Option | Effect | My view |
+|--------|--------|---------|
+| **A. Keep v2** | Honest, hard problem. Models may end up close to the baselines | **Recommended** |
+| B. Drop set-point changes | Rules at 0.5 unchanged; supply rule at 1.0 goes from 1 to 3 early; cooling AUC 0.83 → 0.89 | Reasonable if you think set-point resets are unrealistic for this plant |
+| C. Weaken or reduce the dips | Easier again, needs a v3 | Not advised: tuning the simulator to reach a difficulty target makes later results mean little |
 
-**5. Smaller points.** Healthy vibration spans 0.49 to 1.20 mm/s, lower than the 0.7 to 1.4 the specification expected. Air temperatures are not energy-balanced with cooling output, as there is no airflow sensor.
+The size and frequency of dips and set-point changes are my assumptions, not measured plant behaviour.
 
-## 6. Can the three models learn from this?
+## 5. Output per load
 
-- **Rows:** 29,024 scored training rows, 10,752 positive. Enough to fit all three.
-- **Events:** only 8 training faults (3 mechanical, 3 heat transfer, 2 cooling). This is the binding limit.
-- **Unlearnable positives:** E04 degrades for 6 days, so about 8 of its 14 positive days hold no sensor evidence.
-- **LSTM:** a 48 h window cannot see multi-week drift unless long-window features are included. With 8 events it is the most likely to overfit, and may not beat the trees.
-- **Threshold choice:** validation spans 3.6 months, so 0.5 false alerts per month means at most 1 false alert. Selection will be coarse.
+`Output_per_load = COP x Power_kW / Chiller_Load_%`
 
-## 7. Leakage and independence
+In the simulator, `COP x Power` is delivered cooling and `Load = 100 x cooling / available capacity`. So the ratio equals available capacity / 100, **exactly**, whether demand is below or above capacity (checked: error 7e-15). Sensor noise adds 3.5% per reading and 0.5% on a 24 h mean.
 
-- The generator's formulas and the full event schedule, including test, are known to us. Features will follow the brief's list, not the simulator's internals.
-- Signal plots and ease checks used training only. Label shares, row counts, gap dates and cleaning scores were computed over all periods, as aggregates.
-- `row_scenarios.csv` holds the hidden degradation value. It sits in `data/metadata/` and must never be joined to model inputs.
-- `Fault` is still in the cleaned file and must be excluded from features in M4.
+| Question | Answer |
+|----------|--------|
+| Physical or constructed? | The identity is real arithmetic. Its usefulness depends on load meaning a share of **available** capacity, which is a modelling choice |
+| If load meant a share of **rated** capacity | The ratio would be constant: AUC 0.53 instead of 0.70 |
+| Decision | Keep it, keep the threshold rule as a baseline, and test models with and without it |
 
-## 8. Changes made since Gate G1 approval
+Ablation planned for M5 and M6, all on the same timestamps:
+1. All features.
+2. Without `Output_per_load`, `Cooling_Output_Estimate` and their derivatives.
+3. Also without `Chiller_Load_%` and its derivatives, because trees can rebuild the ratio from Load, COP and Power.
 
-| Change | Reason |
-|--------|--------|
-| E11 onset moved to 02-24, E14 to 06-14 (22 days degradation) | 1.2 and 4.5 days of their warning windows would have gone unscored. Positive shares became 46.9% and 46.4% |
-| Added 8 temporary capacity dips | Otherwise only faults reduced capacity |
-| Seven random streams instead of six | Separate stream for slow process drift |
+Models are not required to beat the rule.
 
-## 9. Decisions for you
+## 6. Cooling separability and the 0.95
 
-1. Apply the fix for issue 1 and regenerate? (recommended)
-2. Accept issues 2 and 3 with the added baseline and per-type reporting, or make the fault signatures weaker?
-3. Approve moving to features and targets (M4).
+**What 0.95 was:** the ROC AUC of one signal, supply air temperature (24 h mean), for telling "cooling fault within 14 days" rows from rows with no fault within 14 days, on v1 training data. It was not a model score or an accuracy.
+
+On v2 training data:
+
+| Measure | 15-minute reading | 24 h mean |
+|---------|-------------------|-----------|
+| AUC | 0.80 | 0.83 |
+| Overlap of the two distributions | 55% | 44% |
+| Pre-cooling-fault rows above the 99th percentile of other rows | 14% | 10% |
+| Same, 0 to 5 days before onset | 31% | 29% |
+| Same, 5 to 10 days | 9% | 0% |
+| Same, 10 to 14 days | 1% | 0% |
+
+See [15_cooling_overlap.png](../outputs/figures/15_cooling_overlap.png).
+
+**Small sample:** 2,688 rows, but only **2 independent cooling faults** in training (1 in validation, 1 in test). Before E03, a set-point reduction of about 1 °C starting 3.5 days before onset hides part of the rise. Per-type results will be reported as counts (for example 1 of 1), never as percentages alone.
+
+## 7. Cleaning false positives
+
+The 33 removals on v1 with the old rules:
+
+| Sensor, method | Count | Cause |
+|----------------|-------|-------|
+| Indoor temperature, frozen | 15 | Natural flat stretches: low noise and 0.1 °C resolution |
+| Indoor temperature, spike | 7 | Step edges of simulated sensor bias |
+| Return temperature, spike | 8 | Step edges of simulated sensor bias |
+| Return temperature, frozen | 1 | Natural flat stretch |
+| Load, frozen | 2 | Load held at 100% saturation during a fault |
+
+- **Split:** train 25, validation 5, test 3.
+- **Pre-fault window:** 19 of 33 were within 14 days before a fault.
+- **What happened to them:** all 33 were replaced by forward fill. None were left missing.
+- **Largest error:** 1.5 °C indoor, 1.7 °C return.
+- **Effect on degradation:** 24 h pre-fault means moved by at most 0.15 of a sensor standard deviation.
+
+**New rules:** a suspicious reading gets an indicator column; only strong evidence removes it. Saturated load and humidity are never "frozen", and the run length needed to remove is learned per sensor (8 to 11 readings).
+
+| | Old rules, v1 | New rules, v1 | New rules, v2 |
+|--|---------------|---------------|---------------|
+| Good readings removed | 33 | 14 | 7 |
+| Invalid caught (of 30) | 30 | 30 | 30 |
+| Outliers removed (of 60) | 59 | 59 | 58 (2 flagged, kept) |
+| Frozen removed (of 171) | 130 | 130 | 130 |
+
+The 7 remaining on v2 are all indoor temperature, in training, before a fault: 6 bias step edges and 1 flat stretch. Another 201 good readings are flagged but kept. Per-reading tables: `outputs/metrics/false_positives_*.csv`.
+
+**Read 33 → 7 with care.** I changed the rules after seeing which readings were wrong, and scored them on the same data. That audit covered all periods, including validation and test. The load saturation case that prompted one change is in validation. Thresholds are fitted on training rows only.
+
+## 8. Validation and test results
+
+| Check (v2) | Result |
+|------------|--------|
+| 15-minute grid is continuous | Pass |
+| Rows reconcile: 52,216 − 40 duplicates + 240 restored = 52,416 | Pass |
+| 14 episodes; 8 / 3 / 3; `Fault` matches metadata | Pass |
+| Label share per split, unchanged from v1 | 37.0 / 46.9 / 46.4% |
+| Healthy and degraded rows in training | 6,460 healthy, 14,784 degradation |
+| Both dip kinds outside a warning window in every split | Pass |
+| Load, capacity, cooling, COP and power consistent | Pass |
+| Cleaned output holds no simulator metadata | Pass |
+| Version v1 still reproduces byte for byte; no overwrite possible | Pass |
+| Training diagnostics unchanged when validation and test sensor values are altered | Pass |
+
+`pytest tests`: **38 passed** (environment 4, generation 7, data versions 10, cleaning 8, diagnostics 4, alert rules 5), one process per test file. Notebook 01 runs top to bottom.
+
+**One earlier run of this final suite did not pass.** It ran alongside three data scripts. Windows Application Control blocked a matplotlib file, which failed 3 environment tests, and four other test processes ended with no output. The next run passed all 38 with no code or setting change. The block is in the Windows Code Integrity log; why the four logs were empty was not established. This can recur on this machine.
+
+**Did the test period influence design?** No test sensor values were plotted or analysed for signal strength. I did see test-period information in three places: simulator event and dip counts per split, label shares, and the cleaning audit (section 7).
+
+## 9. Scenarios (training data only)
+
+| Figure | Shows |
+|--------|-------|
+| [05 normal](../outputs/figures/05_scenario_normal.png) | Daily cycles; power follows load |
+| [06 mechanical](../outputs/figures/06_scenario_mechanical.png) | Vibration rises; COP evidence is weak before 2 of 3 |
+| [07 heat transfer](../outputs/figures/07_scenario_heat_transfer.png) | COP declines; output per load barely moves before 2 of 3 |
+| [08 cooling](../outputs/figures/08_scenario_cooling.png) | Supply and indoor temperature rise |
+| [09 temporary](../outputs/figures/09_scenario_temporary.png) | Set-point changes and dips beside real degradation |
+| [10 side by side](../outputs/figures/10_scenario_comparison.png) | Disturbances overlap all three fault types |
+
+## 10. Remaining limitations
+
+- Synthetic data: one author for the simulator and the models.
+- 8 training faults; 3 each in validation and test. One test fault is 33 points of detection rate.
+- Dips are placed using the fault schedule, so a harmless dip never overlaps real degradation. Real plants offer no such guarantee.
+- Set-point is not in the required columns, so a set-point change can only be inferred.
+- Faults are tidier than real ones, and the unit never shuts down.
+- E04 degrades for only 6 days, so it cannot be warned 7 days early from sensors.
+- Spike rule: a real sudden step larger than the threshold is treated as a spike for its first few readings.
+- For 6 of 9 sensors the flag and remove thresholds coincide. Only supply temperature, return temperature and vibration have a "flag but keep" band for jumps.
+- A frozen sensor's first readings cannot be detected causally (41 of 171 cells missed).
+
+## 11. Version control
+
+Local repository, branch `main`, **no remote**. The first submission is tagged `g2-first-submission`; this one `g2-data-v2`.
+
+| Data version | File | Config |
+|--------------|------|--------|
+| v1 | `data/raw/v1/hvac_raw.csv` | `config/generation_config_v1.json` |
+| v2 (current) | `data/raw/v2/hvac_raw.csv` | `config/generation_config.json` |
+
+Checksums are in `data/metadata/<version>/generation_summary.json`. The assignment document is excluded from Git.
+
+## 12. Decisions for you
+
+1. Keep v2 (option A), or choose B or C?
+2. Approve G2, so that M4 can start?

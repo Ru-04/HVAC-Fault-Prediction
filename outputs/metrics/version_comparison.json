@@ -1,0 +1,1484 @@
+{
+  "v1": {
+    "labels": {
+      "train": {
+        "rows": 31488,
+        "fault_rows": 1080,
+        "fault_percent": 3.43,
+        "scored_rows": 29024,
+        "positive_rows": 10752,
+        "positive_percent": 37.0,
+        "fault_episodes": 8
+      },
+      "val": {
+        "rows": 10464,
+        "fault_rows": 416,
+        "fault_percent": 3.98,
+        "scored_rows": 8591,
+        "positive_rows": 4032,
+        "positive_percent": 46.9,
+        "fault_episodes": 3
+      },
+      "test": {
+        "rows": 10464,
+        "fault_rows": 432,
+        "fault_percent": 4.13,
+        "scored_rows": 8688,
+        "positive_rows": 4032,
+        "positive_percent": 46.4,
+        "fault_episodes": 3
+      }
+    },
+    "diversity": {
+      "disturbances_by_split": {
+        "capacity_dip": {
+          "test": 1,
+          "train": 3,
+          "val": 4
+        },
+        "efficiency_dip": {
+          "test": 1,
+          "train": 5,
+          "val": 2
+        },
+        "false_precursor": {
+          "test": 1,
+          "train": 3,
+          "val": 2
+        },
+        "heatwave": {
+          "test": 1,
+          "train": 3,
+          "val": 1
+        },
+        "high_occupancy": {
+          "test": 9,
+          "train": 8,
+          "val": 3
+        },
+        "sensor_bias": {
+          "test": 4,
+          "train": 4,
+          "val": 2
+        },
+        "sudden_demand": {
+          "test": 5,
+          "train": 7,
+          "val": 3
+        },
+        "vibration_spike": {
+          "test": 14,
+          "train": 32,
+          "val": 14
+        }
+      },
+      "sustained_dips": {
+        "efficiency_dip | train": {
+          "total": 5,
+          "clear_of_fault_episodes": 0,
+          "also_outside_14_day_window": 0
+        },
+        "efficiency_dip | val": {
+          "total": 2,
+          "clear_of_fault_episodes": 1,
+          "also_outside_14_day_window": 1
+        },
+        "efficiency_dip | test": {
+          "total": 1,
+          "clear_of_fault_episodes": 1,
+          "also_outside_14_day_window": 1
+        },
+        "capacity_dip | train": {
+          "total": 3,
+          "clear_of_fault_episodes": 1,
+          "also_outside_14_day_window": 1
+        },
+        "capacity_dip | val": {
+          "total": 4,
+          "clear_of_fault_episodes": 2,
+          "also_outside_14_day_window": 2
+        },
+        "capacity_dip | test": {
+          "total": 1,
+          "clear_of_fault_episodes": 1,
+          "also_outside_14_day_window": 1
+        }
+      },
+      "rows_by_phase": {
+        "test": {
+          "degradation": 4704,
+          "fault": 432,
+          "healthy": 2973,
+          "recovery": 492,
+          "temporary": 1863
+        },
+        "train": {
+          "degradation": 14784,
+          "fault": 1080,
+          "healthy": 9962,
+          "recovery": 808,
+          "temporary": 4854
+        },
+        "val": {
+          "degradation": 4704,
+          "fault": 416,
+          "healthy": 2428,
+          "recovery": 344,
+          "temporary": 2572
+        }
+      }
+    },
+    "auc": {
+      "Vibration_mm_s (24h mean)": {
+        "all_faults": 0.614,
+        "mechanical": 0.818,
+        "heat_transfer": 0.623,
+        "cooling": 0.665
+      },
+      "COP (24h mean)": {
+        "all_faults": 0.62,
+        "mechanical": 0.517,
+        "heat_transfer": 0.743,
+        "cooling": 0.642
+      },
+      "Output_per_load (24h mean)": {
+        "all_faults": 0.809,
+        "mechanical": 0.81,
+        "heat_transfer": 0.754,
+        "cooling": 0.888
+      },
+      "Supply_Air_Temp_C (24h mean)": {
+        "all_faults": 0.738,
+        "mechanical": 0.64,
+        "heat_transfer": 0.697,
+        "cooling": 0.947
+      }
+    },
+    "rules": {
+      "vibration 24h mean, high": {
+        "budget_0.5": {
+          "faults": 8,
+          "detected": 4,
+          "early": 3.0,
+          "mean_lead_days": 9.119791666666666,
+          "false_alerts_per_month": 0.46402439024390246,
+          "early_by_type": {
+            "mechanical": "2/3",
+            "heat_transfer": "0/3",
+            "cooling": "1/2"
+          }
+        },
+        "budget_1.0": {
+          "faults": 8,
+          "detected": 5,
+          "early": 4.0,
+          "mean_lead_days": 10.560416666666665,
+          "false_alerts_per_month": 0.9280487804878049,
+          "early_by_type": {
+            "mechanical": "2/3",
+            "heat_transfer": "1/3",
+            "cooling": "1/2"
+          }
+        }
+      },
+      "COP 24h mean, low": {
+        "budget_0.5": {
+          "faults": 8,
+          "detected": 7,
+          "early": 3.0,
+          "mean_lead_days": 7.251488095238094,
+          "false_alerts_per_month": 0.46402439024390246,
+          "early_by_type": {
+            "mechanical": "1/3",
+            "heat_transfer": "2/3",
+            "cooling": "0/2"
+          }
+        },
+        "budget_1.0": {
+          "faults": 8,
+          "detected": 8,
+          "early": 4.0,
+          "mean_lead_days": 7.239583333333333,
+          "false_alerts_per_month": 0.8352439024390244,
+          "early_by_type": {
+            "mechanical": "1/3",
+            "heat_transfer": "2/3",
+            "cooling": "1/2"
+          }
+        }
+      },
+      "output per load 24h mean, low": {
+        "budget_0.5": {
+          "faults": 8,
+          "detected": 7,
+          "early": 5.0,
+          "mean_lead_days": 9.130952380952381,
+          "false_alerts_per_month": 0.37121951219512195,
+          "early_by_type": {
+            "mechanical": "1/3",
+            "heat_transfer": "2/3",
+            "cooling": "2/2"
+          }
+        },
+        "budget_1.0": {
+          "faults": 8,
+          "detected": 8,
+          "early": 6.0,
+          "mean_lead_days": 8.799479166666668,
+          "false_alerts_per_month": 0.9280487804878049,
+          "early_by_type": {
+            "mechanical": "3/3",
+            "heat_transfer": "2/3",
+            "cooling": "1/2"
+          }
+        }
+      },
+      "supply air 24h mean, high": {
+        "budget_0.5": {
+          "faults": 8,
+          "detected": 7,
+          "early": 5.0,
+          "mean_lead_days": 8.008928571428571,
+          "false_alerts_per_month": 0.46402439024390246,
+          "early_by_type": {
+            "mechanical": "2/3",
+            "heat_transfer": "1/3",
+            "cooling": "2/2"
+          }
+        },
+        "budget_1.0": {
+          "faults": 8,
+          "detected": 7,
+          "early": 5.0,
+          "mean_lead_days": 8.008928571428571,
+          "false_alerts_per_month": 0.46402439024390246,
+          "early_by_type": {
+            "mechanical": "2/3",
+            "heat_transfer": "1/3",
+            "cooling": "2/2"
+          }
+        }
+      }
+    },
+    "no_skill": {
+      "budget_0.5": {
+        "notify_every_days": 36,
+        "false_alerts_per_month": 0.49,
+        "expected_detected": 3.1,
+        "expected_early": 1.6
+      },
+      "budget_1.0": {
+        "notify_every_days": 18,
+        "false_alerts_per_month": 0.98,
+        "expected_detected": 6.2,
+        "expected_early": 3.1
+      }
+    },
+    "cooling": {
+      "positive_rows": 2688,
+      "negative_rows": 18272,
+      "independent_cooling_events": 2,
+      "15min": {
+        "auc": 0.904,
+        "distribution_overlap": 0.326,
+        "normal_p99": 15.2,
+        "share_of_cooling_rows_above_normal_p99": 0.581,
+        "share_above_p99_0_to_5_days_before": 0.896,
+        "share_above_p99_5_to_10_days_before": 0.49,
+        "share_above_p99_10_to_14_days_before": 0.302
+      },
+      "24h mean": {
+        "auc": 0.947,
+        "distribution_overlap": 0.278,
+        "normal_p99": 15.23,
+        "share_of_cooling_rows_above_normal_p99": 0.593,
+        "share_above_p99_0_to_5_days_before": 0.891,
+        "share_above_p99_5_to_10_days_before": 0.5,
+        "share_above_p99_10_to_14_days_before": 0.337
+      }
+    },
+    "cleaning": {
+      "invalid": {
+        "injected": 30,
+        "removed": 30,
+        "flagged_but_kept": 0,
+        "not_noticed": 0
+      },
+      "outlier": {
+        "injected": 60,
+        "removed": 59,
+        "flagged_but_kept": 1,
+        "not_noticed": 0
+      },
+      "frozen": {
+        "injected": 171,
+        "removed": 130,
+        "flagged_but_kept": 0,
+        "not_noticed": 41
+      },
+      "good_readings_removed": 14,
+      "good_readings_flagged_but_kept": 182,
+      "imputation_of_missing_cells": {
+        "COP": {
+          "cells": 147,
+          "mean_abs_error": 0.094,
+          "sensor_std": 0.364
+        },
+        "Chiller_Load_%": {
+          "cells": 158,
+          "mean_abs_error": 2.247,
+          "sensor_std": 12.483
+        },
+        "Humidity_%": {
+          "cells": 169,
+          "mean_abs_error": 1.751,
+          "sensor_std": 10.74
+        },
+        "Indoor_Temp_C": {
+          "cells": 144,
+          "mean_abs_error": 0.112,
+          "sensor_std": 0.367
+        },
+        "Outdoor_Temp_C": {
+          "cells": 144,
+          "mean_abs_error": 0.331,
+          "sensor_std": 4.435
+        },
+        "Power_kW": {
+          "cells": 173,
+          "mean_abs_error": 13.945,
+          "sensor_std": 76.435
+        },
+        "Return_Air_Temp_C": {
+          "cells": 140,
+          "mean_abs_error": 0.163,
+          "sensor_std": 0.385
+        },
+        "Supply_Air_Temp_C": {
+          "cells": 178,
+          "mean_abs_error": 0.196,
+          "sensor_std": 0.409
+        },
+        "Vibration_mm_s": {
+          "cells": 154,
+          "mean_abs_error": 0.12,
+          "sensor_std": 0.248
+        }
+      }
+    }
+  },
+  "v2": {
+    "labels": {
+      "train": {
+        "rows": 31488,
+        "fault_rows": 1080,
+        "fault_percent": 3.43,
+        "scored_rows": 29024,
+        "positive_rows": 10752,
+        "positive_percent": 37.0,
+        "fault_episodes": 8
+      },
+      "val": {
+        "rows": 10464,
+        "fault_rows": 416,
+        "fault_percent": 3.98,
+        "scored_rows": 8591,
+        "positive_rows": 4032,
+        "positive_percent": 46.9,
+        "fault_episodes": 3
+      },
+      "test": {
+        "rows": 10464,
+        "fault_rows": 432,
+        "fault_percent": 4.13,
+        "scored_rows": 8688,
+        "positive_rows": 4032,
+        "positive_percent": 46.4,
+        "fault_episodes": 3
+      }
+    },
+    "diversity": {
+      "disturbances_by_split": {
+        "capacity_dip": {
+          "test": 1,
+          "train": 5,
+          "val": 2
+        },
+        "efficiency_dip": {
+          "test": 3,
+          "train": 3,
+          "val": 2
+        },
+        "false_precursor": {
+          "test": 1,
+          "train": 4,
+          "val": 1
+        },
+        "heatwave": {
+          "test": 1,
+          "train": 3,
+          "val": 1
+        },
+        "high_occupancy": {
+          "test": 9,
+          "train": 8,
+          "val": 3
+        },
+        "sensor_bias": {
+          "test": 2,
+          "train": 5,
+          "val": 3
+        },
+        "setpoint_change": {
+          "test": 3,
+          "train": 7,
+          "val": 4
+        },
+        "sudden_demand": {
+          "test": 5,
+          "train": 7,
+          "val": 3
+        },
+        "vibration_spike": {
+          "test": 14,
+          "train": 32,
+          "val": 14
+        }
+      },
+      "sustained_dips": {
+        "efficiency_dip | train": {
+          "total": 3,
+          "clear_of_fault_episodes": 3,
+          "also_outside_14_day_window": 3
+        },
+        "efficiency_dip | val": {
+          "total": 2,
+          "clear_of_fault_episodes": 2,
+          "also_outside_14_day_window": 2
+        },
+        "efficiency_dip | test": {
+          "total": 3,
+          "clear_of_fault_episodes": 3,
+          "also_outside_14_day_window": 3
+        },
+        "capacity_dip | train": {
+          "total": 5,
+          "clear_of_fault_episodes": 5,
+          "also_outside_14_day_window": 5
+        },
+        "capacity_dip | val": {
+          "total": 2,
+          "clear_of_fault_episodes": 2,
+          "also_outside_14_day_window": 2
+        },
+        "capacity_dip | test": {
+          "total": 1,
+          "clear_of_fault_episodes": 1,
+          "also_outside_14_day_window": 1
+        }
+      },
+      "rows_by_phase": {
+        "test": {
+          "degradation": 4704,
+          "fault": 432,
+          "healthy": 1835,
+          "recovery": 492,
+          "temporary": 3001
+        },
+        "train": {
+          "degradation": 14784,
+          "fault": 1080,
+          "healthy": 6460,
+          "recovery": 808,
+          "temporary": 8356
+        },
+        "val": {
+          "degradation": 4704,
+          "fault": 416,
+          "healthy": 2240,
+          "recovery": 344,
+          "temporary": 2760
+        }
+      }
+    },
+    "auc": {
+      "Vibration_mm_s (24h mean)": {
+        "all_faults": 0.638,
+        "mechanical": 0.841,
+        "heat_transfer": 0.61,
+        "cooling": 0.706
+      },
+      "COP (24h mean)": {
+        "all_faults": 0.592,
+        "mechanical": 0.544,
+        "heat_transfer": 0.714,
+        "cooling": 0.614
+      },
+      "Output_per_load (24h mean)": {
+        "all_faults": 0.704,
+        "mechanical": 0.705,
+        "heat_transfer": 0.619,
+        "cooling": 0.829
+      },
+      "Supply_Air_Temp_C (24h mean)": {
+        "all_faults": 0.55,
+        "mechanical": 0.52,
+        "heat_transfer": 0.566,
+        "cooling": 0.827
+      }
+    },
+    "rules": {
+      "vibration 24h mean, high": {
+        "budget_0.5": {
+          "faults": 8,
+          "detected": 4,
+          "early": 3.0,
+          "mean_lead_days": 9.119791666666666,
+          "false_alerts_per_month": 0.46402439024390246,
+          "early_by_type": {
+            "mechanical": "2/3",
+            "heat_transfer": "0/3",
+            "cooling": "1/2"
+          }
+        },
+        "budget_1.0": {
+          "faults": 8,
+          "detected": 5,
+          "early": 4.0,
+          "mean_lead_days": 9.389583333333334,
+          "false_alerts_per_month": 0.9280487804878049,
+          "early_by_type": {
+            "mechanical": "2/3",
+            "heat_transfer": "1/3",
+            "cooling": "1/2"
+          }
+        }
+      },
+      "COP 24h mean, low": {
+        "budget_0.5": {
+          "faults": 8,
+          "detected": 6,
+          "early": 3.0,
+          "mean_lead_days": 5.8663194444444455,
+          "false_alerts_per_month": 0.46402439024390246,
+          "early_by_type": {
+            "mechanical": "1/3",
+            "heat_transfer": "2/3",
+            "cooling": "0/2"
+          }
+        },
+        "budget_1.0": {
+          "faults": 8,
+          "detected": 6,
+          "early": 3.0,
+          "mean_lead_days": 8.614583333333332,
+          "false_alerts_per_month": 0.9280487804878049,
+          "early_by_type": {
+            "mechanical": "1/3",
+            "heat_transfer": "2/3",
+            "cooling": "0/2"
+          }
+        }
+      },
+      "output per load 24h mean, low": {
+        "budget_0.5": {
+          "faults": 8,
+          "detected": 4,
+          "early": 2.0,
+          "mean_lead_days": 5.203125,
+          "false_alerts_per_month": 0.46402439024390246,
+          "early_by_type": {
+            "mechanical": "1/3",
+            "heat_transfer": "0/3",
+            "cooling": "1/2"
+          }
+        },
+        "budget_1.0": {
+          "faults": 8,
+          "detected": 7,
+          "early": 4.0,
+          "mean_lead_days": 7.946428571428572,
+          "false_alerts_per_month": 0.9280487804878049,
+          "early_by_type": {
+            "mechanical": "1/3",
+            "heat_transfer": "1/3",
+            "cooling": "2/2"
+          }
+        }
+      },
+      "supply air 24h mean, high": {
+        "budget_0.5": {
+          "faults": 8,
+          "detected": 2,
+          "early": 1.0,
+          "mean_lead_days": 7.197916666666666,
+          "false_alerts_per_month": 0.37121951219512195,
+          "early_by_type": {
+            "mechanical": "0/3",
+            "heat_transfer": "0/3",
+            "cooling": "1/2"
+          }
+        },
+        "budget_1.0": {
+          "faults": 8,
+          "detected": 3,
+          "early": 1.0,
+          "mean_lead_days": 7.864583333333335,
+          "false_alerts_per_month": 0.8352439024390244,
+          "early_by_type": {
+            "mechanical": "0/3",
+            "heat_transfer": "0/3",
+            "cooling": "1/2"
+          }
+        }
+      }
+    },
+    "no_skill": {
+      "budget_0.5": {
+        "notify_every_days": 36,
+        "false_alerts_per_month": 0.49,
+        "expected_detected": 3.1,
+        "expected_early": 1.6
+      },
+      "budget_1.0": {
+        "notify_every_days": 18,
+        "false_alerts_per_month": 0.98,
+        "expected_detected": 6.2,
+        "expected_early": 3.1
+      }
+    },
+    "cooling": {
+      "positive_rows": 2688,
+      "negative_rows": 18272,
+      "independent_cooling_events": 2,
+      "15min": {
+        "auc": 0.802,
+        "distribution_overlap": 0.554,
+        "normal_p99": 15.8,
+        "share_of_cooling_rows_above_normal_p99": 0.144,
+        "share_above_p99_0_to_5_days_before": 0.308,
+        "share_above_p99_5_to_10_days_before": 0.091,
+        "share_above_p99_10_to_14_days_before": 0.007
+      },
+      "24h mean": {
+        "auc": 0.827,
+        "distribution_overlap": 0.437,
+        "normal_p99": 15.8,
+        "share_of_cooling_rows_above_normal_p99": 0.104,
+        "share_above_p99_0_to_5_days_before": 0.292,
+        "share_above_p99_5_to_10_days_before": 0.0,
+        "share_above_p99_10_to_14_days_before": 0.0
+      }
+    },
+    "cleaning": {
+      "invalid": {
+        "injected": 30,
+        "removed": 30,
+        "flagged_but_kept": 0,
+        "not_noticed": 0
+      },
+      "outlier": {
+        "injected": 60,
+        "removed": 58,
+        "flagged_but_kept": 2,
+        "not_noticed": 0
+      },
+      "frozen": {
+        "injected": 171,
+        "removed": 130,
+        "flagged_but_kept": 0,
+        "not_noticed": 41
+      },
+      "good_readings_removed": 7,
+      "good_readings_flagged_but_kept": 201,
+      "imputation_of_missing_cells": {
+        "COP": {
+          "cells": 147,
+          "mean_abs_error": 0.094,
+          "sensor_std": 0.365
+        },
+        "Chiller_Load_%": {
+          "cells": 158,
+          "mean_abs_error": 2.228,
+          "sensor_std": 12.501
+        },
+        "Humidity_%": {
+          "cells": 169,
+          "mean_abs_error": 1.751,
+          "sensor_std": 10.74
+        },
+        "Indoor_Temp_C": {
+          "cells": 144,
+          "mean_abs_error": 0.11,
+          "sensor_std": 0.376
+        },
+        "Outdoor_Temp_C": {
+          "cells": 144,
+          "mean_abs_error": 0.331,
+          "sensor_std": 4.435
+        },
+        "Power_kW": {
+          "cells": 173,
+          "mean_abs_error": 13.538,
+          "sensor_std": 76.67
+        },
+        "Return_Air_Temp_C": {
+          "cells": 140,
+          "mean_abs_error": 0.162,
+          "sensor_std": 0.393
+        },
+        "Supply_Air_Temp_C": {
+          "cells": 178,
+          "mean_abs_error": 0.181,
+          "sensor_std": 0.524
+        },
+        "Vibration_mm_s": {
+          "cells": 154,
+          "mean_abs_error": 0.119,
+          "sensor_std": 0.241
+        }
+      }
+    }
+  },
+  "v1_plus_setpoint": {
+    "labels": {
+      "train": {
+        "rows": 31488,
+        "fault_rows": 1080,
+        "fault_percent": 3.43,
+        "scored_rows": 29024,
+        "positive_rows": 10752,
+        "positive_percent": 37.0,
+        "fault_episodes": 8
+      },
+      "val": {
+        "rows": 10464,
+        "fault_rows": 416,
+        "fault_percent": 3.98,
+        "scored_rows": 8591,
+        "positive_rows": 4032,
+        "positive_percent": 46.9,
+        "fault_episodes": 3
+      },
+      "test": {
+        "rows": 10464,
+        "fault_rows": 432,
+        "fault_percent": 4.13,
+        "scored_rows": 8688,
+        "positive_rows": 4032,
+        "positive_percent": 46.4,
+        "fault_episodes": 3
+      }
+    },
+    "diversity": {
+      "disturbances_by_split": {
+        "capacity_dip": {
+          "test": 1,
+          "train": 3,
+          "val": 4
+        },
+        "efficiency_dip": {
+          "test": 1,
+          "train": 5,
+          "val": 2
+        },
+        "false_precursor": {
+          "test": 1,
+          "train": 3,
+          "val": 2
+        },
+        "heatwave": {
+          "test": 1,
+          "train": 3,
+          "val": 1
+        },
+        "high_occupancy": {
+          "test": 9,
+          "train": 8,
+          "val": 3
+        },
+        "sensor_bias": {
+          "test": 4,
+          "train": 4,
+          "val": 2
+        },
+        "setpoint_change": {
+          "test": 2,
+          "train": 9,
+          "val": 3
+        },
+        "sudden_demand": {
+          "test": 5,
+          "train": 7,
+          "val": 3
+        },
+        "vibration_spike": {
+          "test": 14,
+          "train": 32,
+          "val": 14
+        }
+      },
+      "sustained_dips": {
+        "efficiency_dip | train": {
+          "total": 5,
+          "clear_of_fault_episodes": 0,
+          "also_outside_14_day_window": 0
+        },
+        "efficiency_dip | val": {
+          "total": 2,
+          "clear_of_fault_episodes": 1,
+          "also_outside_14_day_window": 1
+        },
+        "efficiency_dip | test": {
+          "total": 1,
+          "clear_of_fault_episodes": 1,
+          "also_outside_14_day_window": 1
+        },
+        "capacity_dip | train": {
+          "total": 3,
+          "clear_of_fault_episodes": 1,
+          "also_outside_14_day_window": 1
+        },
+        "capacity_dip | val": {
+          "total": 4,
+          "clear_of_fault_episodes": 2,
+          "also_outside_14_day_window": 2
+        },
+        "capacity_dip | test": {
+          "total": 1,
+          "clear_of_fault_episodes": 1,
+          "also_outside_14_day_window": 1
+        }
+      },
+      "rows_by_phase": {
+        "test": {
+          "degradation": 4704,
+          "fault": 432,
+          "healthy": 2968,
+          "recovery": 492,
+          "temporary": 1868
+        },
+        "train": {
+          "degradation": 14784,
+          "fault": 1080,
+          "healthy": 7997,
+          "recovery": 808,
+          "temporary": 6819
+        },
+        "val": {
+          "degradation": 4704,
+          "fault": 416,
+          "healthy": 1943,
+          "recovery": 344,
+          "temporary": 3057
+        }
+      }
+    },
+    "auc": {
+      "Vibration_mm_s (24h mean)": {
+        "all_faults": 0.614,
+        "mechanical": 0.818,
+        "heat_transfer": 0.623,
+        "cooling": 0.665
+      },
+      "COP (24h mean)": {
+        "all_faults": 0.617,
+        "mechanical": 0.518,
+        "heat_transfer": 0.743,
+        "cooling": 0.631
+      },
+      "Output_per_load (24h mean)": {
+        "all_faults": 0.809,
+        "mechanical": 0.81,
+        "heat_transfer": 0.754,
+        "cooling": 0.888
+      },
+      "Supply_Air_Temp_C (24h mean)": {
+        "all_faults": 0.712,
+        "mechanical": 0.61,
+        "heat_transfer": 0.669,
+        "cooling": 0.93
+      }
+    },
+    "rules": {
+      "vibration 24h mean, high": {
+        "budget_0.5": {
+          "faults": 8,
+          "detected": 4,
+          "early": 3.0,
+          "mean_lead_days": 9.119791666666666,
+          "false_alerts_per_month": 0.46402439024390246,
+          "early_by_type": {
+            "mechanical": "2/3",
+            "heat_transfer": "0/3",
+            "cooling": "1/2"
+          }
+        },
+        "budget_1.0": {
+          "faults": 8,
+          "detected": 5,
+          "early": 4.0,
+          "mean_lead_days": 10.560416666666665,
+          "false_alerts_per_month": 0.9280487804878049,
+          "early_by_type": {
+            "mechanical": "2/3",
+            "heat_transfer": "1/3",
+            "cooling": "1/2"
+          }
+        }
+      },
+      "COP 24h mean, low": {
+        "budget_0.5": {
+          "faults": 8,
+          "detected": 7,
+          "early": 3.0,
+          "mean_lead_days": 7.011904761904761,
+          "false_alerts_per_month": 0.46402439024390246,
+          "early_by_type": {
+            "mechanical": "1/3",
+            "heat_transfer": "2/3",
+            "cooling": "0/2"
+          }
+        },
+        "budget_1.0": {
+          "faults": 8,
+          "detected": 8,
+          "early": 4.0,
+          "mean_lead_days": 6.959635416666666,
+          "false_alerts_per_month": 0.9280487804878049,
+          "early_by_type": {
+            "mechanical": "0/3",
+            "heat_transfer": "2/3",
+            "cooling": "2/2"
+          }
+        }
+      },
+      "output per load 24h mean, low": {
+        "budget_0.5": {
+          "faults": 8,
+          "detected": 7,
+          "early": 5.0,
+          "mean_lead_days": 9.130952380952381,
+          "false_alerts_per_month": 0.37121951219512195,
+          "early_by_type": {
+            "mechanical": "1/3",
+            "heat_transfer": "2/3",
+            "cooling": "2/2"
+          }
+        },
+        "budget_1.0": {
+          "faults": 8,
+          "detected": 8,
+          "early": 6.0,
+          "mean_lead_days": 8.799479166666668,
+          "false_alerts_per_month": 0.9280487804878049,
+          "early_by_type": {
+            "mechanical": "3/3",
+            "heat_transfer": "2/3",
+            "cooling": "1/2"
+          }
+        }
+      },
+      "supply air 24h mean, high": {
+        "budget_0.5": {
+          "faults": 8,
+          "detected": 5,
+          "early": 3.0,
+          "mean_lead_days": 7.027083333333333,
+          "false_alerts_per_month": 0.46402439024390246,
+          "early_by_type": {
+            "mechanical": "1/3",
+            "heat_transfer": "1/3",
+            "cooling": "1/2"
+          }
+        },
+        "budget_1.0": {
+          "faults": 8,
+          "detected": 7,
+          "early": 4.0,
+          "mean_lead_days": 7.965773809523809,
+          "false_alerts_per_month": 0.6496341463414634,
+          "early_by_type": {
+            "mechanical": "2/3",
+            "heat_transfer": "1/3",
+            "cooling": "1/2"
+          }
+        }
+      }
+    },
+    "no_skill": {
+      "budget_0.5": {
+        "notify_every_days": 36,
+        "false_alerts_per_month": 0.49,
+        "expected_detected": 3.1,
+        "expected_early": 1.6
+      },
+      "budget_1.0": {
+        "notify_every_days": 18,
+        "false_alerts_per_month": 0.98,
+        "expected_detected": 6.2,
+        "expected_early": 3.1
+      }
+    },
+    "cooling": {
+      "positive_rows": 2688,
+      "negative_rows": 18272,
+      "independent_cooling_events": 2,
+      "15min": {
+        "auc": 0.897,
+        "distribution_overlap": 0.356,
+        "normal_p99": 15.3,
+        "share_of_cooling_rows_above_normal_p99": 0.537,
+        "share_above_p99_0_to_5_days_before": 0.84,
+        "share_above_p99_5_to_10_days_before": 0.483,
+        "share_above_p99_10_to_14_days_before": 0.227
+      },
+      "24h mean": {
+        "auc": 0.93,
+        "distribution_overlap": 0.244,
+        "normal_p99": 15.19,
+        "share_of_cooling_rows_above_normal_p99": 0.62,
+        "share_above_p99_0_to_5_days_before": 0.898,
+        "share_above_p99_5_to_10_days_before": 0.5,
+        "share_above_p99_10_to_14_days_before": 0.422
+      }
+    },
+    "cleaning": {
+      "invalid": {
+        "injected": 30,
+        "removed": 30,
+        "flagged_but_kept": 0,
+        "not_noticed": 0
+      },
+      "outlier": {
+        "injected": 60,
+        "removed": 59,
+        "flagged_but_kept": 1,
+        "not_noticed": 0
+      },
+      "frozen": {
+        "injected": 171,
+        "removed": 130,
+        "flagged_but_kept": 0,
+        "not_noticed": 41
+      },
+      "good_readings_removed": 14,
+      "good_readings_flagged_but_kept": 182,
+      "imputation_of_missing_cells": {
+        "COP": {
+          "cells": 147,
+          "mean_abs_error": 0.094,
+          "sensor_std": 0.365
+        },
+        "Chiller_Load_%": {
+          "cells": 158,
+          "mean_abs_error": 2.247,
+          "sensor_std": 12.483
+        },
+        "Humidity_%": {
+          "cells": 169,
+          "mean_abs_error": 1.751,
+          "sensor_std": 10.74
+        },
+        "Indoor_Temp_C": {
+          "cells": 144,
+          "mean_abs_error": 0.112,
+          "sensor_std": 0.367
+        },
+        "Outdoor_Temp_C": {
+          "cells": 144,
+          "mean_abs_error": 0.331,
+          "sensor_std": 4.435
+        },
+        "Power_kW": {
+          "cells": 173,
+          "mean_abs_error": 13.951,
+          "sensor_std": 76.513
+        },
+        "Return_Air_Temp_C": {
+          "cells": 140,
+          "mean_abs_error": 0.163,
+          "sensor_std": 0.385
+        },
+        "Supply_Air_Temp_C": {
+          "cells": 178,
+          "mean_abs_error": 0.197,
+          "sensor_std": 0.475
+        },
+        "Vibration_mm_s": {
+          "cells": 154,
+          "mean_abs_error": 0.12,
+          "sensor_std": 0.248
+        }
+      }
+    }
+  },
+  "v2_without_setpoint": {
+    "labels": {
+      "train": {
+        "rows": 31488,
+        "fault_rows": 1080,
+        "fault_percent": 3.43,
+        "scored_rows": 29024,
+        "positive_rows": 10752,
+        "positive_percent": 37.0,
+        "fault_episodes": 8
+      },
+      "val": {
+        "rows": 10464,
+        "fault_rows": 416,
+        "fault_percent": 3.98,
+        "scored_rows": 8591,
+        "positive_rows": 4032,
+        "positive_percent": 46.9,
+        "fault_episodes": 3
+      },
+      "test": {
+        "rows": 10464,
+        "fault_rows": 432,
+        "fault_percent": 4.13,
+        "scored_rows": 8688,
+        "positive_rows": 4032,
+        "positive_percent": 46.4,
+        "fault_episodes": 3
+      }
+    },
+    "diversity": {
+      "disturbances_by_split": {
+        "capacity_dip": {
+          "test": 1,
+          "train": 5,
+          "val": 2
+        },
+        "efficiency_dip": {
+          "test": 3,
+          "train": 3,
+          "val": 2
+        },
+        "false_precursor": {
+          "test": 1,
+          "train": 4,
+          "val": 1
+        },
+        "heatwave": {
+          "test": 1,
+          "train": 3,
+          "val": 1
+        },
+        "high_occupancy": {
+          "test": 9,
+          "train": 8,
+          "val": 3
+        },
+        "sensor_bias": {
+          "test": 2,
+          "train": 5,
+          "val": 3
+        },
+        "sudden_demand": {
+          "test": 5,
+          "train": 7,
+          "val": 3
+        },
+        "vibration_spike": {
+          "test": 14,
+          "train": 32,
+          "val": 14
+        }
+      },
+      "sustained_dips": {
+        "efficiency_dip | train": {
+          "total": 3,
+          "clear_of_fault_episodes": 3,
+          "also_outside_14_day_window": 3
+        },
+        "efficiency_dip | val": {
+          "total": 2,
+          "clear_of_fault_episodes": 2,
+          "also_outside_14_day_window": 2
+        },
+        "efficiency_dip | test": {
+          "total": 3,
+          "clear_of_fault_episodes": 3,
+          "also_outside_14_day_window": 3
+        },
+        "capacity_dip | train": {
+          "total": 5,
+          "clear_of_fault_episodes": 5,
+          "also_outside_14_day_window": 5
+        },
+        "capacity_dip | val": {
+          "total": 2,
+          "clear_of_fault_episodes": 2,
+          "also_outside_14_day_window": 2
+        },
+        "capacity_dip | test": {
+          "total": 1,
+          "clear_of_fault_episodes": 1,
+          "also_outside_14_day_window": 1
+        }
+      },
+      "rows_by_phase": {
+        "test": {
+          "degradation": 4704,
+          "fault": 432,
+          "healthy": 2493,
+          "recovery": 492,
+          "temporary": 2343
+        },
+        "train": {
+          "degradation": 14784,
+          "fault": 1080,
+          "healthy": 8465,
+          "recovery": 808,
+          "temporary": 6351
+        },
+        "val": {
+          "degradation": 4704,
+          "fault": 416,
+          "healthy": 2410,
+          "recovery": 344,
+          "temporary": 2590
+        }
+      }
+    },
+    "auc": {
+      "Vibration_mm_s (24h mean)": {
+        "all_faults": 0.638,
+        "mechanical": 0.841,
+        "heat_transfer": 0.61,
+        "cooling": 0.706
+      },
+      "COP (24h mean)": {
+        "all_faults": 0.591,
+        "mechanical": 0.539,
+        "heat_transfer": 0.708,
+        "cooling": 0.611
+      },
+      "Output_per_load (24h mean)": {
+        "all_faults": 0.704,
+        "mechanical": 0.705,
+        "heat_transfer": 0.619,
+        "cooling": 0.829
+      },
+      "Supply_Air_Temp_C (24h mean)": {
+        "all_faults": 0.619,
+        "mechanical": 0.5,
+        "heat_transfer": 0.562,
+        "cooling": 0.885
+      }
+    },
+    "rules": {
+      "vibration 24h mean, high": {
+        "budget_0.5": {
+          "faults": 8,
+          "detected": 4,
+          "early": 3.0,
+          "mean_lead_days": 9.119791666666666,
+          "false_alerts_per_month": 0.46402439024390246,
+          "early_by_type": {
+            "mechanical": "2/3",
+            "heat_transfer": "0/3",
+            "cooling": "1/2"
+          }
+        },
+        "budget_1.0": {
+          "faults": 8,
+          "detected": 5,
+          "early": 4.0,
+          "mean_lead_days": 9.389583333333334,
+          "false_alerts_per_month": 0.9280487804878049,
+          "early_by_type": {
+            "mechanical": "2/3",
+            "heat_transfer": "1/3",
+            "cooling": "1/2"
+          }
+        }
+      },
+      "COP 24h mean, low": {
+        "budget_0.5": {
+          "faults": 8,
+          "detected": 6,
+          "early": 3.0,
+          "mean_lead_days": 5.701388888888889,
+          "false_alerts_per_month": 0.46402439024390246,
+          "early_by_type": {
+            "mechanical": "1/3",
+            "heat_transfer": "2/3",
+            "cooling": "0/2"
+          }
+        },
+        "budget_1.0": {
+          "faults": 8,
+          "detected": 6,
+          "early": 3.0,
+          "mean_lead_days": 8.593749999999998,
+          "false_alerts_per_month": 0.9280487804878049,
+          "early_by_type": {
+            "mechanical": "1/3",
+            "heat_transfer": "2/3",
+            "cooling": "0/2"
+          }
+        }
+      },
+      "output per load 24h mean, low": {
+        "budget_0.5": {
+          "faults": 8,
+          "detected": 4,
+          "early": 2.0,
+          "mean_lead_days": 5.203125,
+          "false_alerts_per_month": 0.46402439024390246,
+          "early_by_type": {
+            "mechanical": "1/3",
+            "heat_transfer": "0/3",
+            "cooling": "1/2"
+          }
+        },
+        "budget_1.0": {
+          "faults": 8,
+          "detected": 7,
+          "early": 4.0,
+          "mean_lead_days": 7.946428571428572,
+          "false_alerts_per_month": 0.9280487804878049,
+          "early_by_type": {
+            "mechanical": "1/3",
+            "heat_transfer": "1/3",
+            "cooling": "2/2"
+          }
+        }
+      },
+      "supply air 24h mean, high": {
+        "budget_0.5": {
+          "faults": 8,
+          "detected": 2,
+          "early": 1.0,
+          "mean_lead_days": 8.71875,
+          "false_alerts_per_month": 0.46402439024390246,
+          "early_by_type": {
+            "mechanical": "0/3",
+            "heat_transfer": "0/3",
+            "cooling": "1/2"
+          }
+        },
+        "budget_1.0": {
+          "faults": 8,
+          "detected": 5,
+          "early": 3.0,
+          "mean_lead_days": 6.53125,
+          "false_alerts_per_month": 0.9280487804878049,
+          "early_by_type": {
+            "mechanical": "1/3",
+            "heat_transfer": "1/3",
+            "cooling": "1/2"
+          }
+        }
+      }
+    },
+    "no_skill": {
+      "budget_0.5": {
+        "notify_every_days": 36,
+        "false_alerts_per_month": 0.49,
+        "expected_detected": 3.1,
+        "expected_early": 1.6
+      },
+      "budget_1.0": {
+        "notify_every_days": 18,
+        "false_alerts_per_month": 0.98,
+        "expected_detected": 6.2,
+        "expected_early": 3.1
+      }
+    },
+    "cooling": {
+      "positive_rows": 2688,
+      "negative_rows": 18272,
+      "independent_cooling_events": 2,
+      "15min": {
+        "auc": 0.855,
+        "distribution_overlap": 0.433,
+        "normal_p99": 15.7,
+        "share_of_cooling_rows_above_normal_p99": 0.243,
+        "share_above_p99_0_to_5_days_before": 0.512,
+        "share_above_p99_5_to_10_days_before": 0.148,
+        "share_above_p99_10_to_14_days_before": 0.025
+      },
+      "24h mean": {
+        "auc": 0.885,
+        "distribution_overlap": 0.381,
+        "normal_p99": 15.5,
+        "share_of_cooling_rows_above_normal_p99": 0.371,
+        "share_above_p99_0_to_5_days_before": 0.733,
+        "share_above_p99_5_to_10_days_before": 0.304,
+        "share_above_p99_10_to_14_days_before": 0.0
+      }
+    },
+    "cleaning": {
+      "invalid": {
+        "injected": 30,
+        "removed": 30,
+        "flagged_but_kept": 0,
+        "not_noticed": 0
+      },
+      "outlier": {
+        "injected": 60,
+        "removed": 58,
+        "flagged_but_kept": 2,
+        "not_noticed": 0
+      },
+      "frozen": {
+        "injected": 171,
+        "removed": 130,
+        "flagged_but_kept": 0,
+        "not_noticed": 41
+      },
+      "good_readings_removed": 7,
+      "good_readings_flagged_but_kept": 201,
+      "imputation_of_missing_cells": {
+        "COP": {
+          "cells": 147,
+          "mean_abs_error": 0.094,
+          "sensor_std": 0.36
+        },
+        "Chiller_Load_%": {
+          "cells": 158,
+          "mean_abs_error": 2.228,
+          "sensor_std": 12.501
+        },
+        "Humidity_%": {
+          "cells": 169,
+          "mean_abs_error": 1.751,
+          "sensor_std": 10.74
+        },
+        "Indoor_Temp_C": {
+          "cells": 144,
+          "mean_abs_error": 0.11,
+          "sensor_std": 0.376
+        },
+        "Outdoor_Temp_C": {
+          "cells": 144,
+          "mean_abs_error": 0.331,
+          "sensor_std": 4.435
+        },
+        "Power_kW": {
+          "cells": 173,
+          "mean_abs_error": 13.702,
+          "sensor_std": 76.548
+        },
+        "Return_Air_Temp_C": {
+          "cells": 140,
+          "mean_abs_error": 0.162,
+          "sensor_std": 0.393
+        },
+        "Supply_Air_Temp_C": {
+          "cells": 178,
+          "mean_abs_error": 0.197,
+          "sensor_std": 0.433
+        },
+        "Vibration_mm_s": {
+          "cells": 154,
+          "mean_abs_error": 0.119,
+          "sensor_std": 0.241
+        }
+      }
+    }
+  }
+}

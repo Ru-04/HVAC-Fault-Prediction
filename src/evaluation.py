@@ -53,7 +53,7 @@ def score_notifications(starts, onsets, fault, horizon=HORIZON):
     false = [s for s in unmatched if s + horizon <= n_rows]   # later ones are undetermined
     detected = [lead for lead in leads if lead is not None]
     return {
-        "faults": len(onsets),
+        "faults": len(onsets), "leads": leads,
         "detected": len(detected),
         "early": sum(lead >= 7 for lead in detected),
         "mean_lead_days": float(np.mean(detected)) if detected else None,

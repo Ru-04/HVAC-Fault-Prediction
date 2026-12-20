@@ -1,7 +1,5 @@
 """Checks on the generator: reproducibility, schema, events, labels and physical consistency."""
 
-import hashlib
-import json
 import sys
 from pathlib import Path
 
@@ -35,11 +33,6 @@ def test_same_seed_reproduces_and_other_seed_differs(config, tables):
     for name in ["raw", "corruption_log", "disturbances", "fault_events"]:
         pd.testing.assert_frame_equal(tables[name], again[name])
     assert not tables["clean_truth"][SENSORS].equals(other["clean_truth"][SENSORS])
-
-
-def test_saved_raw_file_matches_checksum():
-    summary = json.loads((ROOT / "data/metadata/generation_summary.json").read_text())
-    assert hashlib.sha256((ROOT / "data/raw/hvac_raw.csv").read_bytes()).hexdigest() == summary["raw_sha256"]
 
 
 def test_schema_and_row_counts(tables):

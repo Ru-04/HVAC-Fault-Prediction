@@ -11,7 +11,7 @@ import numpy as np
 import pandas as pd
 from matplotlib.colors import LinearSegmentedColormap
 
-from dataset_checks import ROOT, label_summary, load_all
+from dataset_checks import ROOT, label_summary, load_all, read_metadata, training_frame
 from generate_data import load_config
 from preprocessing import SENSORS, TRAIN_END, load_raw
 
@@ -172,14 +172,14 @@ def cooling(c):
 def temporary_versus_sustained(c):
     """Scenario 5: look-alikes that do not end in a fault, on the same scale as real degradation."""
     train, events = c["train"], c["events"]
-    table = pd.read_csv(ROOT / "data/metadata/disturbances.csv", parse_dates=["start", "end"])
+    table = read_metadata("disturbances", parse_dates=["start", "end"])
     margin = pd.Timedelta(days=5)
 
     def isolated(kind):
         """First training disturbance of this kind that does not touch a real fault episode."""
         for d in table[table["kind"] == kind].itertuples():
             clear = all(d.end < e.degradation_start or d.start > e.recovery_end for e in events.itertuples())
-            if kind != "false_precursor":   # keep it out of the false precursor windows as well
+            if kind not in ("false_precursor", "setpoint_change"):   # keep it out of false precursor windows
                 others = table[table["kind"] == "false_precursor"]
                 clear = clear and all(d.end + margin < o.start or d.start - margin > o.end for o in others.itertuples())
             if clear and d.start >= train.index[0] and d.end < train.index[-1]:
@@ -198,19 +198,22 @@ def temporary_versus_sustained(c):
         ax.plot(x, data[column].rolling(96, min_periods=24).mean(), color=color)
         ax.set_title(title)
 
-    fig, axes = plt.subplots(2, 3, figsize=(13, 5.8), sharey="row")
-    for row, column, kind, label, event in [
-        (0, "Vibration_mm_s", "vibration_spike", "Vibration spike", events.query("type == 'mechanical'").iloc[0]),
-        (1, "COP", "heatwave", "Heatwave", events.query("type == 'heat_transfer'").iloc[0]),
-    ]:
-        for col, (name, title) in enumerate([(kind, label), ("false_precursor", "False precursor")]):
+    fig, axes = plt.subplots(3, 3, figsize=(13, 8.4), sharey="row")
+    rows = [
+        ("Vibration_mm_s", "mechanical", [("vibration_spike", "Vibration spike"), ("false_precursor", "False precursor")]),
+        ("COP", "heat_transfer", [("efficiency_dip", "Efficiency dip"), ("false_precursor", "False precursor")]),
+        ("Supply_Air_Temp_C", "cooling", [("setpoint_change", "Set-point change"), ("capacity_dip", "Capacity dip")]),
+    ]
+    for row, (column, fault_type, pair) in enumerate(rows):
+        for col, (name, title) in enumerate(pair):
             d = isolated(name)
             show(axes[row, col], d.start, column, COLORS["temporary_abnormality"], f"{title}, {d.start:%b %Y} (no fault)")
             axes[row, col].axvspan(0, (d.end - d.start) / pd.Timedelta(days=1), color=COLORS["temporary_abnormality"],
                                    alpha=0.12, lw=0)
-        show(axes[row, 2], event.onset - 3 * margin, column, COLORS[event.type],
+        event = events[events["type"] == fault_type].iloc[0]
+        show(axes[row, 2], event.onset - 3 * margin, column, COLORS[fault_type],
              f"Real degradation before {event.event_id} (onset at day 15)")
-        axes[row, 0].set_ylabel(SHORT.get(column, "Output per load"))
+        axes[row, 0].set_ylabel(SHORT[column])
     for ax in axes[-1]:
         ax.set_xlabel("days (shaded: disturbance active)")
     fig.suptitle("Scenario 5, temporary abnormalities versus sustained deterioration (grey: reading; colour: 24 h mean)")
@@ -234,6 +237,29 @@ def scenario_comparison(c):
         ax.set_title(SHORT.get(column, "Output per load"))
     fig.suptitle("Five scenarios compared, pre-fault rows only (box: quartiles; whiskers: 2nd to 98th percentile)")
     fig.tight_layout()
+    return fig
+
+
+def cooling_overlap(c):
+    """How far supply air temperature separates cooling degradation from everything else."""
+    train, _, _, label, scored = training_frame(c["clean"], c["events"])
+    events = c["events"]
+    value = train["Supply_Air_Temp_C"].rolling(96, min_periods=48).mean()
+    cooling = events[(events["type"] == "cooling") & (events["onset"] <= train.index[-1])]
+    not_near = scored & (label == 0)        # same rows as the separability numbers; includes recovery
+    bins = np.arange(13.6, 17.01, 0.1)
+    fig, ax = plt.subplots(figsize=(9, 3.8))
+    ax.hist(value[not_near].dropna(), bins=bins, density=True, color=CONTEXT, alpha=0.7, label="No fault within 14 days")
+    for low, high, color, label in [(5, 14, "#84b9f3", "Cooling fault in 5 to 14 days"), (0, 5, "#0f4a96", "Cooling fault within 5 days")]:
+        rows = np.zeros(len(train), dtype=bool)
+        for onset in cooling["onset"]:
+            rows |= (train.index >= onset - pd.Timedelta(days=high)) & (train.index < onset - pd.Timedelta(days=low))
+        ax.hist(value[rows].dropna(), bins=bins, density=True, histtype="step", lw=1.8, color=color, label=label)
+    ax.axvline(value[not_near].quantile(0.99), color=INK, ls=":", lw=1)
+    ax.set_xlabel("supply air temperature, trailing 24 h mean, °C (dotted: 99th percentile without a fault)")
+    ax.set_yticks([])
+    ax.set_title(f"Cooling degradation against all other behaviour (training, {len(cooling)} cooling faults)")
+    ax.legend()
     return fig
 
 
@@ -291,7 +317,7 @@ def missing_and_gaps(c):
 
 def cleaning_before_after(c):
     raw = load_raw().drop_duplicates("Timestamp").set_index("Timestamp")
-    log = pd.read_csv(ROOT / "data/metadata/corruption_log.csv", parse_dates=["Timestamp"])
+    log = read_metadata("corruption_log", parse_dates=["Timestamp"])
     log = log[(log["Timestamp"] < TRAIN_END) & (log["column"] != "*")]
     fig, axes = plt.subplots(1, 3, figsize=(13, 3.2))
     for ax, issue in zip(axes, ["outlier", "invalid", "frozen"]):
@@ -310,8 +336,8 @@ def cleaning_before_after(c):
 
 
 def fault_and_label_share(c):
-    summary = label_summary(c["clean"], pd.read_csv(ROOT / "data/metadata/fault_events.csv",
-                            parse_dates=["onset", "fault_end"]), load_config())
+    summary = label_summary(c["clean"], read_metadata("fault_events", parse_dates=["onset", "fault_end"]),
+                            load_config())
     fig, ax = plt.subplots(figsize=(7, 3.6))
     x = np.arange(3)
     for offset, key, label, color in [(-0.2, "fault_percent", "Raw Fault = 1 rows", COLORS["mechanical"]),
@@ -334,6 +360,7 @@ FIGURES = {
     "09_scenario_temporary": temporary_versus_sustained, "10_scenario_comparison": scenario_comparison,
     "11_power_vs_load": power_versus_load, "12_missing_and_gaps": missing_and_gaps,
     "13_cleaning_before_after": cleaning_before_after, "14_fault_and_label_share": fault_and_label_share,
+    "15_cooling_overlap": cooling_overlap,
 }
 
 

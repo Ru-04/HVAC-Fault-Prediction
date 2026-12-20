@@ -33,3 +33,11 @@ def test_lead_time_and_false_alerts():
     result = score_notifications([96 * 2, onset - 96 * 10], [onset], fault)
     assert result["detected"] == 1 and result["early"] == 1 and result["mean_lead_days"] == 10
     assert round(result["false_alerts_per_month"], 3) == round(1 / (60 / 30.44), 3)
+
+
+def test_missed_fault_has_no_lead_and_late_alert_is_not_early():
+    fault = np.zeros(96 * 90, dtype=int)
+    onsets = [96 * 30, 96 * 70]
+    result = score_notifications([onsets[0] - 96 * 2], onsets, fault)
+    assert result["leads"] == [2, None]
+    assert result["detected"] == 1 and result["early"] == 0

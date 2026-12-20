@@ -1,6 +1,6 @@
-# Data quality report (M3)
+# Data quality report (M3), data version v2
 
-Produced by `src/preprocessing.py` and `src/dataset_checks.py`. Full numbers: `outputs/metrics/dataset_checks.json`.
+Produced by `src/preprocessing.py` and `src/dataset_checks.py`. Full numbers: `outputs/metrics/dataset_checks_v2.json`.
 
 ## 1. Before and after
 
@@ -11,17 +11,7 @@ Produced by `src/preprocessing.py` and `src/dataset_checks.py`. Full numbers: `o
 | Missing sensor cells | 1,407 | 0 outside gaps |
 | Gap rows | 240 missing from file | 240 present, left empty, `Fault` unknown |
 
-| Sensor | Raw min | Raw max | Raw std | Clean min | Clean max | Clean std |
-|--------|---------|---------|---------|-----------|-----------|-----------|
-| Outdoor_Temp_C | 0.58 | 46.44 | 4.44 | 13.8 | 38.4 | 4.43 |
-| Indoor_Temp_C | 21.31 | 25.6 | 0.37 | 22.5 | 25.6 | 0.37 |
-| Humidity_% | -999 | 139.15 | 13.45 | 31 | 99 | 10.74 |
-| Chiller_Load_% | -22.28 | 134.67 | 12.50 | 27 | 100 | 12.48 |
-| Supply_Air_Temp_C | -999 | 17.0 | 12.57 | 13.3 | 17.0 | 0.41 |
-| Return_Air_Temp_C | 19.61 | 24.04 | 0.39 | 20.6 | 23.8 | 0.39 |
-| Power_kW | -999 | 765.81 | 77.06 | 133 | 588 | 76.44 |
-| COP | 0 | 22 | 0.38 | 3.3 | 6.04 | 0.36 |
-| Vibration_mm_s | -1 | 2.77 | 0.25 | 0.01 | 2.77 | 0.25 |
+Minimum, maximum and standard deviation per sensor are under `quality` in the metrics file.
 
 ## 2. Decisions and reasons
 
@@ -32,37 +22,45 @@ Steps run in this order. Each uses only the current and earlier rows.
 | Types | Parse timestamps; force numbers | Guards against text in numeric columns |
 | Duplicates | Keep the first reading received | A later copy is not available at the time of the first |
 | Gaps | Reindex to the 15-minute grid; keep rows empty; flag `is_gap` | Inventing hours or days of data would be fiction. Unknown `Fault` is not set to 0 |
-| Invalid values | Wide fixed plausibility limits, set to missing | Physically impossible readings. Limits are assumptions, not equipment specifications |
-| Frozen sensor | 8 identical readings (2 h) | Noise makes long exact repeats unlikely |
-| Spikes | Further than 8 robust standard deviations from the previous 2 h median (trailing Hampel style) | Catches isolated jumps without looking ahead |
+| Invalid values | Wide fixed plausibility limits; remove | Physically impossible readings. Limits are assumptions, not equipment specifications |
+| Frozen sensor | Flag at 8 identical readings; remove at 8 to 11, learned per sensor. Load or humidity at 100% is exempt | A sensor that repeats naturally needs stronger evidence. Saturation is real |
+| Spikes | Distance from the previous 2 h median. Flag above 8 robust standard deviations; remove above the larger of that and twice the 99.9th percentile of training jumps | Catches isolated jumps without looking ahead; keeps plausible ones |
 | Vibration spikes | Flagged, **kept** | Short bursts can be real equipment behaviour |
 | Short holes | Forward fill up to 1 h | Sensors change slowly over an hour |
 | Longer holes | Training median for that month and hour | Keeps the daily and seasonal level without using the future |
 | Noise | Not smoothed | Rising variability is a fault signal. Rolling features handle noise later |
 
-Spike scales and medians are fitted on training rows only.
+Run lengths, spike thresholds and medians are fitted on training rows only.
+
+**Indicator columns** (causal, usable as features): `n_suspect_spike`, `n_suspect_frozen`, `n_imputed`: the number of sensors in that row that were flagged or filled.
 
 **Why not IQR or modified Z-score on the whole column:** they judge a reading against all history, so they flag degradation itself. On training data a global IQR rule would flag:
 
 | Sensor | Healthy rows | Degrading rows | Fault rows |
 |--------|--------------|----------------|------------|
-| Vibration | 0.21% | 7.1% | 31.4% |
-| Supply air | 0.33% | 8.2% | 27.5% |
-| COP | 0.01% | 0.39% | 8.8% |
+| Vibration | 0.17% | 8.6% | 33.6% |
+| Supply air | 0.00% | 2.7% | 8.6% |
+| COP | 0.00% | 0.33% | 6.2% |
 
 ## 3. How well the cleaner did
 
-The corruption log is used here for scoring only; the cleaner never reads it. Thresholds were set before scoring and were not tuned on these results. Counts cover rows outside gaps, over the whole period.
+The corruption log is used for scoring only; the cleaner never reads it. Counts cover rows outside gaps, over the whole period.
 
-| Injected issue | Cells | Removed | Note |
-|----------------|-------|---------|------|
-| Invalid | 30 | 30 | |
-| Outlier | 60 | 59 | 1 vibration spike kept by design |
-| Frozen | 171 | 130 | The first 7 readings of an interval cannot be detected causally |
+| Injected issue | Cells | Removed | Flagged, kept | Not noticed |
+|----------------|-------|---------|---------------|-------------|
+| Invalid | 30 | 30 | 0 | 0 |
+| Outlier | 60 | 58 | 2 | 0 |
+| Frozen | 171 | 130 | 0 | 41 (first readings of an interval) |
 
-**Good readings wrongly removed:** 33 (15 as spikes, 18 as frozen). All 15 spike removals were during a disturbance, degradation or fault, mostly indoor and return temperature. The count is very small, but the clustering is a real weakness of the rule.
+**Good readings:** 7 wrongly removed, 201 flagged but kept.
 
-**Imputation error for missing cells** (mean absolute error against sensor standard deviation): COP 0.09 / 0.36, load 2.2 / 12.5, power 14 / 76, supply air 0.20 / 0.41, vibration 0.12 / 0.25.
+**History:** the first submission removed 33 good readings. The rules above were changed after that audit and are scored on the same data, so the improvement is optimistic. Breakdown: [G2_review.md](G2_review.md), section 7, and `outputs/metrics/false_positives_*.csv` (from `python src/cleaning_audit.py`).
+
+**Known weaknesses**
+- A real sudden step larger than the spike threshold is removed for its first few readings. The 6 remaining spike removals are step edges of simulated sensor bias.
+- For 6 of 9 sensors the flag and remove thresholds coincide.
+
+**Imputation error for missing cells** (mean absolute error / sensor standard deviation): COP 0.09 / 0.37, load 2.2 / 12.5, power 13.5 / 77, supply air 0.18 / 0.52, vibration 0.12 / 0.24.
 
 ## 4. Class imbalance
 

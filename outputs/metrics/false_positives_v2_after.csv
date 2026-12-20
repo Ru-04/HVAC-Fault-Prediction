@@ -1,0 +1,8 @@
+timestamp,sensor,method,split,scenario,phase,disturbance,within_14d_before_fault,action,true_value,cleaned_value,error
+2026-10-27 06:30:00,Indoor_Temp_C,frozen,train,heat_transfer,degradation,,True,replaced by forward fill,23.2,23.2,0.0
+2026-05-28 23:00:00,Indoor_Temp_C,spike,train,mechanical,degradation,sensor_bias,True,replaced by forward fill,24.7,23.5,-1.2
+2026-05-28 23:15:00,Indoor_Temp_C,spike,train,mechanical,degradation,sensor_bias,True,replaced by forward fill,24.9,23.5,-1.4
+2026-05-28 23:30:00,Indoor_Temp_C,spike,train,mechanical,degradation,sensor_bias,True,replaced by forward fill,24.7,23.5,-1.2
+2026-05-28 23:45:00,Indoor_Temp_C,spike,train,mechanical,degradation,sensor_bias,True,replaced by forward fill,24.9,23.5,-1.4
+2026-05-29 09:00:00,Indoor_Temp_C,spike,train,mechanical,degradation,sensor_bias,True,replaced by forward fill,23.2,24.6,1.4
+2026-05-29 09:15:00,Indoor_Temp_C,spike,train,mechanical,degradation,sensor_bias,True,replaced by forward fill,23.4,24.6,1.2
