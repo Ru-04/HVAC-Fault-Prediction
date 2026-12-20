@@ -29,12 +29,13 @@ Test period, budget 0.5 per month, 3 faults (one of each type). Precision, recal
 
 - **The results are weak.** Average precision was about 0.82 on validation and 0.53 to 0.64 on test. All three models exceeded the false alert budget on test.
 - **The model chosen on validation (XGBoost) did not hold up**, and no model beat the vibration threshold on early warnings.
+- **Simple rules were as good at ranking risk:** the output-per-load and supply temperature thresholds (PR-AUC 0.61) beat both tree models; only the LSTM was higher.
 - **At a budget of 1 per month** XGBoost warned all 3 early, but its alert was open 93% of the time, which is not a usable warning.
 - **Why validation and test differ (likely, not proven):** validation is the hot season; efficiency and vibration separate the classes on validation but hardly on test; validation also chose the settings; and 3 faults make every number unstable.
 - **Ablation:** removing the capacity ratios, or everything derived from load, did not consistently change the picture.
 - **Scores are not calibrated probabilities** (Brier 0.26 to 0.35 against 0.25 for a constant guess). The "failure probability (%)" column is a risk score.
 
-**Unseen data, seed 100** (90 new days, configuration frozen before modelling, no refitting): 7-day-early warnings were Random Forest 2, XGBoost 1, LSTM 1 of 3, with 0.68, 0.34 and 0.68 false alerts per month. PR-AUC was 0.73 to 0.75 against a no-skill 0.65. The ranking changed again, so **there is no defensible best model**. If one is carried forward for study, I would take the LSTM (highest PR-AUC in both evaluations), accepting that it is the hardest to explain and did not lead on early warnings on seed 100.
+**Unseen data, seed 100** (90 new days, configuration frozen before modelling, no refitting): 7-day-early warnings were Random Forest 2, XGBoost 1, LSTM 1 of 3, with 0.68, 0.34 and 0.68 false alerts per month. PR-AUC was 0.73 to 0.75 for the models and 0.73 to 0.76 for single-signal rules, against a no-skill 0.65. The ranking changed again, so **there is no defensible best model**. If one is carried forward for study, I would take the LSTM (highest PR-AUC of the three models in both evaluations, though not above every rule on seed 100), accepting that it is the hardest to explain and did not lead on early warnings on seed 100.
 
 ![Lead time per test fault](../outputs/figures/20_test_lead_times.png)
 

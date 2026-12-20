@@ -26,6 +26,8 @@ Found by the AI's own tests and checks unless stated:
   the old version.
 - An empty test log was at first put down to the wrong cause; it was Windows running out of virtual memory.
 - The run instructions left out a script that a notebook depends on. Found by the clean rebuild.
+- Documents called the LSTM highest on average precision without saying that simple rules matched or nearly matched it.
+  Found in the final consistency check.
 - A working note linked false alerts to harmless dips; against the base rate the link is weak.
 
 Raised by me at the data review: no harmless dips in training, too little explanation of two very high scores, and good

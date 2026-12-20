@@ -13,6 +13,9 @@ more of a 90-day set. Measured as the share of the gap between no-skill and perf
 the LSTM 1. On test the order was LSTM 1, the trees 0. The supply temperature rule also got 2, the vibration rule 1
 (2 on test), and a schedule that ignores the sensors expects 0.75.
 
+**The single-signal rules rank risk as well as the models here:** their average precision is 0.73 to 0.76, the models'
+0.73 to 0.75.
+
 **The LSTM preference recorded before this check did not clearly hold.** It still has the highest average precision of
 the three main models, by about 0.02, but it warned fewer faults early than Random Forest and raised more false alerts
 than XGBoost. There is no defensible winner among the three.

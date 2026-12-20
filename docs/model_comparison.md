@@ -18,6 +18,9 @@ these methods would behave on a real chiller.
 6. **Scores are not calibrated probabilities** (see Calibration). `failure_probability_percent` is a risk score.
 7. **On a new seed-100 set the ranking changed again** (Random Forest 2 of 3 early, XGBoost and LSTM 1; see the
    robustness check). No model is consistently best.
+8. **One-signal rules match the models on average precision outside validation.** On test the output/load and supply
+   temperature rules (0.61) beat both tree models, and only the LSTM (0.64) is higher. On seed 100 the four rules score
+   0.73 to 0.76, level with the three models (0.73 to 0.75).
 
 With 3 test faults, one fault is 33 percentage points. No difference in event counts here is statistically meaningful.
 
@@ -148,17 +151,17 @@ One fault of each type: these counts describe three episodes, not a model's abil
 In the simulator `COP x power / load` recovers available capacity, so the models were also trained without those
 ratios, and without anything derived from load.
 
-| Model | Features | Inputs | Validation AP | Test AP | Early at 0.5 | Detected at 0.5 | False alerts / month |
-|---|---|---|---|---|---|---|---|
-| Random Forest | all | 70 | 0.814 | 0.562 | 0 | 3 | 0.84 |
-| Random Forest | without capacity ratios | 64 | 0.784 | 0.608 | 1 | 3 | 1.68 |
-| Random Forest | without load-derived | 58 | 0.794 | 0.615 | 1 | 3 | 0.84 |
-| XGBoost | all | 70 | 0.823 | 0.527 | 0 | 3 | 1.12 |
-| XGBoost | without capacity ratios | 64 | 0.833 | 0.585 | 2 | 3 | 0.56 |
-| XGBoost | without load-derived | 58 | 0.837 | 0.595 | 1 | 3 | 1.40 |
-| LSTM | all | 24 | 0.818 | 0.635 | 1 | 3 | 0.56 |
-| LSTM | without capacity ratios | 23 | 0.802 | 0.588 | 1 | 3 | 0.28 |
-| LSTM | without load-derived | 19 | 0.748 | 0.623 | 1 | 3 | 0.84 |
+| Model | Features | Inputs | Validation AP | Test AP | Test at 0.5: early, FA/month | Test at 1.0: early, FA/month | Seed 100 AP | Seed 100 at 0.5: early, FA/month | Seed 100 at 1.0: early, FA/month |
+|---|---|---|---|---|---|---|---|---|---|
+| Random Forest | all | 70 | 0.814 | 0.562 | 0, 0.84 | 2, 0.84 | 0.735 | 2, 0.68 | 0, 1.35 |
+| Random Forest | without capacity ratios | 64 | 0.784 | 0.608 | 1, 1.68 | 2, 1.40 | 0.740 | 2, 0.34 | 1, 1.01 |
+| Random Forest | without load-derived | 58 | 0.794 | 0.615 | 1, 0.84 | 1, 0.84 | 0.834 | 0, 0.34 | 1, 0.68 |
+| XGBoost | all | 70 | 0.823 | 0.527 | 0, 1.12 | 3, 1.40 | 0.728 | 1, 0.34 | 1, 0.68 |
+| XGBoost | without capacity ratios | 64 | 0.833 | 0.585 | 2, 0.56 | 1, 1.12 | 0.773 | 1, 0.34 | 1, 1.01 |
+| XGBoost | without load-derived | 58 | 0.837 | 0.595 | 1, 1.40 | 2, 0.84 | 0.816 | 1, 0.34 | 1, 0.34 |
+| LSTM | all | 24 | 0.818 | 0.635 | 1, 0.56 | 1, 0.56 | 0.753 | 1, 0.68 | 1, 0.68 |
+| LSTM | without capacity ratios | 23 | 0.802 | 0.588 | 1, 0.28 | 0, 0.84 | 0.733 | 1, 0.68 | 1, 0.68 |
+| LSTM | without load-derived | 19 | 0.748 | 0.623 | 1, 0.84 | 2, 1.12 | 0.862 | 3, 0.34 | 3, 0.68 |
 
 Removing the features does not consistently hurt: the largest loss is the LSTM without load-derived inputs on
 validation (0.82 to 0.75), which mostly disappears on test (0.64 to 0.62). The differences are within what 3 faults can
@@ -251,7 +254,30 @@ Fixed-schedule values are expected values.
 | Always alert | 0.46 → 0.65 | 0 → 0 | 0.00 → 0.00 | 1 → 0 | 1.12 → 1.01 |
 | Fixed schedule | - → - | 0.76 → 0.75 | 0.49 → 0.37 | 1.52 → 1.50 | 0.97 → 0.74 |
 
-### Per fault at budget 0.5
+### All metrics, thresholds for 0.5 false alerts per month
+
+| Approach | AP | Precision | Recall | F1 | False positive rate | Train s | Predict s |
+|---|---|---|---|---|---|---|---|
+| Random Forest | 0.735 | 0.78 | 0.39 | 0.52 | 0.21 | 5.5 | 0.07 |
+| XGBoost | 0.728 | 0.72 | 0.27 | 0.39 | 0.20 | 1.9 | 0.01 |
+| LSTM | 0.753 | 0.66 | 0.30 | 0.41 | 0.29 | 28.5 | 1.49 |
+| Vibration rule | 0.739 | 0.82 | 0.19 | 0.31 | 0.08 | - | - |
+| COP rule | 0.755 | 0.00 | 0.00 | 0.00 | 0.02 | - | - |
+| Supply temp. rule | 0.758 | 0.78 | 0.38 | 0.51 | 0.21 | - | - |
+| Output/load rule | 0.729 | 0.89 | 0.28 | 0.43 | 0.07 | - | - |
+| Always alert | 0.653 | 0.00 | 0.00 | 0.00 | 0.00 | - | - |
+
+| Approach | Detected | Early (7 d+) | Late | Missed | Mean lead d | Median lead d | False alerts / month | True | False | Duplicate | Undetermined | Time in alert |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Random Forest | 3 | 2 | 1 | 0 | 7.2 | 7.0 | 0.68 | 4 | 2 | 1 | 2 | 36% |
+| XGBoost | 2 | 1 | 1 | 1 | 6.6 | 6.6 | 0.34 | 3 | 1 | 1 | 2 | 34% |
+| LSTM | 2 | 1 | 1 | 1 | 4.9 | 4.9 | 0.68 | 2 | 2 | 0 | 2 | 24% |
+| Vibration rule | 1 | 1 | 0 | 2 | 9.4 | 9.4 | 0.34 | 2 | 1 | 1 | 1 | 20% |
+| COP rule | 0 | 0 | 0 | 3 | - | - | 0.00 | 0 | 0 | 0 | 0 | 5% |
+| Supply temp. rule | 2 | 2 | 0 | 1 | 10.2 | 10.2 | 0.68 | 2 | 2 | 0 | 0 | 28% |
+| Output/load rule | 2 | 1 | 1 | 1 | 4.7 | 4.7 | 0.00 | 2 | 0 | 0 | 1 | 20% |
+| Always alert | 0 | 0 | 0 | 3 | - | - | 0.00 | 0 | 0 | 0 | 0 | 0% |
+| Fixed schedule | 1.50 | 0.75 | 0.75 | 1.50 | - | - | 0.37 | - | 1.10 | - | - | - |
 
 | Approach | S01 mechanical | S02 cooling | S03 heat transfer |
 |---|---|---|---|
@@ -263,6 +289,42 @@ Fixed-schedule values are expected values.
 | Supply temp. rule | early, 13.2 d | early, 7.3 d | missed |
 | Output/load rule | missed | early, 7.8 d | late, 1.6 d |
 | Always alert | missed | missed | missed |
+
+### All metrics, thresholds for 1.0 false alerts per month
+
+| Approach | AP | Precision | Recall | F1 | False positive rate | Train s | Predict s |
+|---|---|---|---|---|---|---|---|
+| Random Forest | 0.735 | 0.73 | 1.00 | 0.84 | 0.70 | 5.5 | 0.07 |
+| XGBoost | 0.728 | 0.67 | 1.00 | 0.80 | 0.92 | 1.9 | 0.01 |
+| LSTM | 0.753 | 0.66 | 0.30 | 0.41 | 0.29 | 28.5 | 1.49 |
+| Vibration rule | 0.739 | 0.72 | 0.63 | 0.67 | 0.47 | - | - |
+| COP rule | 0.755 | 0.81 | 0.11 | 0.19 | 0.05 | - | - |
+| Supply temp. rule | 0.758 | 0.65 | 1.00 | 0.79 | 1.00 | - | - |
+| Output/load rule | 0.729 | 0.86 | 0.33 | 0.48 | 0.10 | - | - |
+| Always alert | 0.653 | 0.65 | 1.00 | 0.79 | 1.00 | - | - |
+
+| Approach | Detected | Early (7 d+) | Late | Missed | Mean lead d | Median lead d | False alerts / month | True | False | Duplicate | Undetermined | Time in alert |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Random Forest | 3 | 0 | 3 | 0 | 2.4 | 2.1 | 1.35 | 3 | 4 | 0 | 1 | 80% |
+| XGBoost | 3 | 1 | 2 | 0 | 5.4 | 2.1 | 0.68 | 3 | 2 | 0 | 1 | 87% |
+| LSTM | 2 | 1 | 1 | 1 | 4.9 | 4.9 | 0.68 | 2 | 2 | 0 | 2 | 24% |
+| Vibration rule | 3 | 2 | 1 | 0 | 7.7 | 10.9 | 1.01 | 4 | 3 | 1 | 1 | 55% |
+| COP rule | 1 | 0 | 1 | 2 | 2.3 | 2.3 | 0.00 | 1 | 0 | 0 | 0 | 9% |
+| Supply temp. rule | 3 | 1 | 2 | 0 | 5.2 | 1.6 | 0.68 | 3 | 2 | 0 | 1 | 86% |
+| Output/load rule | 2 | 2 | 0 | 1 | 10.5 | 10.5 | 0.00 | 3 | 0 | 1 | 2 | 25% |
+| Always alert | 3 | 0 | 3 | 0 | 1.0 | 0.9 | 1.01 | 3 | 3 | 0 | 1 | 88% |
+| Fixed schedule | 3 | 1.50 | 1.50 | 0 | - | - | 0.74 | - | 2.20 | - | - | - |
+
+| Approach | S01 mechanical | S02 cooling | S03 heat transfer |
+|---|---|---|---|
+| Random Forest | late, 0.4 d | late, 4.8 d | late, 2.1 d |
+| XGBoost | late, 0.4 d | early, 13.6 d | late, 2.1 d |
+| LSTM | missed | early, 8.2 d | late, 1.6 d |
+| Vibration rule | late, 0.4 d | early, 11.8 d | early, 10.9 d |
+| COP rule | late, 2.3 d | missed | missed |
+| Supply temp. rule | late, 0.4 d | early, 13.6 d | late, 1.6 d |
+| Output/load rule | missed | early, 8.1 d | early, 12.8 d |
+| Always alert | late, 0.9 d | late, 0.1 d | late, 2.1 d |
 
 ### What the seed-100 check shows
 
@@ -278,6 +340,9 @@ more of a 90-day set. Measured as the share of the gap between no-skill and perf
 **The ranking changed again.** At budget 0.5, Random Forest warned 2 of 3 faults at least 7 days early, XGBoost 1 and
 the LSTM 1. On test the order was LSTM 1, the trees 0. The supply temperature rule also got 2, the vibration rule 1
 (2 on test), and a schedule that ignores the sensors expects 0.75.
+
+**The single-signal rules rank risk as well as the models here:** their average precision is 0.73 to 0.76, the models'
+0.73 to 0.75.
 
 **The LSTM preference recorded before this check did not clearly hold.** It still has the highest average precision of
 the three main models, by about 0.02, but it warned fewer faults early than Random Forest and raised more false alerts

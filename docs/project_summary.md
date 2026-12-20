@@ -24,7 +24,8 @@ simple rules, a second unseen dataset, four notebooks and automated tests includ
 1. Validation numbers (about 0.82 average precision) greatly overstated test performance (0.53 to 0.64).
 2. No model was consistently best: the ranking differed between validation, test and seed 100.
 3. Simple rules were competitive. On test, the vibration rule warned more faults early than any model, with more false
-   alerts.
+   alerts, and two rules had higher average precision than both tree models. On seed 100 the rules matched all three
+   models on average precision.
 4. Removing the features that exploit a simulator identity did not change the conclusion.
 5. A tighter false alert budget on validation did not guarantee it on new data.
 6. The model scores are not probabilities.
@@ -32,7 +33,8 @@ simple rules, a second unseen dataset, four notebooks and automated tests includ
 ## Which model, and why
 
 **None for deployment.** XGBoost was the validation choice and is recorded as such. For further study the LSTM is the
-candidate: highest average precision on test and seed 100 and the fewest false alerts among models on test. Against it:
+candidate: highest average precision of the three models on test and seed 100, and the fewest false alerts among
+models on test. Against it:
 it led on early warnings on test only by 1 fault to 0, not on seed 100, it is the hardest to explain, and the preference
 uses test results.
 

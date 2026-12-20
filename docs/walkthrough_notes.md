@@ -53,7 +53,7 @@ so it is optimistic. It is also the hot season, and efficiency and vibration har
 faults each, I cannot separate these reasons.
 
 **Which model would you choose?** None for deployment. XGBoost was my validation choice and it did not hold. The LSTM had
-the best average precision on test and on seed 100, but it did not lead on early warnings on seed 100, and preferring it
+the best average precision of the three models on test and on seed 100 (rules matched it on seed 100), but it did not lead on early warnings on seed 100, and preferring it
 uses test results.
 
 **Why not tune more until test improves?** Then test is no longer a test. Seed 100 would also lose its meaning.

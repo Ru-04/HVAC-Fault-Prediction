@@ -7,3 +7,6 @@ __pycache__/
 # Derived from the raw data, rebuilt by the pipeline
 data/processed/
 data/scenarios/
+
+# Local review packages
+dist/

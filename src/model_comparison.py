@@ -110,18 +110,24 @@ def validation_table(frozen):
 
 
 def ablation_table(frozen, results):
-    part = results[results["budget"] == 0.5].set_index("approach")
+    sets = {"Test": results}
+    if (METRICS / "stress_results.csv").exists():
+        sets["Seed 100"] = pd.read_csv(METRICS / "stress_results.csv")
     names = {"all": "all", "no_ratio": "without capacity ratios", "no_load": "without load-derived"}
     rows = []
     for kind, label in [("rf", "Random Forest"), ("xgb", "XGBoost"), ("lstm", "LSTM")]:
         for variant, text in names.items():
             key = f"{kind}|{variant}"
-            r = part.loc[key]
-            rows.append({"Model": label, "Features": text, "Inputs": len(frozen["approaches"][key]["features"]),
-                         "Validation AP": number(frozen["approaches"][key]["average_precision"], 3),
-                         "Test AP": number(r["average_precision"], 3), "Early at 0.5": count(r["early"]),
-                         "Detected at 0.5": count(r["detected"]),
-                         "False alerts / month": number(r["false_alerts_per_month"])})
+            row = {"Model": label, "Features": text, "Inputs": len(frozen["approaches"][key]["features"]),
+                   "Validation AP": number(frozen["approaches"][key]["average_precision"], 3)}
+            for name, table in sets.items():
+                for budget in [0.5, 1.0]:
+                    r = table[(table["approach"] == key) & (table["budget"] == budget)].iloc[0]
+                    if budget == 0.5:
+                        row[f"{name} AP"] = number(r["average_precision"], 3)
+                    row[f"{name} at {budget}: early, FA/month"] = \
+                        f"{count(r['early'])}, {number(r['false_alerts_per_month'])}"
+            rows.append(row)
     return markdown(pd.DataFrame(rows))
 
 
@@ -199,9 +205,21 @@ Fixed-schedule values are expected values.
 
 {markdown(pd.DataFrame(rows))}
 
-### Per fault at budget 0.5
+### All metrics, thresholds for 0.5 false alerts per month
+
+{row_table(results, 0.5)}
+
+{event_table(results, 0.5)}
 
 {fault_table(per_fault, 0.5)}
+
+### All metrics, thresholds for 1.0 false alerts per month
+
+{row_table(results, 1.0)}
+
+{event_table(results, 1.0)}
+
+{fault_table(per_fault, 1.0)}
 
 {notes}
 """
@@ -248,6 +266,9 @@ these methods would behave on a real chiller.
 6. **Scores are not calibrated probabilities** (see Calibration). `failure_probability_percent` is a risk score.
 7. **On a new seed-100 set the ranking changed again** (Random Forest 2 of 3 early, XGBoost and LSTM 1; see the
    robustness check). No model is consistently best.
+8. **One-signal rules match the models on average precision outside validation.** On test the output/load and supply
+   temperature rules (0.61) beat both tree models, and only the LSTM (0.64) is higher. On seed 100 the four rules score
+   0.73 to 0.76, level with the three models (0.73 to 0.75).
 
 With 3 test faults, one fault is 33 percentage points. No difference in event counts here is statistically meaningful.
 
