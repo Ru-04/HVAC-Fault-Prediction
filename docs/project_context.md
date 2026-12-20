@@ -17,6 +17,9 @@ M0 to M2 done. M3 has been corrected after the first G2 review and is waiting at
 | 2026-12-20 | Two-tier cleaning (flag or remove) | G2 review: 33 good readings removed (user request) |
 | 2026-12-20 | Feature ablation on capacity ratios and load is required | G2 review (user decision) |
 | 2026-12-20 | Local Git, no remote | User decision; assignment confidentiality |
+| 2026-12-20 | **G2 approved**; data v2 frozen including set-point changes | User decision. No simulator changes to improve model results |
+| 2026-12-20 | M4 to M8 run without pauses; G3 passes if verification passes | User pre-authorisation |
+| 2026-12-20 | Seed-100 set: 90 days (2027-07-01 to 09-28), 3 faults, same physics and ranges as v2, counts scaled. Frozen before modelling | Feasibility checked with seeds 900 to 929 only; seed 100 not generated until M7 |
 
 ## Completed
 ### M0: setup

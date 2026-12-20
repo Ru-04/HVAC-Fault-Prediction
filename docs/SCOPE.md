@@ -1,6 +1,6 @@
 # HVAC Chiller Fault Prediction: Scope and Milestones
 
-**Version:** 1.2 (1.1 approved; 1.2 records the G2 corrective actions)
+**Version:** 1.3 (G2 approved 2026-12-20)
 **Last updated:** 2026-12-20
 
 ## 0. How to use this document
@@ -100,8 +100,8 @@ Models are not required to beat them; the comparison is reported as measured.
 | M0 Setup and scope | | | Done |
 | M1 Data specification | 1 | **G1** | Done |
 | M2 Data generation | 2 | | Done |
-| M3 Cleaning and EDA | 3 | **G2** | Awaiting approval (second submission) |
-| M4 Features, target, split | 4, 5 | | Not started |
+| M3 Cleaning and EDA | 3 | **G2** | Done (G2 approved) |
+| M4 Features, target, split | 4, 5 | | In progress |
 | M5 Modeling | 6 | **G3** | Not started |
 | M6 Evaluation and interpretability | 7 | | Not started |
 | M7 Robustness test | 8 | | Not started |
@@ -161,7 +161,7 @@ Status values: Not started, In progress, Awaiting approval, Done.
 - [x] [M] Updated [G2_review.md](G2_review.md)
 
 **Done when:** every cleaning step has a written reason.
-**Gate G2:** approve data quality and realism before features or models.
+**Gate G2:** approve data quality and realism before features or models. **Passed 2026-12-20**: keep data v2 including set-point changes; accept the documented limitations.
 **Be ready to answer:** Why this fill method? How did you tell a sensor error from a real fault signal?
 
 ### M4: Features, target and split
@@ -188,7 +188,7 @@ Status values: Not started, In progress, Awaiting approval, Done.
 - [ ] [M] `src/train_models.py`, saved models, `notebooks/03_model_training.ipynb`
 
 **Done when:** models and thresholds are saved and listed in `project_context.md`.
-**Gate G3 (added to the brief):** confirm the model freeze before the test period is scored.
+**Gate G3 (added to the brief):** confirm the model freeze before the test period is scored. Pre-authorised by the user on 2026-12-20, on condition that all verification checks pass and are recorded in `docs/G3_verification.md`.
 **Be ready to answer:** How does boosting differ from bagging? What does the LSTM see that the trees do not?
 
 ### M6: Evaluation and interpretability
@@ -259,3 +259,4 @@ The assignment suggests 3 to 4 hours. The [M] plus [S] scope is much larger than
 | 2026-12-20 | 1.0 | D1 to D3 approved (D3 changed to Python 3.12); D4, D5 taken as approved. Rule 11 refined to spawned generators. Added the undetermined-alert rule |
 | 2026-12-20 | 1.1 | G1 passed. D4 set to 0.5 (primary) and 1 per month; D5 approved. Rule 7 extended. LSTM removed from the cut order. No-skill comparator added |
 | 2026-12-20 | 1.2 | G2 corrective actions: data version v2 (fault-free dips, set-point changes); two-tier cleaning; supply-air and output-per-load baselines; feature ablation moved from [C] to [M]; per-type counts; local Git |
+| 2026-12-20 | 1.3 | G2 approved. Data v2 frozen; no changes to the simulator from model results. Autonomous execution of M4 to M8 authorised, G3 pre-authorised after verification. Seed-100 configuration frozen before modelling (`config/generation_config_stress.json`). Known limitation: some validation and test readings were inspected while the cleaning rules were refined, so the test result is not fully untouched; seed 100 is the untouched check |
