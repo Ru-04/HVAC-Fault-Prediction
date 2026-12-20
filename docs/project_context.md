@@ -61,6 +61,18 @@ M0 to M2 done. M3 has been corrected after the first G2 review and is waiting at
 - **Verified:** 8 feature and target tests passed (future readings never change past features; training-only fitting; no dependence on `Fault`; labels match the event schedule; purge).
 - **Be ready to explain:** why purge 14 days; why unknown is not 0; why residual features; why raw weather columns are a risk.
 
+### M5: models, and G3
+- **Built:** `src/modeling.py`, `src/train_models.py`, `src/select_thresholds.py`, `src/verify_g3.py`, nine models in `models/`, `models/frozen.json`. [G3_verification.md](G3_verification.md).
+- **Search:** Random Forest 8 settings, XGBoost 8, LSTM 4; chosen by validation average precision. Ablation variants reuse the chosen settings.
+- **LSTM choices:** 24 inputs, 192 steps, one layer, dropout 0.3, training sequences every hour (neighbours overlap 99%), standardised on training rows, no sequence across a gap longer than 1 h.
+- **Class weighting:** tried for all three. Chosen: weighted for Random Forest and XGBoost, unweighted for LSTM. Differences are within the noise of 3 validation faults.
+- **Fair comparison:** every approach is scored and alerted on the same rows (a reading exists, 7 days of history, 48 h without a long gap).
+- **Validation choice, named before any test score:** XGBoost.
+- **Found:** at 1 false alert per month several operating points keep an alert open most of the time. Ablated variants often score as well as the full ones on validation.
+- **Errors caught and corrected:** the LSTM scaler indexed rows as columns (the run failed while its wrapper reported success); a count was not JSON serialisable; the alert loop was slow and was rewritten, with a test against the old logic.
+- **G3:** all checks passed; passed under the user's pre-authorisation on 2026-12-20.
+- **Be ready to explain:** bagging against boosting; why early stopping on 3 validation faults is fragile; why a low threshold can look good.
+
 ## Reproduce
 ```
 python src/generate_data.py
@@ -68,6 +80,11 @@ python src/generate_data.py --config config/generation_config_v1.json
 python src/preprocessing.py
 python src/dataset_checks.py
 python src/features.py
+python src/train_models.py rf
+python src/train_models.py xgb
+python src/train_models.py lstm
+python src/select_thresholds.py
+python src/verify_g3.py
 python src/eda.py
 python src/version_compare.py
 python src/cleaning_audit.py --label after
@@ -77,6 +94,7 @@ pytest tests
 ## Known environment issues
 - scikit-learn is held at 1.8.0: Windows Smart App Control blocked a file in 1.10.0. No security setting was changed.
 - One Keras test run stalled for 10 minutes on first use after installation. Later runs passed. Cause unknown.
+- Windows ran out of virtual memory (WSL holds about 15 GB) when nine test processes ran at once, and processes died without output. Run at most three at a time.
 - 2026-12-20: Application Control blocked a matplotlib file once during a parallel test run (3 environment tests failed; four other processes wrote no output, cause unknown). An immediate re-run passed all 38. No security setting was changed. M8 (clean run from a fresh environment) should watch for this.
 
 ## Assumptions

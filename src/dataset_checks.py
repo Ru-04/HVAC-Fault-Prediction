@@ -13,7 +13,7 @@ import numpy as np
 import pandas as pd
 from sklearn.metrics import roc_auc_score
 
-from evaluation import (HORIZON, STEPS_PER_DAY, future_onset_label, notifications, onset_positions,
+from evaluation import (HORIZON, STEPS_PER_DAY, future_onset_label, notifications, onset_positions, no_skill_baseline,
                         score_notifications)
 from generate_data import data_paths, generate, load_config
 from preprocessing import SENSORS, TRAIN_END, load_raw
@@ -140,25 +140,6 @@ def threshold_baselines(train, events, onsets, fault, budgets=(0.5, 1.0)):
                                 f"/{n}" for t, n in totals.items()}
             out[rule][f"budget_{budget}"] = {**{k: v for k, v in best.items() if k != "leads"},
                                              "early_by_type": early_by_type}
-    return out
-
-
-def no_skill_baseline(onsets, fault, budgets=(0.5, 1.0)):
-    """Chance level: notify every P days, ignoring all sensors, averaged over every start offset.
-    P is the shortest whole number of days whose mean false alert rate fits the budget."""
-    out, n = {}, len(fault)
-    for budget in budgets:
-        for days in range(14, 121):
-            period = days * STEPS_PER_DAY
-            runs = [score_notifications(list(range(offset, n, period)), onsets, fault)
-                    for offset in range(0, period, STEPS_PER_DAY // 4)]
-            false_rate = float(np.mean([r["false_alerts_per_month"] for r in runs]))
-            if false_rate <= budget:
-                out[f"budget_{budget}"] = {
-                    "notify_every_days": days, "false_alerts_per_month": round(false_rate, 2),
-                    "expected_detected": round(float(np.mean([r["detected"] for r in runs])), 1),
-                    "expected_early": round(float(np.mean([r["early"] for r in runs])), 1)}
-                break
     return out
 
 

@@ -1,0 +1,232 @@
+{
+ "kind": "lstm",
+ "seed": 42,
+ "validation_positive_share": 0.48784029038112525,
+ "training_rows": 27970,
+ "validation_rows": 8265,
+ "variants": {
+  "all": {
+   "settings": {
+    "units": 32,
+    "weighted": false
+   },
+   "features": [
+    "outdoor_temp",
+    "indoor_temp",
+    "humidity",
+    "load",
+    "supply_temp",
+    "return_temp",
+    "power",
+    "cop",
+    "vibration",
+    "cooling_dt",
+    "power_per_load",
+    "output_per_load",
+    "cop_dev",
+    "supply_dev",
+    "indoor_dev",
+    "vibration_dev",
+    "cop_load_resid",
+    "power_load_resid",
+    "hour_sin",
+    "hour_cos",
+    "imputed_24h",
+    "vibration_change_7d",
+    "cop_dev_change_7d",
+    "supply_dev_change_7d"
+   ],
+   "validation_average_precision": 0.8183667325649635,
+   "train_seconds": 28.5,
+   "epochs": 8,
+   "best_epoch": 3,
+   "history": {
+    "loss": [
+     0.57761,
+     0.39924,
+     0.24483,
+     0.17417,
+     0.39115,
+     0.25247,
+     0.24303,
+     0.20162
+    ],
+    "pr_auc": [
+     0.67504,
+     0.85992,
+     0.93928,
+     0.96378,
+     0.87371,
+     0.94393,
+     0.93493,
+     0.9457
+    ],
+    "val_loss": [
+     0.57742,
+     0.60658,
+     0.65521,
+     0.84445,
+     0.64953,
+     0.69705,
+     0.93899,
+     0.89155
+    ],
+    "val_pr_auc": [
+     0.79256,
+     0.80769,
+     0.8217,
+     0.78378,
+     0.78779,
+     0.77972,
+     0.7209,
+     0.78124
+    ]
+   },
+   "training_sequences": 6993
+  },
+  "no_ratio": {
+   "settings": {
+    "units": 32,
+    "weighted": false
+   },
+   "features": [
+    "outdoor_temp",
+    "indoor_temp",
+    "humidity",
+    "load",
+    "supply_temp",
+    "return_temp",
+    "power",
+    "cop",
+    "vibration",
+    "cooling_dt",
+    "power_per_load",
+    "cop_dev",
+    "supply_dev",
+    "indoor_dev",
+    "vibration_dev",
+    "cop_load_resid",
+    "power_load_resid",
+    "hour_sin",
+    "hour_cos",
+    "imputed_24h",
+    "vibration_change_7d",
+    "cop_dev_change_7d",
+    "supply_dev_change_7d"
+   ],
+   "validation_average_precision": 0.8017334823338843,
+   "train_seconds": 28.44,
+   "epochs": 8,
+   "best_epoch": 3,
+   "history": {
+    "loss": [
+     0.57141,
+     0.38638,
+     0.27576,
+     0.28164,
+     0.25033,
+     0.2151,
+     0.37044,
+     0.35409
+    ],
+    "pr_auc": [
+     0.66879,
+     0.85161,
+     0.91297,
+     0.91529,
+     0.93101,
+     0.9423,
+     0.90091,
+     0.88626
+    ],
+    "val_loss": [
+     0.61481,
+     0.72094,
+     0.79668,
+     0.9346,
+     0.97639,
+     0.97847,
+     0.91127,
+     0.82271
+    ],
+    "val_pr_auc": [
+     0.75223,
+     0.76479,
+     0.80266,
+     0.78727,
+     0.75952,
+     0.79495,
+     0.76917,
+     0.77525
+    ]
+   },
+   "training_sequences": 6993
+  },
+  "no_load": {
+   "settings": {
+    "units": 32,
+    "weighted": false
+   },
+   "features": [
+    "outdoor_temp",
+    "indoor_temp",
+    "humidity",
+    "supply_temp",
+    "return_temp",
+    "power",
+    "cop",
+    "vibration",
+    "cooling_dt",
+    "cop_dev",
+    "supply_dev",
+    "indoor_dev",
+    "vibration_dev",
+    "hour_sin",
+    "hour_cos",
+    "imputed_24h",
+    "vibration_change_7d",
+    "cop_dev_change_7d",
+    "supply_dev_change_7d"
+   ],
+   "validation_average_precision": 0.7482571445667294,
+   "train_seconds": 21.02,
+   "epochs": 6,
+   "best_epoch": 1,
+   "history": {
+    "loss": [
+     0.59717,
+     0.42414,
+     0.35284,
+     0.30432,
+     0.27129,
+     0.25138
+    ],
+    "pr_auc": [
+     0.63901,
+     0.82368,
+     0.88108,
+     0.90219,
+     0.92035,
+     0.93137
+    ],
+    "val_loss": [
+     0.59273,
+     0.80349,
+     0.95958,
+     1.00421,
+     1.05078,
+     0.95031
+    ],
+    "val_pr_auc": [
+     0.74753,
+     0.72814,
+     0.71155,
+     0.71057,
+     0.70444,
+     0.72628
+    ]
+   },
+   "training_sequences": 6993
+  }
+ }
+}

@@ -166,7 +166,61 @@ than later. Outdoor temperature and humidity carry the season, which a model cou
     write("02_feature_engineering", cells)
 
 
-NOTEBOOKS = {"01": exploration, "02": feature_engineering}
+def model_training():
+    cells = [md("""# 03. Model training (milestone M5)
+
+Code: `src/train_models.py` and `src/select_thresholds.py`. This notebook reads the saved results; it does not retrain.
+**Only training and validation data appear here.** Models and thresholds were frozen before the test period was scored."""),
+             code(SETUP + """
+frozen = json.loads((ROOT / "models/frozen.json").read_text())
+info = {k: json.loads((ROOT / f"models/{k}_info.json").read_text()) for k in ["rf", "xgb", "lstm"]}
+print("training rows:", {k: v["training_rows"] for k, v in info.items()}, "| validation positive share", round(frozen["validation_positive_share"], 3))"""),
+             md("## Search (validation average precision)"),
+             code("""for kind in ["rf", "xgb", "lstm"]:
+    print(kind)
+    display(pd.read_csv(ROOT / f"outputs/metrics/search_{kind}.csv").sort_values("validation_average_precision", ascending=False).round(3))"""),
+             md("""The settings of one family differ by a few hundredths of average precision, which 3 validation faults cannot
+resolve. LSTM sequences overlap heavily: 7,000 training sequences are far from 7,000 independent examples.
+XGBoost early stopping sometimes keeps only a few trees (`best_iteration`), a sign that the validation curve is erratic."""),
+             md("## LSTM training curves"),
+             code("""h = info["lstm"]["variants"]["all"]["history"]
+fig, axes = plt.subplots(1, 2, figsize=(11, 3.5))
+for ax, key in zip(axes, ["loss", "pr_auc"]):
+    ax.plot(range(1, len(h[key]) + 1), h[key], marker="o", color="#257de0", label="training")
+    ax.plot(range(1, len(h[key]) + 1), h["val_" + key], marker="o", color="#f47230", label="validation")
+    ax.set_title(key)
+    ax.set_xlabel("epoch")
+axes[0].legend()
+fig.tight_layout()"""),
+             md("""Training fit keeps improving while validation does not: the LSTM starts to memorise within a few epochs.
+Early stopping keeps the best validation epoch."""),
+             md("## Frozen operating points (validation)"),
+             code("""rows = []
+for name, entry in frozen["approaches"].items():
+    for budget, p in entry["budgets"].items():
+        e = p["validation_events"]
+        rows.append({"approach": name, "budget": budget, "AP": round(entry["average_precision"], 3), "threshold": round(p["threshold"], 3),
+                     "k": p["k"], "early": e["early"], "detected": e["detected"], "false alerts/month": round(e["false_alerts_per_month"], 2),
+                     "time in alert": f"{e['share_of_time_in_alert']:.0%}"})
+pd.DataFrame(rows)"""),
+             md("""The budget of 0.5 per month allows one false alert in the validation period, so selection is coarse.
+At 1 per month some thresholds are so low that an alert is open most of the time; such results are not useful
+in practice. Validation is used for early stopping, settings and thresholds, so all of these numbers are optimistic."""),
+             md("## Risk score on the validation period"),
+             code("""v = pd.read_csv(ROOT / "outputs/predictions/validation_scores.csv", parse_dates=["Timestamp"], index_col="Timestamp")
+fig, axes = plt.subplots(3, 1, figsize=(13, 6.5), sharex=True)
+for ax, (kind, name, tint) in zip(axes, [("rf", "Random Forest", "#257de0"), ("xgb", "XGBoost", "#f47230"), ("lstm", "LSTM", "#00b894")]):
+    ax.plot(v.index, v[f"{kind}|all"], color=tint, lw=0.8)
+    ax.fill_between(v.index, 0, 1, where=v["label"] == 1, color="#f2a600", alpha=0.15, lw=0)
+    ax.axhline(frozen["approaches"][f"{kind}|all"]["budgets"]["0.5"]["threshold"], color="#333333", ls=":", lw=1)
+    ax.set_title(name, loc="left")
+    ax.set_ylim(0, 1)
+fig.suptitle("Validation risk scores (shaded: fault within 14 days; dotted: threshold at budget 0.5)")
+fig.tight_layout()""")]
+    write("03_model_training", cells)
+
+
+NOTEBOOKS = {"01": exploration, "02": feature_engineering, "03": model_training}
 
 if __name__ == "__main__":
     for key in sys.argv[1:] or sorted(NOTEBOOKS):

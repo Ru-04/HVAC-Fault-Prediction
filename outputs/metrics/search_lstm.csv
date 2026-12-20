@@ -1,0 +1,5 @@
+units,weighted,validation_average_precision,train_seconds,best_epoch,epochs
+16,False,0.7201102270351761,29.43,7,12
+16,True,0.7599528289345543,20.27,4,9
+32,False,0.8183667325649635,28.5,3,8
+32,True,0.8039415696323059,25.41,2,7

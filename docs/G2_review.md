@@ -165,7 +165,7 @@ The 7 remaining on v2 are all indoor temperature, in training, before a fault: 6
 
 `pytest tests`: **38 passed** (environment 4, generation 7, data versions 10, cleaning 8, diagnostics 4, alert rules 5), one process per test file. Notebook 01 runs top to bottom.
 
-**One earlier run of this final suite did not pass.** It ran alongside three data scripts. Windows Application Control blocked a matplotlib file, which failed 3 environment tests, and four other test processes ended with no output. The next run passed all 38 with no code or setting change. The block is in the Windows Code Integrity log; why the four logs were empty was not established. This can recur on this machine.
+**One earlier run of this final suite did not pass.** It ran alongside three data scripts. Windows Application Control blocked a matplotlib file, which failed 3 environment tests, and four other test processes ended with no output. The next run passed all 38 with no code or setting change. The block is in the Windows Code Integrity log. Found later the same day: Windows logged low virtual memory at 17:26 and 17:27, which is why the four processes wrote nothing. Test files now run at most three at a time.
 
 **Did the test period influence design?** No test sensor values were plotted or analysed for signal strength. I did see test-period information in three places: simulator event and dip counts per split, label shares, and the cleaning audit (section 7).
 

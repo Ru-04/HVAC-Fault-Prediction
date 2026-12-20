@@ -102,7 +102,7 @@ Models are not required to beat them; the comparison is reported as measured.
 | M2 Data generation | 2 | | Done |
 | M3 Cleaning and EDA | 3 | **G2** | Done (G2 approved) |
 | M4 Features, target, split | 4, 5 | | Done |
-| M5 Modeling | 6 | **G3** | In progress |
+| M5 Modeling | 6 | **G3** | Done (G3 verified) |
 | M6 Evaluation and interpretability | 7 | | Not started |
 | M7 Robustness test | 8 | | Not started |
 | M8 Report and delivery | | | Not started |
@@ -178,14 +178,14 @@ Status values: Not started, In progress, Awaiting approval, Done.
 **Be ready to answer:** Why 14 days? Why purge? Why is the positive share so different from the `Fault` share?
 
 ### M5: Modeling
-- [ ] [M] Trivial baselines (section 5)
-- [ ] [M] Random Forest with controlled depth
-- [ ] [M] XGBoost with regularization, small search, early stopping on validation
-- [ ] [M] Class weighting tested and justified either way
-- [ ] [S] LSTM: 192 steps, training-fitted scaling, one small layer, dropout, early stopping, no sequence across a large gap
-- [ ] [S] Test: each LSTM target matches the last timestamp of its sequence
-- [ ] [M] Thresholds and alert settings chosen on validation
-- [ ] [M] `src/train_models.py`, saved models, `notebooks/03_model_training.ipynb`
+- [x] [M] Trivial baselines (section 5)
+- [x] [M] Random Forest with controlled depth
+- [x] [M] XGBoost with regularization, small search, early stopping on validation
+- [x] [M] Class weighting tested and justified either way
+- [x] [S] LSTM: 192 steps, training-fitted scaling, one small layer, dropout, early stopping, no sequence across a large gap
+- [x] [S] Test: each LSTM target matches the last timestamp of its sequence
+- [x] [M] Thresholds and alert settings chosen on validation
+- [x] [M] `src/train_models.py`, saved models, `notebooks/03_model_training.ipynb`
 
 **Done when:** models and thresholds are saved and listed in `project_context.md`.
 **Gate G3 (added to the brief):** confirm the model freeze before the test period is scored. Pre-authorised by the user on 2026-12-20, on condition that all verification checks pass and are recorded in `docs/G3_verification.md`.
