@@ -61,8 +61,8 @@ Run the steps one at a time. On the development machine, many parallel Python pr
 memory and they died without output.
 
 This order was run from a fresh clone and a new virtual environment on 2026-12-20: data, features, scores and
-predictions came out identical to the committed ones (timings differ). The `false_positives_v1_*` tables are records
-from an earlier version of the cleaning code and are not rebuilt.
+predictions came out identical to the committed ones (timings differ). The `false_positives_v1_*` tables and
+`dataset_checks_v1_first_submission.json` are records from earlier code and are not rebuilt.
 
 `evaluate.py` refuses to run if a frozen file has changed since `select_thresholds.py`. To only score the saved models,
 start at `evaluate.py`; rerunning the training steps replaces the frozen record.
@@ -90,7 +90,7 @@ Nothing is written to disk.
 | `outputs/metrics/`, `outputs/figures/` | Result tables and figures |
 | `notebooks/` | 01 exploration, 02 features, 03 training, 04 evaluation, all executed |
 | `src/`, `tests/` | Code and tests |
-| `docs/` | Report, comparison, specification, generation prompt, AI usage note, walkthrough notes, scope, project record |
+| `docs/` | Handover (`handover.md`), report, comparison, specification, generation prompt, AI usage note, walkthrough notes, scope, project record |
 
 ## Prediction files
 

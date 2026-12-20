@@ -94,6 +94,8 @@ M0 to M7 done (G1, G2 and G3 passed). M8 complete except the user's review of th
 - **Built:** [report.md](report.md) and `report.pdf` (2 pages), [README](../README.md), [ai_usage_note.md](ai_usage_note.md) (draft), [walkthrough_notes.md](walkthrough_notes.md), [project_summary.md](project_summary.md), `requirements-lock.txt`, `src/what_if.py`, `src/build_report.py`.
 - **Clean run:** fresh clone and new virtual environment. Raw data, cleaned data, features, scores, metrics and predictions identical to the committed ones; timings and last-digit rounding differ. 57 tests passed there. The committed models also score in a fresh clone without retraining.
 - **Found by the clean run:** `dataset_checks.py` was missing from the run instructions, and two G2 result files lacked fields added to the scoring code later. No existing value changed.
+- **Second clean run:** commit `c26cf6f`, all 22 README commands in one pass, 57 tests, same predictions and operating points. Evidence in [handover.md](handover.md).
+- **Fixed in the final check:** documents now say that simple rules match the models on average precision.
 - **Not verified:** another machine or operating system; `requirements.txt` is Windows and CPU only as tested.
 - **Open for the user:** review the report, rewrite the AI usage note, prepare the walkthrough.
 
