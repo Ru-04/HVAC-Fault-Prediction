@@ -105,7 +105,7 @@ Models are not required to beat them; the comparison is reported as measured.
 | M5 Modeling | 6 | **G3** | Done (G3 verified) |
 | M6 Evaluation and interpretability | 7 | | Done |
 | M7 Robustness test | 8 | | Done |
-| M8 Report and delivery | | | In progress |
+| M8 Report and delivery | | | Awaiting approval |
 
 Status values: Not started, In progress, Awaiting approval, Done.
 
@@ -212,11 +212,11 @@ Status values: Not started, In progress, Awaiting approval, Done.
 **Done when:** the comparison is written, including that it shows nothing about real chillers.
 
 ### M8: Report and delivery
-- [ ] [M] Report, 2 pages maximum: approach, assumptions, results, recommendations, limits of synthetic data
-- [ ] [M] README with setup and versions
-- [ ] [M] AI usage note, including what **you** changed or corrected
-- [ ] [S] Walkthrough notes, including how to change horizon, threshold and `K` live
-- [ ] [M] Clean run from a fresh environment reproduces the results
+- [x] [M] Report, 2 pages maximum: approach, assumptions, results, recommendations, limits of synthetic data
+- [x] [M] README with setup and versions
+- [ ] [M] AI usage note, including what **you** changed or corrected (draft written; awaiting your rewrite)
+- [x] [S] Walkthrough notes, including how to change horizon, threshold and `K` live
+- [x] [M] Clean run from a fresh environment reproduces the results
 
 **Done when:** every [M] box in this file is ticked.
 

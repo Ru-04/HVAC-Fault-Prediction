@@ -3,7 +3,7 @@
 A running record of what happened. Scope and done-criteria are in [SCOPE.md](SCOPE.md).
 
 ## Current position
-M0 to M7 done (G1, G2 and G3 passed). M8 in progress. Data version: **v2**, frozen. Models frozen at tag `g3-freeze`.
+M0 to M7 done (G1, G2 and G3 passed). M8 complete except the user's review of the report and AI usage note. Data version: **v2**, frozen. Models frozen at tag `g3-freeze`.
 
 ## Decisions
 | Date | Decision | Reason |
@@ -90,6 +90,13 @@ M0 to M7 done (G1, G2 and G3 passed). M8 in progress. Data version: **v2**, froz
 - **Conclusion:** no model is consistently best; the LSTM preference recorded before the run did not clearly hold.
 - **Be ready to explain:** why average precision cannot be compared across sets with different positive shares; why one extra set of the same simulator proves little.
 
+### M8: report and delivery
+- **Built:** [report.md](report.md) and `report.pdf` (2 pages), [README](../README.md), [ai_usage_note.md](ai_usage_note.md) (draft), [walkthrough_notes.md](walkthrough_notes.md), [project_summary.md](project_summary.md), `requirements-lock.txt`, `src/what_if.py`, `src/build_report.py`.
+- **Clean run:** fresh clone and new virtual environment. Raw data, cleaned data, features, scores, metrics and predictions identical to the committed ones; timings and last-digit rounding differ. 57 tests passed there. The committed models also score in a fresh clone without retraining.
+- **Found by the clean run:** `dataset_checks.py` was missing from the run instructions, and two G2 result files lacked fields added to the scoring code later. No existing value changed.
+- **Not verified:** another machine or operating system; `requirements.txt` is Windows and CPU only as tested.
+- **Open for the user:** review the report, rewrite the AI usage note, prepare the walkthrough.
+
 ## Reproduce
 ```
 python src/generate_data.py
@@ -110,6 +117,7 @@ python src/report_figures.py
 python src/model_comparison.py
 python src/build_notebooks.py 01 02 03 04
 python src/eda.py
+python src/dataset_checks.py
 python src/version_compare.py
 python src/cleaning_audit.py --label after
 pytest tests
