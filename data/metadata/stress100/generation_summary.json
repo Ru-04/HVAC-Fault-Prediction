@@ -1,0 +1,7 @@
+{
+  "data_version": "stress100",
+  "seed": 100,
+  "raw_rows": 8607,
+  "rows_before_corruption": 8640,
+  "raw_sha256": "4465bc64627c1ce77dff52bd9e6f3a4d063b95d8f42b8551b365260e973700fb"
+}

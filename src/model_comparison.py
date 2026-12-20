@@ -246,6 +246,8 @@ these methods would behave on a real chiller.
 5. **The budget of 1 per month is not usable for the trees:** an alert is open 80 to 93% of the time, so their early
    warnings at that setting say little. A schedule that ignores the sensors gets 1.5 of 3 early at that budget.
 6. **Scores are not calibrated probabilities** (see Calibration). `failure_probability_percent` is a risk score.
+7. **On a new seed-100 set the ranking changed again** (Random Forest 2 of 3 early, XGBoost and LSTM 1; see the
+   robustness check). No model is consistently best.
 
 With 3 test faults, one fault is 33 percentage points. No difference in event counts here is statistically meaningful.
 

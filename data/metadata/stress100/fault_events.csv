@@ -1,0 +1,4 @@
+event_id,type,degradation_start,onset,fault_end,recovery_end,severity,shape,recovery_shape,residual,effect_vibration,effect_variability,effect_efficiency_loss,effect_capacity_loss,effect_supply_temp,effect_indoor_temp
+S01,mechanical,2027-07-10 09:00:00,2027-07-23 09:00:00,2027-07-25 01:00:00,2027-07-25 21:00:00,0.957,1.966,exponential,0.015,1.05,1.052,0.12,0.038,0.173,0.0
+S02,cooling,2027-08-02 14:00:00,2027-08-19 14:00:00,2027-08-20 06:00:00,2027-08-21 03:00:00,0.767,1.274,exponential,0.034,0.093,0.037,0.069,0.158,1.514,0.926
+S03,heat_transfer,2027-08-28 05:00:00,2027-09-12 05:00:00,2027-09-13 09:00:00,2027-09-14 21:00:00,0.809,1.863,exponential,0.056,0.04,0.162,0.194,0.089,0.558,0.066

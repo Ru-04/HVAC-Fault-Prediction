@@ -1,0 +1,85 @@
+approach,budget,event,type,lead_days,outcome
+rf|all,0.5,S01,mechanical,7.041666666666667,early
+rf|all,0.5,S02,cooling,9.260416666666666,early
+rf|all,0.5,S03,heat_transfer,5.3125,late
+rf|all,1.0,S01,mechanical,0.3958333333333333,late
+rf|all,1.0,S02,cooling,4.760416666666667,late
+rf|all,1.0,S03,heat_transfer,2.0729166666666665,late
+rf|no_ratio,0.5,S01,mechanical,7.125,early
+rf|no_ratio,0.5,S02,cooling,,missed
+rf|no_ratio,0.5,S03,heat_transfer,7.09375,early
+rf|no_ratio,1.0,S01,mechanical,0.3854166666666667,late
+rf|no_ratio,1.0,S02,cooling,5.34375,late
+rf|no_ratio,1.0,S03,heat_transfer,10.375,early
+rf|no_load,0.5,S01,mechanical,6.166666666666667,late
+rf|no_load,0.5,S02,cooling,,missed
+rf|no_load,0.5,S03,heat_transfer,6.229166666666667,late
+rf|no_load,1.0,S01,mechanical,6.708333333333333,late
+rf|no_load,1.0,S02,cooling,,missed
+rf|no_load,1.0,S03,heat_transfer,7.03125,early
+xgb|all,0.5,S01,mechanical,7.125,early
+xgb|all,0.5,S02,cooling,,missed
+xgb|all,0.5,S03,heat_transfer,6.104166666666667,late
+xgb|all,1.0,S01,mechanical,0.3958333333333333,late
+xgb|all,1.0,S02,cooling,13.604166666666666,early
+xgb|all,1.0,S03,heat_transfer,2.0729166666666665,late
+xgb|no_ratio,0.5,S01,mechanical,7.291666666666667,early
+xgb|no_ratio,0.5,S02,cooling,2.5,late
+xgb|no_ratio,0.5,S03,heat_transfer,6.75,late
+xgb|no_ratio,1.0,S01,mechanical,0.3958333333333333,late
+xgb|no_ratio,1.0,S02,cooling,7.302083333333333,early
+xgb|no_ratio,1.0,S03,heat_transfer,2.0729166666666665,late
+xgb|no_load,0.5,S01,mechanical,6.697916666666667,late
+xgb|no_load,0.5,S02,cooling,,missed
+xgb|no_load,0.5,S03,heat_transfer,7.239583333333333,early
+xgb|no_load,1.0,S01,mechanical,6.197916666666667,late
+xgb|no_load,1.0,S02,cooling,,missed
+xgb|no_load,1.0,S03,heat_transfer,9.4375,early
+lstm|all,0.5,S01,mechanical,,missed
+lstm|all,0.5,S02,cooling,8.197916666666666,early
+lstm|all,0.5,S03,heat_transfer,1.5729166666666667,late
+lstm|all,1.0,S01,mechanical,,missed
+lstm|all,1.0,S02,cooling,8.197916666666666,early
+lstm|all,1.0,S03,heat_transfer,1.5729166666666667,late
+lstm|no_ratio,0.5,S01,mechanical,1.6458333333333333,late
+lstm|no_ratio,0.5,S02,cooling,2.0208333333333335,late
+lstm|no_ratio,0.5,S03,heat_transfer,12.604166666666666,early
+lstm|no_ratio,1.0,S01,mechanical,5.427083333333333,late
+lstm|no_ratio,1.0,S02,cooling,2.3541666666666665,late
+lstm|no_ratio,1.0,S03,heat_transfer,13.229166666666666,early
+lstm|no_load,0.5,S01,mechanical,9.3125,early
+lstm|no_load,0.5,S02,cooling,11.822916666666666,early
+lstm|no_load,0.5,S03,heat_transfer,8.260416666666666,early
+lstm|no_load,1.0,S01,mechanical,9.416666666666666,early
+lstm|no_load,1.0,S02,cooling,11.833333333333334,early
+lstm|no_load,1.0,S03,heat_transfer,9.15625,early
+vibration threshold,0.5,S01,mechanical,9.364583333333334,early
+vibration threshold,0.5,S02,cooling,,missed
+vibration threshold,0.5,S03,heat_transfer,,missed
+vibration threshold,1.0,S01,mechanical,0.3854166666666667,late
+vibration threshold,1.0,S02,cooling,11.822916666666666,early
+vibration threshold,1.0,S03,heat_transfer,10.927083333333334,early
+COP threshold,0.5,S01,mechanical,,missed
+COP threshold,0.5,S02,cooling,,missed
+COP threshold,0.5,S03,heat_transfer,,missed
+COP threshold,1.0,S01,mechanical,2.2708333333333335,late
+COP threshold,1.0,S02,cooling,,missed
+COP threshold,1.0,S03,heat_transfer,,missed
+supply temperature threshold,0.5,S01,mechanical,13.1875,early
+supply temperature threshold,0.5,S02,cooling,7.270833333333333,early
+supply temperature threshold,0.5,S03,heat_transfer,,missed
+supply temperature threshold,1.0,S01,mechanical,0.3854166666666667,late
+supply temperature threshold,1.0,S02,cooling,13.59375,early
+supply temperature threshold,1.0,S03,heat_transfer,1.5729166666666667,late
+output per load threshold,0.5,S01,mechanical,,missed
+output per load threshold,0.5,S02,cooling,7.822916666666667,early
+output per load threshold,0.5,S03,heat_transfer,1.5729166666666667,late
+output per load threshold,1.0,S01,mechanical,,missed
+output per load threshold,1.0,S02,cooling,8.09375,early
+output per load threshold,1.0,S03,heat_transfer,12.822916666666666,early
+always alert,0.5,S01,mechanical,,missed
+always alert,0.5,S02,cooling,,missed
+always alert,0.5,S03,heat_transfer,,missed
+always alert,1.0,S01,mechanical,0.8854166666666666,late
+always alert,1.0,S02,cooling,0.09375,late
+always alert,1.0,S03,heat_transfer,2.0729166666666665,late

@@ -1,0 +1,165 @@
+{
+ "rf": {
+  "brier": 0.24772161525807254,
+  "brier_of_constant_share": 0.22646030119887395,
+  "bins": [
+   {
+    "mean_score": 0.08668459422634205,
+    "observed_share": 0.0,
+    "rows": 256
+   },
+   {
+    "mean_score": 0.15155028067951382,
+    "observed_share": 0.03288490284005979,
+    "rows": 669
+   },
+   {
+    "mean_score": 0.2529814195742034,
+    "observed_share": 0.6610169491525424,
+    "rows": 1180
+   },
+   {
+    "mean_score": 0.340225456338722,
+    "observed_share": 0.8073022312373225,
+    "rows": 986
+   },
+   {
+    "mean_score": 0.45020678267514613,
+    "observed_share": 0.8211920529801324,
+    "rows": 453
+   },
+   {
+    "mean_score": 0.5548487698446948,
+    "observed_share": 0.9071925754060325,
+    "rows": 431
+   },
+   {
+    "mean_score": 0.6561631409606334,
+    "observed_share": 0.9100294985250738,
+    "rows": 678
+   },
+   {
+    "mean_score": 0.7536031799538356,
+    "observed_share": 0.7715430861723447,
+    "rows": 998
+   },
+   {
+    "mean_score": 0.8187718457793608,
+    "observed_share": 0.3953488372093023,
+    "rows": 215
+   }
+  ]
+ },
+ "xgb": {
+  "brier": 0.24197626272977604,
+  "brier_of_constant_share": 0.22646030119887395,
+  "bins": [
+   {
+    "mean_score": 0.06519122260378644,
+    "observed_share": 0.09732620320855614,
+    "rows": 935
+   },
+   {
+    "mean_score": 0.14412108997994133,
+    "observed_share": 0.44847605224963716,
+    "rows": 689
+   },
+   {
+    "mean_score": 0.2521321739380558,
+    "observed_share": 0.782051282051282,
+    "rows": 624
+   },
+   {
+    "mean_score": 0.34148530490359164,
+    "observed_share": 0.7304526748971193,
+    "rows": 486
+   },
+   {
+    "mean_score": 0.4554671436614022,
+    "observed_share": 0.9315673289183223,
+    "rows": 453
+   },
+   {
+    "mean_score": 0.5469885257337366,
+    "observed_share": 0.8782287822878229,
+    "rows": 271
+   },
+   {
+    "mean_score": 0.6600325480230419,
+    "observed_share": 0.8875638841567292,
+    "rows": 587
+   },
+   {
+    "mean_score": 0.7573086272462799,
+    "observed_share": 0.9443651925820257,
+    "rows": 701
+   },
+   {
+    "mean_score": 0.8475938753148434,
+    "observed_share": 0.8357705286839145,
+    "rows": 889
+   },
+   {
+    "mean_score": 0.9069510721541071,
+    "observed_share": 0.017316017316017316,
+    "rows": 231
+   }
+  ]
+ },
+ "lstm": {
+  "brier": 0.41975445846387377,
+  "brier_of_constant_share": 0.22646030119887395,
+  "bins": [
+   {
+    "mean_score": 0.0456135387950257,
+    "observed_share": 0.5929333824070666,
+    "rows": 2717
+   },
+   {
+    "mean_score": 0.13789818555281308,
+    "observed_share": 0.8397790055248618,
+    "rows": 362
+   },
+   {
+    "mean_score": 0.2482454631334314,
+    "observed_share": 0.9134615384615384,
+    "rows": 208
+   },
+   {
+    "mean_score": 0.35710708873788105,
+    "observed_share": 0.8762886597938144,
+    "rows": 291
+   },
+   {
+    "mean_score": 0.44432024097611716,
+    "observed_share": 0.851063829787234,
+    "rows": 141
+   },
+   {
+    "mean_score": 0.5556125984742091,
+    "observed_share": 0.5879120879120879,
+    "rows": 182
+   },
+   {
+    "mean_score": 0.6530876546982197,
+    "observed_share": 0.46303501945525294,
+    "rows": 257
+   },
+   {
+    "mean_score": 0.7525009850879292,
+    "observed_share": 0.4307692307692308,
+    "rows": 455
+   },
+   {
+    "mean_score": 0.8554444940232518,
+    "observed_share": 0.5597014925373134,
+    "rows": 670
+   },
+   {
+    "mean_score": 0.924224942462522,
+    "observed_share": 0.9536878216123499,
+    "rows": 583
+   }
+  ]
+ }
+}

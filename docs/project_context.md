@@ -3,7 +3,7 @@
 A running record of what happened. Scope and done-criteria are in [SCOPE.md](SCOPE.md).
 
 ## Current position
-M0 to M6 done (G1, G2 and G3 passed). M7 and M8 in progress. Data version: **v2**, frozen. Models frozen at tag `g3-freeze`.
+M0 to M7 done (G1, G2 and G3 passed). M8 in progress. Data version: **v2**, frozen. Models frozen at tag `g3-freeze`.
 
 ## Decisions
 | Date | Decision | Reason |
@@ -83,6 +83,13 @@ M0 to M6 done (G1, G2 and G3 passed). M7 and M8 in progress. Data version: **v2*
 - **Deferred [C]:** score recalibration and a walk-forward backtest. Calibration was checked and fails.
 - **Be ready to explain:** why average precision is read against the positive share; why the drop from validation to test; why SHAP is not cause.
 
+### M7: robustness test
+- **Built:** `data/raw/stress100` (seed 100, generated for the first time after `g3-freeze` and M6), `outputs/metrics/stress_*`, figures 27 to 29, [robustness_notes.md](robustness_notes.md).
+- **Run:** `evaluate.py stress` with the frozen files (checksums verified by the script). Nothing refitted or changed.
+- **Result:** budget 0.5, early warnings of 3: Random Forest 2, XGBoost 1, LSTM 1, vibration rule 1. Average precision 0.73 to 0.75 against a no-skill 0.65. Model ranking differs from test.
+- **Conclusion:** no model is consistently best; the LSTM preference recorded before the run did not clearly hold.
+- **Be ready to explain:** why average precision cannot be compared across sets with different positive shares; why one extra set of the same simulator proves little.
+
 ## Reproduce
 ```
 python src/generate_data.py
@@ -96,6 +103,8 @@ python src/train_models.py lstm
 python src/select_thresholds.py
 python src/verify_g3.py
 python src/evaluate.py test
+python src/generate_data.py --config config/generation_config_stress.json
+python src/evaluate.py stress
 python src/analyse_errors.py
 python src/report_figures.py
 python src/model_comparison.py

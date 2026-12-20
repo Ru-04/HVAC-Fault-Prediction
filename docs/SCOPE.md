@@ -104,8 +104,8 @@ Models are not required to beat them; the comparison is reported as measured.
 | M4 Features, target, split | 4, 5 | | Done |
 | M5 Modeling | 6 | **G3** | Done (G3 verified) |
 | M6 Evaluation and interpretability | 7 | | Done |
-| M7 Robustness test | 8 | | In progress |
-| M8 Report and delivery | | | Not started |
+| M7 Robustness test | 8 | | Done |
+| M8 Report and delivery | | | In progress |
 
 Status values: Not started, In progress, Awaiting approval, Done.
 
@@ -205,9 +205,9 @@ Status values: Not started, In progress, Awaiting approval, Done.
 **Be ready to answer:** Why this threshold? Which faults were missed or late, and why? Why is SHAP not proof of cause?
 
 ### M7: Robustness test
-- [ ] [S] 90-day set with seed 100 and new fault dates, durations, speeds, noise, gaps and disturbances
-- [ ] [S] Same fitted pipeline, models and thresholds; no refitting
-- [ ] [S] Comparison with test results, with likely reasons for differences
+- [x] [S] 90-day set with seed 100 and new fault dates, durations, speeds, noise, gaps and disturbances
+- [x] [S] Same fitted pipeline, models and thresholds; no refitting
+- [x] [S] Comparison with test results, with likely reasons for differences
 
 **Done when:** the comparison is written, including that it shows nothing about real chillers.
 
