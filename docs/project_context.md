@@ -117,7 +117,6 @@ python src/report_figures.py
 python src/model_comparison.py
 python src/build_notebooks.py 01 02 03 04
 python src/eda.py
-python src/dataset_checks.py
 python src/version_compare.py
 python src/cleaning_audit.py --label after
 pytest tests
