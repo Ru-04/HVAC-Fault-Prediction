@@ -91,7 +91,7 @@ def pr_curves(table, results, name, baselines):
     ax.set_xlabel("recall")
     ax.set_ylabel("precision")
     ax.set_ylim(0, 1.02)
-    ax.set_title("Precision-recall on scored test timestamps")
+    ax.set_title(f"Precision-recall on scored {'seed-100' if name.endswith('stress') else 'test'} timestamps")
     ax.legend(loc="lower left")
     save(fig, name)
 
@@ -138,7 +138,7 @@ def timeline(table, frozen, name):
     save(fig, name)
 
 
-def leads(per_fault, name):
+def leads(per_fault, name, period="test"):
     events = list(dict.fromkeys(per_fault["event"]))
     approaches = [a for a in ORDER if a in set(per_fault["approach"])]
     fig, axes = plt.subplots(1, 2, figsize=(13, 4.6), sharey=True)
@@ -162,8 +162,9 @@ def leads(per_fault, name):
     axes[0].set_ylabel("warning lead time, days (x = missed)")
     handles = [plt.Line2D([], [], marker="o", ls="", color=MODEL_COLORS[k], label=NAMES[k]) for k in KINDS]
     handles.append(plt.Line2D([], [], marker="o", ls="", color=GREY, label="simple rules"))
-    fig.legend(handles=handles, loc="upper center", ncol=4)
-    fig.tight_layout(rect=(0, 0, 1, 0.93))
+    fig.suptitle(f"Warning lead time for each {period} fault (dotted line: the 7-day target)")
+    fig.legend(handles=handles, loc="upper center", ncol=4, bbox_to_anchor=(0.5, 0.945))
+    fig.tight_layout(rect=(0, 0, 1, 0.89))
     save(fig, name)
 
 
@@ -187,8 +188,8 @@ def ablation(frozen, results):
     axes[0].set_ylim(0, 1)
     axes[1].set_ylim(0, 1)
     axes[2].set_ylim(0, 3.2)
-    axes[0].legend(loc="lower left")
-    fig.tight_layout()
+    fig.legend(*axes[0].get_legend_handles_labels(), loc="upper center", ncol=3)
+    fig.tight_layout(rect=(0, 0, 1, 0.92))
     save(fig, "21_ablation")
 
 
@@ -253,7 +254,8 @@ def lstm_curves():
         ax.set_title(title)
         ax.set_xlabel("epoch (dotted: weights kept)")
     axes[0].legend()
-    fig.suptitle(f"LSTM training, {details['settings']}")
+    units, weighted = details["settings"]["units"], details["settings"]["weighted"]
+    fig.suptitle(f"LSTM training ({units} units, {'weighted' if weighted else 'unweighted'} loss)")
     fig.tight_layout()
     save(fig, "25_lstm_loss")
 
@@ -299,7 +301,7 @@ def main():
         stress = pd.read_csv(METRICS / "stress_results.csv")
         comparison(stress, "27_stress_comparison")
         timeline(predictions("stress"), frozen, "28_stress_risk_timeline")
-        leads(pd.read_csv(METRICS / "stress_per_fault.csv"), "29_stress_lead_times")
+        leads(pd.read_csv(METRICS / "stress_per_fault.csv"), "29_stress_lead_times", "seed-100")
 
 
 if __name__ == "__main__":

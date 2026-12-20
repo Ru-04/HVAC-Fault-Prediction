@@ -3,7 +3,7 @@
 A running record of what happened. Scope and done-criteria are in [SCOPE.md](SCOPE.md).
 
 ## Current position
-M0 to M2 done. M3 has been corrected after the first G2 review and is waiting at Gate G2 again ([G2_review.md](G2_review.md)). Current data version: **v2**. No features or models yet.
+M0 to M6 done (G1, G2 and G3 passed). M7 and M8 in progress. Data version: **v2**, frozen. Models frozen at tag `g3-freeze`.
 
 ## Decisions
 | Date | Decision | Reason |
@@ -38,14 +38,14 @@ M0 to M2 done. M3 has been corrected after the first G2 review and is waiting at
 - **Verified:** 8 generation tests passed. 52,216 raw rows, 14 episodes, 3.68% fault rows, same seed reproduces.
 - **Be ready to explain:** why one seed spawns separate streams; why the hidden variable is not a feature.
 
-### M3: cleaning and exploration (awaiting G2)
+### M3: cleaning and exploration (first submission)
 - **Built:** `src/preprocessing.py`, `src/dataset_checks.py`, `src/eda.py`, `src/evaluation.py` (label and alert rules only), notebook 01, [data_quality_report.md](data_quality_report.md).
 - **Verified:** 20 tests passed in total; notebook runs top to bottom.
 - **Found:** no training efficiency dip is clear of a fault; a one-ratio rule detects 7 of 8 training faults; supply air alone reaches AUC 0.95 on cooling faults.
 - **Errors caught and corrected:** a cleaning score counted flagged vibration as removed; a figure showed post-repair recovery as an "efficiency dip".
 - **Be ready to explain:** why cleaning is causal; why vibration spikes are kept; why global IQR is rejected.
 
-### M3 corrections (awaiting G2 again)
+### M3 corrections (approved at G2)
 - **Built:** data version v2; `src/cleaning_audit.py`, `src/version_compare.py`; versioned data folders; new tests (`test_data_versions.py`, `test_diagnostics.py`).
 - **Changed:** cleaner now flags or removes and adds three indicator columns; `dataset_checks.py` adds no-skill, capacity-dependency and cooling-overlap measures.
 - **Verified:** 38 tests passed; notebook 01 runs top to bottom; v1 reproduces byte for byte.
@@ -73,6 +73,16 @@ M0 to M2 done. M3 has been corrected after the first G2 review and is waiting at
 - **G3:** all checks passed; passed under the user's pre-authorisation on 2026-12-20.
 - **Be ready to explain:** bagging against boosting; why early stopping on 3 validation faults is fragile; why a low threshold can look good.
 
+### M6: evaluation and interpretability
+- **Built:** `src/evaluate.py`, `src/report_figures.py`, `src/analyse_errors.py`, `src/model_comparison.py`, [model_comparison.md](model_comparison.md), notebook 04, figures 16 to 26, test predictions.
+- **Run:** the test period was scored once, after `g3-freeze`. No model, feature, threshold or rule changed afterwards.
+- **Verified:** 57 tests passed, including the prediction-file format test; notebook 04 runs top to bottom; 31,392 prediction rows (3 models by 10,464 timestamps).
+- **Result:** test AP 0.53 (XGBoost), 0.56 (Random Forest), 0.64 (LSTM) against a no-skill 0.46. At budget 0.5 the faults warned 7 days early were 0, 0 and 1 of 3, the vibration rule 2 of 3; all models exceeded the budget (0.56 to 1.12 false alerts per month).
+- **Recorded before seed 100:** validation choice stays XGBoost; LSTM is the candidate to carry forward (this uses test results); nothing is deployable.
+- **Errors caught and corrected:** an earlier working note linked the false alerts to harmless disturbances; against the base rate (such disturbances precede 58% of healthy timestamps) that is weak evidence, and the report says so.
+- **Deferred [C]:** score recalibration and a walk-forward backtest. Calibration was checked and fails.
+- **Be ready to explain:** why average precision is read against the positive share; why the drop from validation to test; why SHAP is not cause.
+
 ## Reproduce
 ```
 python src/generate_data.py
@@ -85,6 +95,11 @@ python src/train_models.py xgb
 python src/train_models.py lstm
 python src/select_thresholds.py
 python src/verify_g3.py
+python src/evaluate.py test
+python src/analyse_errors.py
+python src/report_figures.py
+python src/model_comparison.py
+python src/build_notebooks.py 01 02 03 04
 python src/eda.py
 python src/version_compare.py
 python src/cleaning_audit.py --label after
@@ -106,6 +121,5 @@ Listed with [A] labels in the specification.
 - Harmless dips are placed using the fault schedule, so they never coincide with degradation.
 - TensorFlow runs on CPU only.
 
-## Open questions (Gate G2)
-1. Keep v2, or change the set-point changes or dips (G2_review.md, section 4)?
-2. Approve M4?
+## Open questions
+None waiting for a decision.

@@ -103,8 +103,8 @@ Models are not required to beat them; the comparison is reported as measured.
 | M3 Cleaning and EDA | 3 | **G2** | Done (G2 approved) |
 | M4 Features, target, split | 4, 5 | | Done |
 | M5 Modeling | 6 | **G3** | Done (G3 verified) |
-| M6 Evaluation and interpretability | 7 | | Not started |
-| M7 Robustness test | 8 | | Not started |
+| M6 Evaluation and interpretability | 7 | | Done |
+| M7 Robustness test | 8 | | In progress |
 | M8 Report and delivery | | | Not started |
 
 Status values: Not started, In progress, Awaiting approval, Done.
@@ -192,14 +192,14 @@ Status values: Not started, In progress, Awaiting approval, Done.
 **Be ready to answer:** How does boosting differ from bagging? What does the LSTM see that the trees do not?
 
 ### M6: Evaluation and interpretability
-- [ ] [M] `src/evaluation.py`; all section 5 metrics; comparison table
-- [ ] [M] Precision-recall curves and confusion matrices
-- [ ] [M] Test prediction CSV: timestamp, label if known, score, model, alert status, for every test timestamp
-- [ ] [M] Test for prediction output format
-- [ ] [S] XGBoost SHAP summary and one explained prediction; Random Forest importance; LSTM loss curves
-- [ ] [M] Ablation: (a) all features; (b) without `Output_per_load`, `Cooling_Output_Estimate` and derivatives; (c) also without `Chiller_Load_%` and derivatives. Same timestamps; thresholds chosen on validation
-- [ ] [C] Probability calibration; other ablations; walk-forward backtest for more test events
-- [ ] [M] `notebooks/04_model_evaluation.ipynb`
+- [x] [M] `src/evaluation.py`; all section 5 metrics; comparison table
+- [x] [M] Precision-recall curves and confusion matrices
+- [x] [M] Test prediction CSV: timestamp, label if known, score, model, alert status, for every test timestamp
+- [x] [M] Test for prediction output format
+- [x] [S] XGBoost SHAP summary and one explained prediction; Random Forest importance; LSTM loss curves
+- [x] [M] Ablation: (a) all features; (b) without `Output_per_load`, `Cooling_Output_Estimate` and derivatives; (c) also without `Chiller_Load_%` and derivatives. Same timestamps; thresholds chosen on validation
+- [ ] [C] Probability calibration (checked, not recalibrated); other ablations; walk-forward backtest. Deferred
+- [x] [M] `notebooks/04_model_evaluation.ipynb`
 
 **Done when:** results come from one run of frozen models, reported as measured.
 **Be ready to answer:** Why this threshold? Which faults were missed or late, and why? Why is SHAP not proof of cause?

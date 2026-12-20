@@ -1,0 +1,50 @@
+model,budget,notification,outcome,disturbances_previous_72h,fault_like_disturbance
+Random Forest,0.5,2027-03-20 10:30:00,false,"false_precursor, sensor_bias, sudden_demand",1
+Random Forest,0.5,2027-04-11 09:45:00,true,"heatwave, high_occupancy, sudden_demand",0
+Random Forest,0.5,2027-04-25 07:00:00,false,efficiency_dip,1
+Random Forest,0.5,2027-05-12 19:30:00,true,high_occupancy,0
+Random Forest,0.5,2027-05-30 09:30:00,false,,0
+Random Forest,0.5,2027-06-08 11:45:00,true,"high_occupancy, setpoint_change, sudden_demand",0
+Random Forest,0.5,2027-06-14 17:00:00,opened during a fault (not counted),,0
+XGBoost,0.5,2027-03-20 05:30:00,false,"false_precursor, sensor_bias, sudden_demand",1
+XGBoost,0.5,2027-03-23 12:00:00,false,"efficiency_dip, false_precursor, setpoint_change",1
+XGBoost,0.5,2027-04-11 17:45:00,true,"heatwave, high_occupancy, sudden_demand",0
+XGBoost,0.5,2027-04-14 04:15:00,true,,0
+XGBoost,0.5,2027-04-25 01:00:00,false,efficiency_dip,1
+XGBoost,0.5,2027-05-09 15:15:00,true,setpoint_change,0
+XGBoost,0.5,2027-05-12 09:30:00,true,high_occupancy,0
+XGBoost,0.5,2027-05-30 06:30:00,false,,0
+XGBoost,0.5,2027-06-09 00:00:00,true,"high_occupancy, setpoint_change, sudden_demand",0
+XGBoost,0.5,2027-06-10 15:15:00,true,"high_occupancy, setpoint_change, sudden_demand",0
+XGBoost,0.5,2027-06-14 14:00:00,opened during a fault (not counted),,0
+LSTM,0.5,2027-03-19 08:00:00,false,"false_precursor, sensor_bias, setpoint_change",1
+LSTM,0.5,2027-04-13 10:30:00,true,high_occupancy,0
+LSTM,0.5,2027-04-24 22:45:00,false,efficiency_dip,1
+LSTM,0.5,2027-05-10 17:15:00,true,setpoint_change,0
+LSTM,0.5,2027-06-01 14:00:00,true,,0
+LSTM,0.5,2027-06-15 14:00:00,opened during a fault (not counted),,0
+LSTM,0.5,2027-06-26 09:15:00,undetermined,capacity_dip,1
+Random Forest,1.0,2027-03-16 09:15:00,false,"false_precursor, high_occupancy, setpoint_change",1
+Random Forest,1.0,2027-04-06 04:45:00,true,heatwave,0
+Random Forest,1.0,2027-04-23 23:15:00,false,efficiency_dip,1
+Random Forest,1.0,2027-05-07 23:15:00,true,"high_occupancy, setpoint_change",0
+Random Forest,1.0,2027-05-20 03:15:00,false,efficiency_dip,1
+Random Forest,1.0,2027-06-03 03:15:00,true,setpoint_change,0
+Random Forest,1.0,2027-06-17 03:15:00,undetermined,,0
+Random Forest,1.0,2027-06-23 19:30:00,undetermined,capacity_dip,1
+XGBoost,1.0,2027-03-14 11:45:00,false,"false_precursor, high_occupancy, setpoint_change",1
+XGBoost,1.0,2027-03-28 11:45:00,false,"false_precursor, setpoint_change",1
+XGBoost,1.0,2027-04-06 21:45:00,true,"heatwave, high_occupancy",0
+XGBoost,1.0,2027-04-21 01:30:00,false,,0
+XGBoost,1.0,2027-05-05 01:30:00,true,"high_occupancy, setpoint_change",0
+XGBoost,1.0,2027-05-19 18:15:00,false,efficiency_dip,1
+XGBoost,1.0,2027-06-02 18:15:00,true,setpoint_change,0
+XGBoost,1.0,2027-06-16 18:15:00,false,,0
+XGBoost,1.0,2027-06-22 11:30:00,undetermined,high_occupancy,0
+LSTM,1.0,2027-03-19 08:00:00,false,"false_precursor, sensor_bias, setpoint_change",1
+LSTM,1.0,2027-04-13 10:30:00,true,high_occupancy,0
+LSTM,1.0,2027-04-24 22:45:00,false,efficiency_dip,1
+LSTM,1.0,2027-05-10 17:15:00,true,setpoint_change,0
+LSTM,1.0,2027-06-01 14:00:00,true,,0
+LSTM,1.0,2027-06-15 14:00:00,opened during a fault (not counted),,0
+LSTM,1.0,2027-06-26 09:15:00,undetermined,capacity_dip,1

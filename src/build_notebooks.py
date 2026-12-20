@@ -220,7 +220,69 @@ fig.tight_layout()""")]
     write("03_model_training", cells)
 
 
-NOTEBOOKS = {"01": exploration, "02": feature_engineering, "03": model_training}
+def evaluation():
+    cells = [md("""# 04. Evaluation and interpretability (milestones M6 and M7)
+
+This notebook reads saved results; it does not retrain or rescore. The test period was scored once, after the models,
+thresholds and alert rules were frozen. All data is synthetic. Full report: `docs/model_comparison.md`."""),
+             code(SETUP + """
+results = pd.read_csv(ROOT / "outputs/metrics/test_results.csv")
+per_fault = pd.read_csv(ROOT / "outputs/metrics/test_per_fault.csv")
+def figure(name):
+    display(Image(filename=str(ROOT / "outputs/figures" / f"{name}.png")))
+columns = ["approach", "budget", "average_precision", "precision", "recall", "f1", "detected", "early", "late", "missed",
+           "mean_lead_days", "false_alerts_per_month", "share_of_time_in_alert"]
+main = results[results.approach.isin(["rf|all", "xgb|all", "lstm|all"]) | (results.variant == "baseline")]
+pd.set_option("display.width", 200)"""),
+             md("## Models and simple rules on the test period"),
+             code("main[columns].round(3)"),
+             code('figure("16_test_comparison")'),
+             md("""No model beats the vibration rule on early warnings at the 0.5 budget, and all three models exceed that
+false alert budget on test. At the budget of 1 per month the tree models keep an alert open most of the time.
+There are only 3 test faults, so one fault is 33 percentage points."""),
+             md("## Timestamp-level view"),
+             code('figure("17_test_precision_recall")'),
+             code('figure("18_test_confusion")'),
+             md("""Average precision is 0.53 to 0.64 against a no-skill level of 0.46. On validation it was about 0.82."""),
+             md("## Alerts over time and lead time per fault"),
+             code('figure("19_test_risk_timeline")'),
+             code('figure("20_test_lead_times")'),
+             code('per_fault[(per_fault.budget == 0.5) & per_fault.approach.isin(["rf|all", "xgb|all", "lstm|all"])]'),
+             md("## Ablation"),
+             code('figure("21_ablation")'),
+             md("""Removing the capacity ratios or everything derived from load does not consistently hurt, so the results
+do not visibly depend on the simulator identity `COP x power / load = available capacity`."""),
+             md("## What the models used"),
+             code('figure("22_rf_importance")'),
+             code('figure("23_xgb_shap_summary")'),
+             code('figure("24_xgb_shap_one")'),
+             md("""Impurity importance, permutation importance and SHAP rank features differently, because the features are
+strongly correlated. All three describe the model's behaviour on this data; none shows that a signal causes a fault."""),
+             md("## LSTM training and calibration"),
+             code('figure("25_lstm_loss")'),
+             code('figure("26_calibration")'),
+             md("""The Brier scores are worse than for a constant guess: the scores are not calibrated probabilities."""),
+             md("## Why test differs from validation"),
+             code("""for name in ["signal_separation", "score_by_split", "test_alert_context_base_rate"]:
+    display(pd.read_csv(ROOT / f"outputs/metrics/{name}.csv").round(3))
+context = pd.read_csv(ROOT / "outputs/metrics/test_alert_context.csv")
+context[(context.budget == 0.5) & (context.outcome == "false")]"""),
+             md("""The single signals separate the label less on test, most clearly efficiency and vibration. Most false
+alerts followed a simulated fault-like disturbance, but such disturbances are common (see the base rate), so this does
+not show that they caused the alerts.""")]
+    if (ROOT / "outputs/metrics/stress_results.csv").exists():
+        cells += [md("""## Seed-100 robustness check (milestone M7)
+A new 90-day synthetic period from a configuration frozen before modelling, with the same frozen pipeline."""),
+                  code("""stress = pd.read_csv(ROOT / "outputs/metrics/stress_results.csv")
+stress[stress.approach.isin(["rf|all", "xgb|all", "lstm|all"]) | (stress.variant == "baseline")][columns].round(3)"""),
+                  code('figure("27_stress_comparison")'),
+                  code('figure("28_stress_risk_timeline")'),
+                  code('figure("29_stress_lead_times")'),
+                  md((ROOT / "docs/robustness_notes.md").read_text(encoding="utf-8"))]
+    write("04_model_evaluation", cells)
+
+
+NOTEBOOKS = {"01": exploration, "02": feature_engineering, "03": model_training, "04": evaluation}
 
 if __name__ == "__main__":
     for key in sys.argv[1:] or sorted(NOTEBOOKS):
