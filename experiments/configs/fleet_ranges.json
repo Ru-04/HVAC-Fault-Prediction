@@ -1,0 +1,159 @@
+{
+ "status": "EXPERIMENTAL ASSUMPTIONS approved by the project owner for Phase 2; NOT validated engineering specifications or manufacturer data.",
+ "ranges": {
+  "rated_capacity_kw": {
+   "range": [
+    1800,
+    3500
+   ],
+   "why": "Brackets the existing 2,600 kW chiller (-30%/+35%): a small to mid-size commercial water-cooled chiller class. Uniform draw per chiller."
+  },
+  "cop_reference": {
+   "range": [
+    4.4,
+    5.8
+   ],
+   "why": "Brackets the existing 5.1 (-14%/+14%); plausible full-load-to-part-load seasonal COP spread for modern vs older machines."
+  },
+  "efficiency_offset": {
+   "range": [
+    -0.08,
+    0.08
+   ],
+   "why": "Multiplicative age/maintenance proxy on COP, +-8%, applied on top of cop_reference."
+  },
+  "baseline_vibration_offset_mm_s": {
+   "range": [
+    -0.15,
+    0.15
+   ],
+   "why": "Healthy baseline varies with mounting/age. Same order as the 0.11 mm/s healthy-baseline shift already observed across the original splits."
+  },
+  "weather_offset_c": {
+   "range": [
+    -3,
+    3
+   ],
+   "why": "Different sites / micro-climates: +-3 C on the mean outdoor temperature. The original validation vs test periods differed by 4.6 C."
+  },
+  "occupancy_profiles": {
+   "values": {
+    "office": {
+     "night": 0.6,
+     "weekday_peak": 1.0,
+     "weekend_peak": 0.75
+    },
+    "continuous_mixed_use": {
+     "night": 0.8,
+     "weekday_peak": 1.0,
+     "weekend_peak": 0.9
+    },
+    "daytime_heavy": {
+     "night": 0.4,
+     "weekday_peak": 1.0,
+     "weekend_peak": 0.5
+    }
+   },
+   "why": "Three operating patterns; 'office' is the original."
+  },
+  "sensor_noise_factor": {
+   "range": [
+    0.7,
+    1.5
+   ],
+   "why": "Per-sensor multiplier on the existing noise settings (different sensor grades / installation quality)."
+  },
+  "sensor_bias_factor": {
+   "range": [
+    0.7,
+    1.5
+   ],
+   "why": "Same, applied to the sizes of temporary sensor-bias episodes."
+  },
+  "severity": {
+   "range": [
+    0.4,
+    1.0
+   ],
+   "why": "Original 0.75-1.0 widened downwards to include faults whose degradation stays shallow (harder to detect). Per chiller: lower bound U(0.4,0.75), upper bound U(0.8,1.0); per event drawn inside it."
+  },
+  "degradation_days": {
+   "range": [
+    5,
+    35
+   ],
+   "why": "Overlaps the original 6-30 d. Drawn per event; deliberately straddles the 14-day label window (events shorter and longer than the horizon)."
+  },
+  "degradation_shape_exponent": {
+   "range": [
+    0.6,
+    2.5
+   ],
+   "why": "d(t)=severity*(t/T)^shape: <1 concave (early onset), ~1 linear, >1 convex (late onset). Original 1.0-2.5 (never concave)."
+  },
+  "fault_hours": {
+   "range": [
+    12,
+    60
+   ],
+   "why": "Original 12-60 h."
+  },
+  "recovery_hours": {
+   "lo": [
+    8,
+    16
+   ],
+   "hi": [
+    36,
+    60
+   ],
+   "why": "Original 12-48 h with per-chiller variation of the bounds."
+  },
+  "residual_scale": {
+   "range": [
+    0.5,
+    1.5
+   ],
+   "why": "Multiplier on the original residual range 0-0.08 (imperfect repairs)."
+  },
+  "fault_onset_gap_days": {
+   "range": [
+    30,
+    70
+   ],
+   "why": "Randomised interval between consecutive onsets (original: regular 29-52 d)."
+  },
+  "min_spacing_days": {
+   "value": 20,
+   "why": "Hard floor on onset-to-onset spacing; additionally the next degradation may not start before the previous recovery has ended plus 2 d (lifecycles never overlap)."
+  }
+ },
+ "conditions": {
+  "standard": {},
+  "stress": {
+   "why": "Unseen-condition set (Experiment F): noise x1.6-2.2, bias x1.6-2.2, weather offset +3..+6 C (hotter site), severity range 0.4-0.65, corruption x2. Used only for development-side robustness checks, never for selection."
+  }
+ },
+ "seeds": {
+  "master_pilot": 3001,
+  "master_development": 4001,
+  "master_final_test": 5001,
+  "master_stress": 6001,
+  "rule": "chiller seed = SeedSequence(master_seed).spawn(n)[i].generate_state(1)[0]; chosen before any model was trained; not tuned.",
+  "master_memoryless": 7001,
+  "note_memoryless": "Added post hoc (D-021) after the calendar rule proved strong on uniform 30-70 d schedules: 6 development-side chillers with gap = 20 d + Exp(30 d) (memoryless after a 20 d refractory period). Robustness set only; never used for selection.",
+  "master_irregular_dev": 7002,
+  "master_final_irregular": 5002,
+  "master_rep1": 8001,
+  "master_rep2": 8002,
+  "master_rep3": 8003,
+  "note_irregular": "Added 2026-12-21 after development results, approved by the project owner (M2). Parameters and seeds fixed before any candidate was evaluated on these sets; not tuned; not selected by performance."
+ },
+ "irregular_schedule": {
+  "floor_days": 20,
+  "median_extra_days": 35,
+  "sigma": 1.0,
+  "cap_days": 240,
+  "why": "onset gap = floor + LogNormal(median 35 d, sigma 1.0), capped at 240 d: mean about 75 d with a long tail (long healthy periods) and no narrow preferred interval. Degradation length, severity, shape, fault length and all sensor effects are identical to the other sets, so only the spacing differs."
+ }
+}

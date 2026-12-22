@@ -1,0 +1,23 @@
+defect,D1 causality,D1 causality detail,D3 label proxy,D3 label proxy detail,D4 metadata mirror,D4 metadata mirror detail,detected_by_any,D5 fit boundary,D10 selection invariance,D6 purge,D7 lifecycle partition,D8 final-test access
+CLEAN pipeline (must raise no alarm),-,no feature at t changes when later rows change,-,max single-feature AUC 0.704 (vibration_24h_minus_7d),-,no feature mirrors simulator metadata,False,,,,,
+M01 future rolling mean (shift -96),DETECTED,features depend on rows after t=12000: ['x'],-,max single-feature AUC 0.704 (vibration_24h_minus_7d),-,no feature mirrors simulator metadata,True,,,,,
+M02 centered rolling window,DETECTED,features depend on rows after t=12000: ['x'],-,max single-feature AUC 0.704 (vibration_24h_minus_7d),-,no feature mirrors simulator metadata,True,,,,,
+M03 backward fill of sensor gaps BEFORE features (equivalent mutant: gap rows are blanked afterwards),-,no feature at t changes when later rows change,-,max single-feature AUC 0.704 (vibration_24h_minus_7d),-,no feature mirrors simulator metadata,False,,,,,
+M03b backward fill applied to the feature table,DETECTED,"features depend on rows after t=16589: ['outdoor_temp', 'indoor_temp', 'humidity']",-,max single-feature AUC 0.704 (vibration_24h_minus_7d),-,no feature mirrors simulator metadata,True,,,,,
+M04 future label written into is_weekend,DETECTED,features depend on rows after t=12000: ['is_weekend'],DETECTED,max single-feature AUC 1.000 (is_weekend),-,no feature mirrors simulator metadata,True,,,,,
+M05 shifted future label as a new feature,DETECTED,features depend on rows after t=12000: ['x'],DETECTED,max single-feature AUC 1.000 (x),-,no feature mirrors simulator metadata,True,,,,,
+M06 hidden degradation used as a feature,-,no feature at t changes when later rows change,-,max single-feature AUC 0.835 (x),DETECTED,feature x correlates 1.00 with simulator metadata 'hidden_degradation',True,,,,,
+M07 fault type from metadata as a feature,-,no feature at t changes when later rows change,-,max single-feature AUC 0.704 (vibration_24h_minus_7d),DETECTED,feature x correlates 1.00 with simulator metadata 'scenario_mechanical',True,,,,,
+M08 days-to-next-onset leaked (rounded),DETECTED,features depend on rows after t=12000: ['x'],DETECTED,max single-feature AUC 1.000 (x),-,no feature mirrors simulator metadata,True,,,,,
+M09 trailing mean using the NEXT reading (lead 1 step),DETECTED,features depend on rows after t=12000: ['x'],-,max single-feature AUC 0.704 (vibration_24h_minus_7d),-,no feature mirrors simulator metadata,True,,,,,
+M10 fault flag itself as a feature (current Fault),-,no feature at t changes when later rows change,-,max single-feature AUC 0.704 (vibration_24h_minus_7d),DETECTED,feature x correlates 1.00 with simulator metadata 'phase_fault',True,,,,,
+CLEAN fit on training rows only,,,,,,,False,-,,,,
+M11 preprocessing / reference fitted on all rows (incl. test),,,,,,,True,DETECTED,,,,
+CLEAN feature selection on training rows,,,,,,,False,,-,,,
+M12 feature selection using held-out rows/labels,,,,,,,True,,DETECTED,,,
+CLEAN purge 14 d before validation,,,,,,,False,,,-,,
+M13 no purge before validation (label windows overlap),,,,,,,True,,,DETECTED,,
+CLEAN episode wholly in one partition,,,,,,,False,,,,-,
+M14 episode split across train/validation,,,,,,,True,,,,DETECTED,
+M15 development code reads the sealed final-test data,,,,,,,True,,,,,DETECTED
+CLEAN development code only,,,,,,,False,,,,,-

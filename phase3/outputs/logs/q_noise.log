@@ -1,0 +1,118 @@
+
+=== 22:10:40 noise.py A
+A seed42__rf fold 0 27s
+A seed42__xgb fold 0 2s
+A seed43__rf fold 0 26s
+A seed43__xgb fold 0 2s
+A seed44__rf fold 0 29s
+A seed44__xgb fold 0 3s
+A seed45__rf fold 0 29s
+A seed45__xgb fold 0 1s
+A seed46__rf fold 0 28s
+A seed46__xgb fold 0 1s
+A seed42__rf fold 1 60s
+A seed42__xgb fold 1 4s
+A seed43__rf fold 1 58s
+A seed43__xgb fold 1 4s
+A seed44__rf fold 1 51s
+A seed44__xgb fold 1 5s
+A seed45__rf fold 1 57s
+A seed45__xgb fold 1 5s
+A seed46__rf fold 1 49s
+A seed46__xgb fold 1 4s
+A seed42__rf fold 2 75s
+A seed42__xgb fold 2 10s
+A seed43__rf fold 2 90s
+A seed43__xgb fold 2 7s
+A seed44__rf fold 2 83s
+A seed44__xgb fold 2 11s
+A seed45__rf fold 2 79s
+A seed45__xgb fold 2 10s
+A seed46__rf fold 2 83s
+A seed46__xgb fold 2 6s
+A seed42__rf fold 3 164s
+A seed42__xgb fold 3 21s
+A seed43__rf fold 3 131s
+A seed43__xgb fold 3 12s
+A seed44__rf fold 3 133s
+A seed44__xgb fold 3 12s
+A seed45__rf fold 3 120s
+A seed45__xgb fold 3 13s
+A seed46__rf fold 3 100s
+A seed46__xgb fold 3 17s
+model                    rf    xgb
+ap              mean  0.668  0.643
+                std   0.002  0.007
+                min   0.665  0.635
+                max   0.670  0.652
+early7_share    mean  0.387  0.328
+                std   0.027  0.051
+                min   0.345  0.277
+                max   0.420  0.387
+detected_share  mean  0.813  0.677
+                std   0.031  0.041
+                min   0.765  0.630
+                max   0.849  0.731
+alert_precision mean  0.564  0.524
+                std   0.016  0.016
+                min   0.552  0.505
+                max   0.592  0.545
+
+=== 22:41:51 noise.py B
+B seed42__rf fold 0 25s
+B seed42__xgb fold 0 2s
+B seed43__rf fold 0 28s
+B seed43__xgb fold 0 2s
+B seed44__rf fold 0 29s
+B seed44__xgb fold 0 1s
+B seed45__rf fold 0 30s
+B seed45__xgb fold 0 4s
+B seed46__rf fold 0 30s
+B seed46__xgb fold 0 3s
+B seed42__rf fold 1 63s
+B seed42__xgb fold 1 8s
+B seed43__rf fold 1 69s
+B seed43__xgb fold 1 16s
+B seed44__rf fold 1 81s
+B seed44__xgb fold 1 7s
+B seed45__rf fold 1 68s
+B seed45__xgb fold 1 7s
+B seed46__rf fold 1 66s
+B seed46__xgb fold 1 8s
+B seed42__rf fold 2 109s
+B seed42__xgb fold 2 15s
+B seed43__rf fold 2 107s
+B seed43__xgb fold 2 16s
+B seed44__rf fold 2 114s
+B seed44__xgb fold 2 5s
+B seed45__rf fold 2 119s
+B seed45__xgb fold 2 10s
+B seed46__rf fold 2 118s
+B seed46__xgb fold 2 11s
+B seed42__rf fold 3 144s
+B seed42__xgb fold 3 16s
+B seed43__rf fold 3 141s
+B seed43__xgb fold 3 21s
+B seed44__rf fold 3 159s
+B seed44__xgb fold 3 23s
+B seed45__rf fold 3 149s
+B seed45__xgb fold 3 20s
+B seed46__rf fold 3 146s
+B seed46__xgb fold 3 17s
+model                    rf    xgb
+ap              mean  0.664  0.627
+                std   0.001  0.014
+                min   0.662  0.602
+                max   0.665  0.638
+early7_share    mean  0.318  0.269
+                std   0.015  0.021
+                min   0.303  0.235
+                max   0.336  0.286
+detected_share  mean  0.748  0.642
+                std   0.023  0.040
+                min   0.723  0.580
+                max   0.782  0.689
+alert_precision mean  0.563  0.504
+                std   0.013  0.044
+                min   0.548  0.427
+                max   0.582  0.538

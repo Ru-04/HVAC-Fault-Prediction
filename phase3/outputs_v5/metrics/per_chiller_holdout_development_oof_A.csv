@@ -1,0 +1,121 @@
+system,split,alert_expiry_days,threshold_source,set,chiller,faults,detected,early,false,duplicate,rows,alert_rows,alerts,scored_rows,variant
+"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,V5I01,7.0,5.0,2.0,6.0,2.0,49536.0,6439.0,14.0,46612.0,A
+"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,V5I02,11.0,8.0,4.0,5.0,5.0,49536.0,10094.0,19.0,45441.0,A
+"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,V5I03,4.0,3.0,2.0,2.0,2.0,49536.0,3663.0,9.0,46152.0,A
+"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,V5I04,7.0,5.0,2.0,5.0,2.0,49536.0,6404.0,13.0,45724.0,A
+"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,V5I05,6.0,4.0,1.0,5.0,1.0,49536.0,5277.0,12.0,45840.0,A
+"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,V5I06,11.0,10.0,5.0,8.0,7.0,49536.0,13377.0,25.0,45272.0,A
+"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,V5I07,8.0,8.0,2.0,3.0,4.0,49536.0,7663.0,17.0,45452.0,A
+"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,V5I08,8.0,7.0,1.0,4.0,2.0,49536.0,6826.0,15.0,45308.0,A
+"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,V5R01,10.0,7.0,1.0,1.0,1.0,49536.0,6439.0,13.0,46264.0,A
+"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,V5R02,10.0,8.0,4.0,5.0,3.0,49536.0,9221.0,19.0,45268.0,A
+"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,V5R03,10.0,8.0,5.0,3.0,3.0,49536.0,9835.0,19.0,44896.0,A
+"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,V5R04,10.0,8.0,4.0,4.0,3.0,49536.0,7426.0,15.0,45969.0,A
+"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,V5R05,11.0,9.0,3.0,8.0,3.0,49536.0,11498.0,23.0,46115.0,A
+"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,V5R06,10.0,8.0,3.0,7.0,3.0,49536.0,10045.0,20.0,46120.0,A
+"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,V5R07,11.0,10.0,6.0,6.0,6.0,49536.0,11873.0,26.0,45556.0,A
+"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,V5R08,9.0,7.0,6.0,6.0,7.0,49536.0,9687.0,21.0,45464.0,A
+"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,V5R09,10.0,6.0,3.0,6.0,3.0,49536.0,8988.0,19.0,46045.0,A
+"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,V5R10,10.0,7.0,5.0,6.0,5.0,49536.0,10449.0,19.0,45288.0,A
+"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,V5R11,11.0,10.0,5.0,13.0,5.0,49536.0,17172.0,33.0,45534.0,A
+"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,V5R12,9.0,8.0,4.0,7.0,4.0,49536.0,10348.0,21.0,45508.0,A
+"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,V5I01,7.0,4.0,2.0,6.0,0.0,49536.0,4626.0,11.0,46612.0,A
+"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,V5I02,11.0,7.0,4.0,4.0,5.0,49536.0,7446.0,18.0,45441.0,A
+"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,V5I03,4.0,3.0,2.0,2.0,0.0,49536.0,2876.0,7.0,46152.0,A
+"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,V5I04,7.0,5.0,2.0,2.0,2.0,49536.0,5091.0,11.0,45724.0,A
+"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,V5I05,6.0,4.0,1.0,3.0,1.0,49536.0,3623.0,8.0,45840.0,A
+"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,V5I06,11.0,10.0,2.0,6.0,3.0,49536.0,10348.0,19.0,45272.0,A
+"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,V5I07,8.0,7.0,1.0,2.0,2.0,49536.0,5568.0,12.0,45452.0,A
+"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,V5I08,8.0,4.0,1.0,4.0,0.0,49536.0,4709.0,11.0,45308.0,A
+"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,V5R01,10.0,5.0,1.0,2.0,0.0,49536.0,4850.0,11.0,46264.0,A
+"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,V5R02,10.0,6.0,2.0,4.0,3.0,49536.0,7312.0,15.0,45268.0,A
+"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,V5R03,10.0,8.0,3.0,4.0,3.0,49536.0,7819.0,17.0,44896.0,A
+"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,V5R04,10.0,7.0,4.0,5.0,3.0,49536.0,5451.0,15.0,45969.0,A
+"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,V5R05,11.0,8.0,2.0,3.0,2.0,49536.0,7809.0,17.0,46115.0,A
+"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,V5R06,10.0,7.0,1.0,6.0,0.0,49536.0,7996.0,13.0,46120.0,A
+"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,V5R07,11.0,9.0,5.0,5.0,6.0,49536.0,9121.0,21.0,45556.0,A
+"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,V5R08,9.0,7.0,4.0,5.0,2.0,49536.0,7812.0,14.0,45464.0,A
+"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,V5R09,10.0,6.0,2.0,5.0,1.0,49536.0,7226.0,15.0,46045.0,A
+"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,V5R10,10.0,7.0,5.0,5.0,2.0,49536.0,8977.0,14.0,45288.0,A
+"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,V5R11,11.0,9.0,5.0,12.0,2.0,49536.0,13833.0,27.0,45534.0,A
+"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,V5R12,9.0,7.0,3.0,8.0,2.0,49536.0,8290.0,20.0,45508.0,A
+final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,V5I01,7.0,7.0,5.0,9.0,5.0,49536.0,10877.0,23.0,46612.0,A
+final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,V5I02,11.0,11.0,3.0,7.0,3.0,49536.0,12738.0,25.0,45441.0,A
+final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,V5I03,4.0,4.0,3.0,16.0,3.0,49536.0,9956.0,24.0,46152.0,A
+final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,V5I04,7.0,7.0,2.0,9.0,2.0,49536.0,10013.0,20.0,45724.0,A
+final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,V5I05,6.0,5.0,2.0,9.0,2.0,49536.0,8732.0,19.0,45840.0,A
+final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,V5I06,11.0,9.0,4.0,9.0,7.0,49536.0,13607.0,29.0,45272.0,A
+final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,V5I07,8.0,8.0,6.0,7.0,6.0,49536.0,10577.0,21.0,45452.0,A
+final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,V5I08,8.0,8.0,5.0,4.0,4.0,49536.0,10834.0,20.0,45308.0,A
+final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,V5R01,10.0,8.0,5.0,4.0,4.0,49536.0,10362.0,21.0,46264.0,A
+final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,V5R02,10.0,9.0,4.0,12.0,5.0,49536.0,14130.0,30.0,45268.0,A
+final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,V5R03,10.0,10.0,6.0,6.0,6.0,49536.0,12341.0,24.0,44896.0,A
+final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,V5R04,10.0,9.0,5.0,6.0,6.0,49536.0,11901.0,23.0,45969.0,A
+final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,V5R05,11.0,10.0,3.0,9.0,3.0,49536.0,14462.0,27.0,46115.0,A
+final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,V5R06,10.0,10.0,4.0,10.0,5.0,49536.0,13387.0,25.0,46120.0,A
+final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,V5R07,11.0,9.0,8.0,6.0,9.0,49536.0,14226.0,26.0,45556.0,A
+final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,V5R08,9.0,7.0,6.0,8.0,6.0,49536.0,12640.0,25.0,45464.0,A
+final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,V5R09,10.0,8.0,5.0,8.0,5.0,49536.0,11983.0,23.0,46045.0,A
+final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,V5R10,10.0,9.0,8.0,8.0,8.0,49536.0,14624.0,26.0,45288.0,A
+final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,V5R11,11.0,11.0,7.0,9.0,6.0,49536.0,16255.0,29.0,45534.0,A
+final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,V5R12,9.0,8.0,5.0,9.0,5.0,49536.0,13277.0,24.0,45508.0,A
+final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,V5I01,7.0,7.0,4.0,11.0,2.0,49536.0,10855.0,22.0,46612.0,A
+final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,V5I02,11.0,11.0,4.0,8.0,1.0,49536.0,12549.0,21.0,45441.0,A
+final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,V5I03,4.0,4.0,4.0,14.0,0.0,49536.0,9256.0,22.0,46152.0,A
+final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,V5I04,7.0,7.0,1.0,8.0,0.0,49536.0,9178.0,17.0,45724.0,A
+final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,V5I05,6.0,5.0,2.0,9.0,0.0,49536.0,8454.0,15.0,45840.0,A
+final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,V5I06,11.0,10.0,6.0,8.0,4.0,49536.0,13097.0,24.0,45272.0,A
+final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,V5I07,8.0,7.0,4.0,8.0,1.0,49536.0,10311.0,17.0,45452.0,A
+final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,V5I08,8.0,8.0,3.0,4.0,2.0,49536.0,10570.0,15.0,45308.0,A
+final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,V5R01,10.0,9.0,4.0,5.0,0.0,49536.0,11272.0,17.0,46264.0,A
+final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,V5R02,10.0,9.0,3.0,12.0,0.0,49536.0,12800.0,23.0,45268.0,A
+final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,V5R03,10.0,10.0,5.0,7.0,2.0,49536.0,12041.0,20.0,44896.0,A
+final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,V5R04,10.0,9.0,4.0,5.0,1.0,49536.0,10609.0,18.0,45969.0,A
+final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,V5R05,11.0,10.0,1.0,11.0,1.0,49536.0,13414.0,24.0,46115.0,A
+final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,V5R06,10.0,10.0,3.0,10.0,1.0,49536.0,12420.0,23.0,46120.0,A
+final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,V5R07,11.0,10.0,6.0,6.0,3.0,49536.0,13614.0,21.0,45556.0,A
+final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,V5R08,9.0,9.0,5.0,7.0,3.0,49536.0,11774.0,21.0,45464.0,A
+final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,V5R09,10.0,8.0,3.0,6.0,0.0,49536.0,10823.0,15.0,46045.0,A
+final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,V5R10,10.0,9.0,8.0,7.0,0.0,49536.0,13761.0,18.0,45288.0,A
+final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,V5R11,11.0,10.0,3.0,7.0,0.0,49536.0,15266.0,18.0,45534.0,A
+final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,V5R12,9.0,8.0,4.0,10.0,0.0,49536.0,12175.0,19.0,45508.0,A
+V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,V5I01,7.0,7.0,6.0,10.0,6.0,49536.0,12132.0,25.0,46612.0,A
+V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,V5I02,11.0,11.0,5.0,6.0,5.0,49536.0,12808.0,23.0,45441.0,A
+V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,V5I03,4.0,4.0,4.0,14.0,4.0,49536.0,10068.0,24.0,46152.0,A
+V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,V5I04,7.0,7.0,3.0,5.0,3.0,49536.0,9594.0,17.0,45724.0,A
+V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,V5I05,6.0,5.0,2.0,10.0,2.0,49536.0,8871.0,18.0,45840.0,A
+V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,V5I06,11.0,9.0,4.0,7.0,5.0,49536.0,13684.0,27.0,45272.0,A
+V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,V5I07,8.0,7.0,5.0,6.0,5.0,49536.0,11591.0,21.0,45452.0,A
+V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,V5I08,8.0,8.0,4.0,5.0,4.0,49536.0,10778.0,20.0,45308.0,A
+V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,V5R01,10.0,10.0,5.0,6.0,4.0,49536.0,12195.0,23.0,46264.0,A
+V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,V5R02,10.0,10.0,4.0,13.0,3.0,49536.0,13463.0,28.0,45268.0,A
+V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,V5R03,10.0,10.0,5.0,5.0,5.0,49536.0,12620.0,23.0,44896.0,A
+V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,V5R04,10.0,9.0,4.0,5.0,4.0,49536.0,11525.0,22.0,45969.0,A
+V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,V5R05,11.0,10.0,4.0,11.0,3.0,49536.0,14791.0,27.0,46115.0,A
+V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,V5R06,10.0,10.0,5.0,6.0,4.0,49536.0,12336.0,22.0,46120.0,A
+V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,V5R07,11.0,10.0,8.0,6.0,8.0,49536.0,15174.0,28.0,45556.0,A
+V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,V5R08,9.0,9.0,6.0,7.0,5.0,49536.0,12878.0,25.0,45464.0,A
+V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,V5R09,10.0,8.0,4.0,7.0,4.0,49536.0,11734.0,22.0,46045.0,A
+V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,V5R10,10.0,8.0,8.0,8.0,8.0,49536.0,14733.0,26.0,45288.0,A
+V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,V5R11,11.0,10.0,6.0,9.0,6.0,49536.0,15998.0,27.0,45534.0,A
+V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,V5R12,9.0,8.0,6.0,7.0,6.0,49536.0,12606.0,22.0,45508.0,A
+V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,V5I01,7.0,7.0,5.0,10.0,2.0,49536.0,12357.0,20.0,46612.0,A
+V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,V5I02,11.0,11.0,4.0,4.0,1.0,49536.0,13314.0,17.0,45441.0,A
+V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,V5I03,4.0,4.0,4.0,15.0,0.0,49536.0,10661.0,21.0,46152.0,A
+V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,V5I04,7.0,7.0,3.0,5.0,0.0,49536.0,10621.0,14.0,45724.0,A
+V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,V5I05,6.0,5.0,2.0,10.0,0.0,49536.0,9169.0,16.0,45840.0,A
+V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,V5I06,11.0,9.0,4.0,8.0,1.0,49536.0,14531.0,22.0,45272.0,A
+V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,V5I07,8.0,8.0,5.0,8.0,1.0,49536.0,12021.0,17.0,45452.0,A
+V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,V5I08,8.0,8.0,3.0,5.0,1.0,49536.0,11368.0,14.0,45308.0,A
+V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,V5R01,10.0,10.0,4.0,5.0,0.0,49536.0,12348.0,17.0,46264.0,A
+V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,V5R02,10.0,10.0,2.0,10.0,0.0,49536.0,14176.0,22.0,45268.0,A
+V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,V5R03,10.0,10.0,4.0,5.0,1.0,49536.0,13252.0,17.0,44896.0,A
+V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,V5R04,10.0,9.0,5.0,6.0,1.0,49536.0,12239.0,19.0,45969.0,A
+V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,V5R05,11.0,10.0,1.0,10.0,0.0,49536.0,15761.0,22.0,46115.0,A
+V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,V5R06,10.0,10.0,3.0,7.0,1.0,49536.0,13312.0,19.0,46120.0,A
+V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,V5R07,11.0,10.0,6.0,8.0,1.0,49536.0,15870.0,21.0,45556.0,A
+V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,V5R08,9.0,9.0,7.0,4.0,1.0,49536.0,12986.0,17.0,45464.0,A
+V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,V5R09,10.0,8.0,2.0,6.0,0.0,49536.0,12379.0,15.0,46045.0,A
+V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,V5R10,10.0,8.0,7.0,7.0,1.0,49536.0,14861.0,18.0,45288.0,A
+V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,V5R11,11.0,10.0,4.0,7.0,0.0,49536.0,16483.0,19.0,45534.0,A
+V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,V5R12,9.0,8.0,6.0,8.0,1.0,49536.0,13214.0,18.0,45508.0,A

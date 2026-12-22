@@ -1,0 +1,13 @@
+variant,model,type,faults,detected,early7,missed_early
+A,final,cooling,40,0.95,0.65,14
+A,final,heat_transfer,38,0.97,0.39,23
+A,final,mechanical,41,0.95,0.37,26
+A,original,cooling,40,0.95,0.65,14
+A,original,heat_transfer,38,0.66,0.24,29
+A,original,mechanical,41,0.8,0.37,26
+B,final,cooling,40,0.98,0.55,18
+B,final,heat_transfer,38,0.79,0.21,30
+B,final,mechanical,41,0.9,0.39,25
+B,original,cooling,40,0.92,0.55,18
+B,original,heat_transfer,38,0.47,0.11,34
+B,original,mechanical,41,0.76,0.24,31

@@ -1,0 +1,1099 @@
+chiller,type,detected,lead_days,early7,lead_ge10,alert_30d_before_ge14,system,split,alert_expiry_days,threshold_source,set,group,variant
+V5I01,mechanical,True,11.697916666666666,True,True,True,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I01,heat_transfer,True,1.5625,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I01,cooling,False,,False,False,True,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I01,mechanical,True,2.3333333333333335,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I01,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I01,cooling,True,11.125,True,True,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I01,mechanical,True,1.875,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I02,cooling,True,13.791666666666666,True,True,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I02,heat_transfer,True,3.03125,False,False,True,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I02,mechanical,True,8.510416666666666,True,False,True,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I02,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I02,mechanical,True,6.4375,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I02,cooling,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I02,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I02,mechanical,True,10.84375,True,True,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I02,cooling,True,2.8854166666666665,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I02,mechanical,True,9.875,True,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I02,heat_transfer,True,0.375,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I03,cooling,True,8.5,True,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I03,mechanical,True,8.09375,True,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I03,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I03,heat_transfer,True,1.6041666666666667,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I04,heat_transfer,True,5.25,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I04,cooling,True,8.052083333333334,True,False,True,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I04,mechanical,True,0.4270833333333333,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I04,cooling,True,9.6875,True,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I04,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I04,mechanical,True,5.96875,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I04,cooling,False,,False,False,True,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I05,mechanical,True,10.125,True,True,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I05,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I05,cooling,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I05,cooling,True,3.125,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I05,mechanical,True,5.947916666666667,False,False,True,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I05,heat_transfer,True,3.84375,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I06,heat_transfer,True,3.7708333333333335,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I06,cooling,True,13.333333333333334,True,True,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I06,mechanical,True,9.697916666666666,True,False,True,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I06,cooling,True,11.0,True,True,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I06,heat_transfer,True,1.4166666666666667,False,False,True,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I06,mechanical,True,4.572916666666667,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I06,cooling,True,1.2604166666666667,False,False,True,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I06,mechanical,True,7.666666666666667,True,False,True,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I06,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I06,cooling,True,1.6875,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I06,mechanical,True,7.6875,True,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I07,mechanical,True,7.270833333333333,True,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I07,heat_transfer,True,4.072916666666667,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I07,cooling,True,11.114583333333334,True,True,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I07,heat_transfer,True,3.3645833333333335,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I07,mechanical,True,5.9375,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I07,cooling,True,5.760416666666667,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I07,mechanical,True,0.2604166666666667,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I07,heat_transfer,True,6.25,False,False,True,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I08,cooling,True,4.03125,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I08,heat_transfer,True,1.5520833333333333,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I08,mechanical,True,6.46875,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I08,heat_transfer,True,0.052083333333333336,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I08,cooling,True,1.2604166666666667,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I08,mechanical,True,4.729166666666667,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I08,cooling,True,12.697916666666666,True,True,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I08,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5R01,mechanical,True,12.604166666666666,True,True,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R01,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R01,cooling,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R01,cooling,True,0.4791666666666667,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R01,mechanical,True,4.489583333333333,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R01,heat_transfer,True,1.25,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R01,mechanical,True,4.9375,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R01,cooling,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R01,heat_transfer,True,0.9375,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R01,heat_transfer,True,2.1145833333333335,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R02,cooling,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R02,heat_transfer,True,5.145833333333333,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R02,mechanical,True,0.8125,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R02,cooling,True,4.833333333333333,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R02,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R02,mechanical,True,5.864583333333333,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R02,cooling,True,13.5,True,True,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R02,heat_transfer,True,8.25,True,False,True,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R02,mechanical,True,9.041666666666666,True,False,True,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R02,mechanical,True,9.520833333333334,True,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R03,mechanical,True,10.916666666666666,True,True,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R03,cooling,True,6.0625,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R03,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R03,mechanical,True,12.041666666666666,True,True,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R03,cooling,True,10.15625,True,True,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R03,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R03,mechanical,True,6.71875,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R03,cooling,True,3.46875,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R03,heat_transfer,True,7.020833333333333,True,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R03,cooling,True,7.375,True,False,True,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R04,mechanical,True,3.21875,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R04,heat_transfer,True,0.28125,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R04,cooling,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R04,heat_transfer,False,,False,False,True,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R04,mechanical,True,1.3854166666666667,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R04,cooling,True,9.447916666666666,True,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R04,heat_transfer,True,8.4375,True,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R04,mechanical,True,8.28125,True,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R04,cooling,True,2.8854166666666665,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R04,cooling,True,11.083333333333334,True,True,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R05,cooling,True,3.8958333333333335,False,False,True,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R05,mechanical,True,3.0104166666666665,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R05,heat_transfer,True,2.8541666666666665,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R05,cooling,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R05,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R05,mechanical,True,9.958333333333334,True,False,True,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R05,cooling,True,3.9791666666666665,False,False,True,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R05,heat_transfer,True,2.6041666666666665,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R05,mechanical,True,6.5,False,False,True,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R05,cooling,True,8.791666666666666,True,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R05,heat_transfer,True,12.989583333333334,True,True,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R06,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R06,cooling,True,7.510416666666667,True,False,True,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R06,mechanical,True,5.354166666666667,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R06,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R06,cooling,True,1.2604166666666667,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R06,mechanical,True,1.8958333333333333,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R06,mechanical,True,13.125,True,True,True,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R06,cooling,True,0.3645833333333333,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R06,heat_transfer,True,3.9791666666666665,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R06,mechanical,True,10.270833333333334,True,True,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R07,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R07,mechanical,True,6.3125,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R07,cooling,True,4.916666666666667,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R07,heat_transfer,True,11.291666666666666,True,True,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R07,mechanical,True,13.020833333333334,True,True,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R07,cooling,True,7.989583333333333,True,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R07,mechanical,True,13.9375,True,True,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R07,cooling,True,5.791666666666667,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R07,heat_transfer,True,1.7708333333333333,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R07,mechanical,True,9.385416666666666,True,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R07,cooling,True,10.708333333333334,True,True,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R08,mechanical,True,7.09375,True,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R08,cooling,True,7.979166666666667,True,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R08,heat_transfer,True,1.3125,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R08,mechanical,True,7.833333333333333,True,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R08,cooling,True,10.104166666666666,True,True,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R08,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R08,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R08,cooling,True,10.03125,True,True,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R08,mechanical,True,12.625,True,True,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R09,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R09,mechanical,True,8.302083333333334,True,False,True,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R09,cooling,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R09,mechanical,True,5.770833333333333,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R09,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R09,cooling,True,3.75,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R09,heat_transfer,True,0.4583333333333333,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R09,cooling,False,,False,False,True,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R09,mechanical,True,12.104166666666666,True,True,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R09,mechanical,True,9.791666666666666,True,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R10,heat_transfer,True,4.104166666666667,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R10,cooling,True,8.041666666666666,True,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R10,mechanical,True,8.822916666666666,True,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R10,mechanical,True,8.5625,True,False,True,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R10,cooling,True,7.895833333333333,True,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R10,heat_transfer,False,,False,False,True,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R10,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R10,cooling,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R10,mechanical,True,13.229166666666666,True,True,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R10,cooling,True,6.770833333333333,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R11,heat_transfer,True,10.802083333333334,True,True,True,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R11,cooling,True,6.677083333333333,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R11,mechanical,True,8.125,True,False,True,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R11,heat_transfer,True,1.4479166666666667,False,False,True,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R11,mechanical,True,0.6666666666666666,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R11,cooling,True,5.010416666666667,False,False,True,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R11,cooling,True,10.145833333333334,True,True,True,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R11,mechanical,True,5.260416666666667,False,False,True,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R11,heat_transfer,False,,False,False,True,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R11,cooling,True,9.0625,True,False,True,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R11,mechanical,True,13.5,True,True,True,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R12,heat_transfer,True,4.125,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R12,cooling,True,11.177083333333334,True,True,True,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R12,mechanical,True,10.8125,True,True,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R12,cooling,True,4.65625,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R12,heat_transfer,True,3.1354166666666665,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R12,cooling,True,9.21875,True,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R12,mechanical,True,10.635416666666666,True,True,True,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R12,heat_transfer,True,3.0,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R12,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5I01,mechanical,True,11.666666666666666,True,True,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I01,heat_transfer,True,1.4791666666666667,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I01,cooling,False,,False,False,True,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I01,mechanical,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I01,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I01,cooling,True,9.760416666666666,True,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I01,mechanical,True,1.65625,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I02,cooling,True,8.104166666666666,True,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I02,heat_transfer,True,3.0,False,False,True,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I02,mechanical,True,12.614583333333334,True,True,True,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I02,heat_transfer,False,,False,False,True,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I02,mechanical,True,6.322916666666667,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I02,cooling,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I02,heat_transfer,False,,False,False,True,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I02,mechanical,True,8.666666666666666,True,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I02,cooling,True,2.8125,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I02,mechanical,True,9.28125,True,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I02,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I03,cooling,True,8.458333333333334,True,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I03,mechanical,True,7.958333333333333,True,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I03,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I03,heat_transfer,True,1.46875,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I04,heat_transfer,True,5.052083333333333,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I04,cooling,True,13.59375,True,True,True,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I04,mechanical,True,0.20833333333333334,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I04,cooling,True,9.395833333333334,True,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I04,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I04,mechanical,True,5.666666666666667,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I04,cooling,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I05,mechanical,True,10.0625,True,True,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I05,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I05,cooling,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I05,cooling,True,3.0625,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I05,mechanical,True,5.90625,False,False,True,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I05,heat_transfer,True,3.59375,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I06,heat_transfer,True,3.625,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I06,cooling,True,13.21875,True,True,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I06,mechanical,True,2.59375,False,False,True,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I06,cooling,True,10.677083333333334,True,True,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I06,heat_transfer,True,1.0833333333333333,False,False,True,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I06,mechanical,True,4.520833333333333,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I06,cooling,True,1.09375,False,False,True,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I06,mechanical,True,0.6145833333333334,False,False,True,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I06,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I06,cooling,True,0.08333333333333333,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I06,mechanical,True,6.666666666666667,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I07,mechanical,True,5.40625,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I07,heat_transfer,True,4.020833333333333,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I07,cooling,True,10.78125,True,True,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I07,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I07,mechanical,True,5.802083333333333,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I07,cooling,True,5.541666666666667,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I07,mechanical,True,0.10416666666666667,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I07,heat_transfer,True,4.520833333333333,False,False,True,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I08,cooling,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I08,heat_transfer,True,1.3541666666666667,False,False,True,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I08,mechanical,True,6.34375,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I08,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I08,cooling,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I08,mechanical,True,4.041666666666667,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I08,cooling,True,12.28125,True,True,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I08,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5R01,mechanical,True,11.864583333333334,True,True,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R01,heat_transfer,False,,False,False,True,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R01,cooling,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R01,cooling,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R01,mechanical,True,3.4583333333333335,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R01,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R01,mechanical,True,4.802083333333333,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R01,cooling,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R01,heat_transfer,True,0.4270833333333333,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R01,heat_transfer,True,1.9270833333333333,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R02,cooling,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R02,heat_transfer,True,4.416666666666667,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R02,mechanical,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R02,cooling,True,4.5,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R02,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R02,mechanical,True,5.791666666666667,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R02,cooling,True,13.40625,True,True,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R02,heat_transfer,False,,False,False,True,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R02,mechanical,True,1.9479166666666667,False,False,True,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R02,mechanical,True,9.416666666666666,True,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R03,mechanical,True,10.666666666666666,True,True,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R03,cooling,True,5.447916666666667,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R03,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R03,mechanical,True,9.4375,True,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R03,cooling,True,9.489583333333334,True,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R03,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R03,mechanical,True,6.65625,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R03,cooling,True,2.2916666666666665,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R03,heat_transfer,True,5.75,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R03,cooling,True,6.0625,False,False,True,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R04,mechanical,True,2.9895833333333335,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R04,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R04,cooling,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R04,heat_transfer,False,,False,False,True,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R04,mechanical,True,0.19791666666666666,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R04,cooling,True,9.083333333333334,True,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R04,heat_transfer,True,7.53125,True,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R04,mechanical,True,8.125,True,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R04,cooling,True,2.75,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R04,cooling,True,10.09375,True,True,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R05,cooling,True,3.7916666666666665,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R05,mechanical,True,2.875,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R05,heat_transfer,True,1.9375,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R05,cooling,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R05,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R05,mechanical,True,2.8958333333333335,False,False,True,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R05,cooling,True,12.125,True,True,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R05,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R05,mechanical,True,6.458333333333333,False,False,True,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R05,cooling,True,8.510416666666666,True,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R05,heat_transfer,True,3.3958333333333335,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R06,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R06,cooling,True,0.3229166666666667,False,False,True,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R06,mechanical,True,4.541666666666667,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R06,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R06,cooling,True,1.1145833333333333,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R06,mechanical,True,1.7395833333333333,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R06,mechanical,True,6.0,False,False,True,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R06,cooling,True,0.17708333333333334,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R06,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R06,mechanical,True,9.90625,True,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R07,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R07,mechanical,True,5.96875,False,False,True,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R07,cooling,True,4.791666666666667,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R07,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R07,mechanical,True,12.895833333333334,True,True,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R07,cooling,True,7.854166666666667,True,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R07,mechanical,True,13.572916666666666,True,True,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R07,cooling,True,5.666666666666667,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R07,heat_transfer,True,1.125,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R07,mechanical,True,9.322916666666666,True,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R07,cooling,True,10.416666666666666,True,True,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R08,mechanical,True,6.979166666666667,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R08,cooling,True,6.9375,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R08,heat_transfer,True,1.09375,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R08,mechanical,True,7.635416666666667,True,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R08,cooling,True,10.010416666666666,True,True,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R08,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R08,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R08,cooling,True,9.854166666666666,True,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R08,mechanical,True,12.552083333333334,True,True,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R09,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R09,mechanical,True,0.8958333333333334,False,False,True,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R09,cooling,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R09,mechanical,True,5.71875,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R09,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R09,cooling,True,3.3020833333333335,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R09,heat_transfer,True,0.3541666666666667,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R09,cooling,False,,False,False,True,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R09,mechanical,True,12.0,True,True,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R09,mechanical,True,8.84375,True,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R10,heat_transfer,True,3.9583333333333335,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R10,cooling,True,7.979166666666667,True,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R10,mechanical,True,8.75,True,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R10,mechanical,True,11.3125,True,True,True,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R10,cooling,True,7.75,True,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R10,heat_transfer,False,,False,False,True,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R10,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R10,cooling,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R10,mechanical,True,13.15625,True,True,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R10,cooling,True,6.6875,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R11,heat_transfer,True,8.010416666666666,True,False,True,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R11,cooling,True,6.364583333333333,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R11,mechanical,True,11.0625,True,True,True,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R11,heat_transfer,False,,False,False,True,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R11,mechanical,True,0.6145833333333334,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R11,cooling,True,13.5625,True,True,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R11,cooling,True,8.791666666666666,True,False,True,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R11,mechanical,True,5.229166666666667,False,False,True,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R11,heat_transfer,False,,False,False,True,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R11,cooling,True,1.9791666666666667,False,False,True,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R11,mechanical,True,13.46875,True,True,True,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R12,heat_transfer,True,2.7916666666666665,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R12,cooling,True,11.0625,True,True,True,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R12,mechanical,True,10.770833333333334,True,True,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R12,cooling,True,4.5,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R12,heat_transfer,True,2.6145833333333335,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R12,cooling,True,9.072916666666666,True,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R12,mechanical,True,5.958333333333333,False,False,True,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R12,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R12,heat_transfer,False,,False,False,False,"control (original RF, 53 features)",holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5I01,mechanical,True,8.104166666666666,True,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I01,heat_transfer,True,13.052083333333334,True,True,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I01,cooling,True,8.197916666666666,True,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I01,mechanical,True,11.947916666666666,True,True,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I01,heat_transfer,True,3.3020833333333335,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I01,cooling,True,12.8125,True,True,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I01,mechanical,True,2.1041666666666665,False,False,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I02,cooling,True,6.760416666666667,False,False,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I02,heat_transfer,True,2.9479166666666665,False,False,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I02,mechanical,True,8.59375,True,False,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I02,heat_transfer,True,1.3125,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I02,mechanical,True,11.03125,True,True,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I02,cooling,True,2.125,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I02,heat_transfer,True,0.75,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I02,mechanical,True,7.385416666666667,True,False,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I02,cooling,True,5.583333333333333,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I02,mechanical,True,6.135416666666667,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I02,heat_transfer,True,2.9791666666666665,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I03,cooling,True,12.75,True,True,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I03,mechanical,True,9.010416666666666,True,False,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I03,heat_transfer,True,6.166666666666667,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I03,heat_transfer,True,7.302083333333333,True,False,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I04,heat_transfer,True,5.697916666666667,False,False,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I04,cooling,True,11.96875,True,True,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I04,mechanical,True,1.6458333333333333,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I04,cooling,True,8.5625,True,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I04,heat_transfer,True,2.0625,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I04,mechanical,True,6.03125,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I04,cooling,True,4.802083333333333,False,False,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I05,mechanical,True,6.15625,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I05,heat_transfer,True,4.9375,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I05,cooling,True,8.958333333333334,True,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I05,cooling,False,,False,False,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I05,mechanical,True,5.614583333333333,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I05,heat_transfer,True,10.75,True,True,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I06,heat_transfer,False,,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I06,cooling,True,13.885416666666666,True,True,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I06,mechanical,True,13.166666666666666,True,True,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I06,cooling,True,6.75,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I06,heat_transfer,True,1.5625,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I06,mechanical,True,4.145833333333333,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I06,cooling,True,6.239583333333333,False,False,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I06,mechanical,True,12.291666666666666,True,True,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I06,heat_transfer,True,4.0625,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I06,cooling,False,,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I06,mechanical,True,12.854166666666666,True,True,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I07,mechanical,True,10.572916666666666,True,True,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I07,heat_transfer,True,12.09375,True,True,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I07,cooling,True,7.375,True,False,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I07,heat_transfer,True,0.020833333333333332,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I07,mechanical,True,7.0625,True,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I07,cooling,True,9.010416666666666,True,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I07,mechanical,True,0.2916666666666667,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I07,heat_transfer,True,7.3125,True,False,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I08,cooling,True,9.177083333333334,True,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I08,heat_transfer,True,0.08333333333333333,False,False,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I08,mechanical,True,13.572916666666666,True,True,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I08,heat_transfer,True,6.489583333333333,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I08,cooling,True,13.4375,True,True,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I08,mechanical,True,3.9791666666666665,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I08,cooling,True,8.739583333333334,True,False,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I08,heat_transfer,True,7.572916666666667,True,False,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5R01,mechanical,True,7.21875,True,False,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R01,heat_transfer,False,,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R01,cooling,True,0.6979166666666666,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R01,cooling,True,4.135416666666667,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R01,mechanical,True,7.15625,True,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R01,heat_transfer,False,,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R01,mechanical,True,6.625,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R01,cooling,True,13.4375,True,True,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R01,heat_transfer,True,7.979166666666667,True,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R01,heat_transfer,True,7.729166666666667,True,False,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R02,cooling,True,9.489583333333334,True,False,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R02,heat_transfer,True,5.65625,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R02,mechanical,True,1.1666666666666667,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R02,cooling,True,5.0,False,False,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R02,heat_transfer,False,,False,False,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R02,mechanical,True,5.875,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R02,cooling,True,13.395833333333334,True,True,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R02,heat_transfer,True,13.75,True,True,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R02,mechanical,True,8.9375,True,False,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R02,mechanical,True,3.59375,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R03,mechanical,True,0.65625,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R03,cooling,True,11.479166666666666,True,True,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R03,heat_transfer,True,3.1666666666666665,False,False,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R03,mechanical,True,12.0625,True,True,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R03,cooling,True,8.416666666666666,True,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R03,heat_transfer,True,8.15625,True,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R03,mechanical,True,6.979166666666667,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R03,cooling,True,7.3125,True,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R03,heat_transfer,True,4.416666666666667,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R03,cooling,True,8.291666666666666,True,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R04,mechanical,True,1.4375,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R04,heat_transfer,True,7.041666666666667,True,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R04,cooling,True,0.4583333333333333,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R04,heat_transfer,False,,False,False,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R04,mechanical,True,1.8958333333333333,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R04,cooling,True,12.729166666666666,True,True,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R04,heat_transfer,True,13.46875,True,True,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R04,mechanical,True,11.645833333333334,True,True,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R04,cooling,True,1.9375,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R04,cooling,True,12.604166666666666,True,True,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R05,cooling,True,9.520833333333334,True,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R05,mechanical,True,1.78125,False,False,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R05,heat_transfer,True,2.8854166666666665,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R05,cooling,True,2.3854166666666665,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R05,heat_transfer,True,3.9583333333333335,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R05,mechanical,True,10.770833333333334,True,True,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R05,cooling,True,6.927083333333333,False,False,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R05,heat_transfer,False,,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R05,mechanical,True,6.270833333333333,False,False,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R05,cooling,True,9.666666666666666,True,False,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R05,heat_transfer,True,5.010416666666667,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R06,heat_transfer,True,3.9166666666666665,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R06,cooling,True,7.03125,True,False,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R06,mechanical,True,3.46875,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R06,heat_transfer,True,1.5729166666666667,False,False,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R06,cooling,True,10.4375,True,True,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R06,mechanical,True,2.15625,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R06,mechanical,True,12.90625,True,True,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R06,cooling,True,4.53125,False,False,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R06,heat_transfer,True,3.0416666666666665,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R06,mechanical,True,11.052083333333334,True,True,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R07,heat_transfer,True,11.708333333333334,True,True,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R07,mechanical,True,6.479166666666667,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R07,cooling,True,9.677083333333334,True,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R07,heat_transfer,False,,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R07,mechanical,True,9.916666666666666,True,False,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R07,cooling,True,11.0625,True,True,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R07,mechanical,True,13.270833333333334,True,True,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R07,cooling,True,11.427083333333334,True,True,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R07,heat_transfer,False,,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R07,mechanical,True,9.041666666666666,True,False,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R07,cooling,True,11.78125,True,True,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R08,mechanical,True,6.71875,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R08,cooling,True,13.53125,True,True,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R08,heat_transfer,True,7.885416666666667,True,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R08,mechanical,True,7.635416666666667,True,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R08,cooling,True,11.197916666666666,True,True,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R08,heat_transfer,False,,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R08,heat_transfer,False,,False,False,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R08,cooling,True,10.791666666666666,True,True,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R08,mechanical,True,10.09375,True,True,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R09,heat_transfer,False,,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R09,mechanical,True,8.59375,True,False,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R09,cooling,False,,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R09,mechanical,True,7.5,True,False,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R09,heat_transfer,True,7.645833333333333,True,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R09,cooling,True,6.427083333333333,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R09,heat_transfer,True,5.375,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R09,cooling,True,4.364583333333333,False,False,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R09,mechanical,True,12.90625,True,True,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R09,mechanical,True,9.802083333333334,True,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R10,heat_transfer,True,11.3125,True,True,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R10,cooling,True,8.760416666666666,True,False,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R10,mechanical,True,10.041666666666666,True,True,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R10,mechanical,True,9.364583333333334,True,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R10,cooling,True,7.427083333333333,True,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R10,heat_transfer,False,,False,False,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R10,heat_transfer,True,9.354166666666666,True,False,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R10,cooling,True,0.4166666666666667,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R10,mechanical,True,8.895833333333334,True,False,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R10,cooling,True,7.03125,True,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R11,heat_transfer,True,13.4375,True,True,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R11,cooling,True,9.375,True,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R11,mechanical,True,9.25,True,False,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R11,heat_transfer,True,2.4791666666666665,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R11,mechanical,True,0.22916666666666666,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R11,cooling,True,7.416666666666667,True,False,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R11,cooling,True,7.197916666666667,True,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R11,mechanical,True,5.010416666666667,False,False,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R11,heat_transfer,True,0.9166666666666666,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R11,cooling,True,8.28125,True,False,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R11,mechanical,True,8.333333333333334,True,False,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R12,heat_transfer,True,9.583333333333334,True,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R12,cooling,True,5.197916666666667,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R12,mechanical,True,10.197916666666666,True,True,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R12,cooling,True,9.5,True,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R12,heat_transfer,True,3.8541666666666665,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R12,cooling,True,11.84375,True,True,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R12,mechanical,True,13.895833333333334,True,True,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R12,heat_transfer,True,4.864583333333333,False,False,False,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R12,heat_transfer,False,,False,False,True,final design (RF + 39 degradation features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5I01,mechanical,True,7.666666666666667,True,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I01,heat_transfer,True,0.28125,False,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I01,cooling,True,7.6875,True,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I01,mechanical,True,12.53125,True,True,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I01,heat_transfer,True,9.46875,True,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I01,cooling,True,1.5729166666666667,False,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I01,mechanical,True,1.2708333333333333,False,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I02,cooling,True,13.375,True,True,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I02,heat_transfer,True,4.052083333333333,False,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I02,mechanical,True,8.447916666666666,True,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I02,heat_transfer,True,3.5729166666666665,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I02,mechanical,True,12.875,True,True,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I02,cooling,True,1.75,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I02,heat_transfer,True,0.875,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I02,mechanical,True,0.20833333333333334,False,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I02,cooling,True,5.625,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I02,mechanical,True,5.78125,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I02,heat_transfer,True,7.15625,True,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I03,cooling,True,13.229166666666666,True,True,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I03,mechanical,True,10.625,True,True,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I03,heat_transfer,True,7.84375,True,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I03,heat_transfer,True,13.979166666666666,True,True,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I04,heat_transfer,True,5.635416666666667,False,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I04,cooling,True,4.489583333333333,False,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I04,mechanical,True,1.0,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I04,cooling,True,8.75,True,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I04,heat_transfer,True,2.6458333333333335,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I04,mechanical,True,5.697916666666667,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I04,cooling,True,4.677083333333333,False,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I05,mechanical,True,5.53125,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I05,heat_transfer,True,4.21875,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I05,cooling,True,12.666666666666666,True,True,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I05,cooling,False,,False,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I05,mechanical,True,5.072916666666667,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I05,heat_transfer,True,10.239583333333334,True,True,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I06,heat_transfer,True,8.34375,True,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I06,cooling,True,13.875,True,True,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I06,mechanical,True,12.78125,True,True,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I06,cooling,True,10.15625,True,True,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I06,heat_transfer,True,1.9583333333333333,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I06,mechanical,True,3.7395833333333335,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I06,cooling,True,5.885416666666667,False,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I06,mechanical,True,12.177083333333334,True,True,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I06,heat_transfer,True,3.75,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I06,cooling,False,,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I06,mechanical,True,12.25,True,True,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I07,mechanical,True,9.90625,True,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I07,heat_transfer,True,0.4166666666666667,False,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I07,cooling,True,6.854166666666667,False,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I07,heat_transfer,True,4.833333333333333,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I07,mechanical,True,8.052083333333334,True,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I07,cooling,True,11.260416666666666,True,True,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I07,mechanical,False,,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I07,heat_transfer,True,7.677083333333333,True,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I08,cooling,True,10.447916666666666,True,True,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I08,heat_transfer,True,1.5416666666666667,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I08,mechanical,True,13.166666666666666,True,True,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I08,heat_transfer,True,5.802083333333333,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I08,cooling,True,12.833333333333334,True,True,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I08,mechanical,True,4.375,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I08,cooling,True,3.53125,False,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I08,heat_transfer,True,6.854166666666667,False,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5R01,mechanical,True,0.84375,False,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R01,heat_transfer,True,1.7083333333333333,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R01,cooling,True,0.9895833333333334,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R01,cooling,True,5.197916666666667,False,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R01,mechanical,True,9.28125,True,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R01,heat_transfer,False,,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R01,mechanical,True,8.0,True,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R01,cooling,True,13.395833333333334,True,True,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R01,heat_transfer,True,9.354166666666666,True,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R01,heat_transfer,True,1.59375,False,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R02,cooling,True,0.3854166666666667,False,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R02,heat_transfer,True,7.520833333333333,True,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R02,mechanical,True,0.9895833333333334,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R02,cooling,True,5.489583333333333,False,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R02,heat_transfer,False,,False,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R02,mechanical,True,5.375,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R02,cooling,True,7.864583333333333,True,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R02,heat_transfer,True,13.3125,True,True,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R02,mechanical,True,1.9791666666666667,False,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R02,mechanical,True,3.125,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R03,mechanical,True,5.625,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R03,cooling,True,11.052083333333334,True,True,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R03,heat_transfer,True,2.6770833333333335,False,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R03,mechanical,True,13.427083333333334,True,True,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R03,cooling,True,9.333333333333334,True,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R03,heat_transfer,True,11.479166666666666,True,True,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R03,mechanical,True,6.5625,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R03,cooling,True,6.59375,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R03,heat_transfer,True,4.40625,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R03,cooling,True,13.385416666666666,True,True,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R04,mechanical,True,1.5833333333333333,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R04,heat_transfer,True,6.739583333333333,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R04,cooling,True,1.0416666666666667,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R04,heat_transfer,False,,False,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R04,mechanical,True,1.4166666666666667,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R04,cooling,True,12.583333333333334,True,True,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R04,heat_transfer,True,13.21875,True,True,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R04,mechanical,True,11.697916666666666,True,True,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R04,cooling,True,1.5208333333333333,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R04,cooling,True,12.177083333333334,True,True,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R05,cooling,True,9.46875,True,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R05,mechanical,True,1.3854166666666667,False,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R05,heat_transfer,True,2.5625,False,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R05,cooling,True,1.8333333333333333,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R05,heat_transfer,True,4.041666666666667,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R05,mechanical,True,3.3229166666666665,False,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R05,cooling,False,,False,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R05,heat_transfer,True,1.09375,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R05,mechanical,True,6.354166666666667,False,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R05,cooling,True,2.5208333333333335,False,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R05,heat_transfer,True,4.385416666666667,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R06,heat_transfer,True,3.9479166666666665,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R06,cooling,True,13.59375,True,True,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R06,mechanical,True,2.9479166666666665,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R06,heat_transfer,True,7.260416666666667,True,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R06,cooling,True,4.489583333333333,False,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R06,mechanical,True,2.0729166666666665,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R06,mechanical,True,5.291666666666667,False,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R06,cooling,True,4.3125,False,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R06,heat_transfer,True,0.23958333333333334,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R06,mechanical,True,11.208333333333334,True,True,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R07,heat_transfer,True,11.71875,True,True,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R07,mechanical,True,6.552083333333333,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R07,cooling,True,9.114583333333334,True,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R07,heat_transfer,False,,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R07,mechanical,True,2.5520833333333335,False,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R07,cooling,True,0.3854166666666667,False,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R07,mechanical,True,12.989583333333334,True,True,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R07,cooling,True,13.395833333333334,True,True,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R07,heat_transfer,True,3.2916666666666665,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R07,mechanical,True,8.697916666666666,True,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R07,cooling,True,11.145833333333334,True,True,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R08,mechanical,True,6.21875,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R08,cooling,True,12.885416666666666,True,True,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R08,heat_transfer,True,10.427083333333334,True,True,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R08,mechanical,True,6.96875,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R08,cooling,True,11.677083333333334,True,True,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R08,heat_transfer,True,7.239583333333333,True,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R08,heat_transfer,True,0.8229166666666666,False,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R08,cooling,True,10.15625,True,True,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R08,mechanical,True,3.0729166666666665,False,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R09,heat_transfer,False,,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R09,mechanical,True,1.5,False,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R09,cooling,False,,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R09,mechanical,True,1.6979166666666667,False,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R09,heat_transfer,True,7.239583333333333,True,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R09,cooling,True,6.197916666666667,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R09,heat_transfer,True,5.395833333333333,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R09,cooling,True,3.8958333333333335,False,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R09,mechanical,True,12.708333333333334,True,True,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R09,mechanical,True,9.135416666666666,True,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R10,heat_transfer,True,11.354166666666666,True,True,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R10,cooling,True,10.114583333333334,True,True,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R10,mechanical,True,9.25,True,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R10,mechanical,True,10.40625,True,True,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R10,cooling,True,7.28125,True,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R10,heat_transfer,True,0.9166666666666666,False,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R10,heat_transfer,True,10.260416666666666,True,True,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R10,cooling,False,,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R10,mechanical,True,8.0625,True,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R10,cooling,True,7.84375,True,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R11,heat_transfer,True,6.96875,False,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R11,cooling,True,8.6875,True,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R11,mechanical,True,1.7083333333333333,False,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R11,heat_transfer,True,2.1354166666666665,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R11,mechanical,False,,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R11,cooling,True,6.770833333333333,False,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R11,cooling,True,9.03125,True,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R11,mechanical,True,4.28125,False,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R11,heat_transfer,True,0.75,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R11,cooling,True,1.3020833333333333,False,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R11,mechanical,True,7.614583333333333,True,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R12,heat_transfer,True,8.885416666666666,True,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R12,cooling,True,4.96875,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R12,mechanical,True,9.916666666666666,True,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R12,cooling,True,9.052083333333334,True,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R12,heat_transfer,True,5.395833333333333,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R12,cooling,True,11.333333333333334,True,True,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R12,mechanical,True,2.84375,False,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R12,heat_transfer,True,5.729166666666667,False,False,False,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R12,heat_transfer,False,,False,False,True,final design (RF + 39 degradation features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5I01,mechanical,True,7.3125,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I01,heat_transfer,True,7.15625,True,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I01,cooling,True,7.6875,True,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I01,mechanical,True,12.03125,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I01,heat_transfer,True,9.447916666666666,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I01,cooling,True,13.760416666666666,True,True,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I01,mechanical,True,1.2708333333333333,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I02,cooling,True,13.28125,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I02,heat_transfer,True,4.083333333333333,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I02,mechanical,True,8.604166666666666,True,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I02,heat_transfer,True,1.6666666666666667,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I02,mechanical,True,11.1875,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I02,cooling,True,2.21875,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I02,heat_transfer,True,1.6145833333333333,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I02,mechanical,True,7.270833333333333,True,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I02,cooling,True,4.864583333333333,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I02,mechanical,True,3.75,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I02,heat_transfer,True,7.1875,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I03,cooling,True,12.385416666666666,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I03,mechanical,True,10.385416666666666,True,True,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I03,heat_transfer,True,7.625,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I03,heat_transfer,True,13.552083333333334,True,True,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I04,heat_transfer,True,7.635416666666667,True,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I04,cooling,True,11.770833333333334,True,True,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I04,mechanical,True,0.8645833333333334,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I04,cooling,True,8.760416666666666,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I04,heat_transfer,True,2.125,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I04,mechanical,True,5.65625,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I04,cooling,True,5.041666666666667,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I05,mechanical,True,6.3125,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I05,heat_transfer,True,4.177083333333333,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I05,cooling,True,12.729166666666666,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I05,cooling,False,,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I05,mechanical,True,4.8125,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I05,heat_transfer,True,10.125,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I06,heat_transfer,True,6.208333333333333,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I06,cooling,True,13.46875,True,True,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I06,mechanical,True,12.78125,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I06,cooling,True,6.15625,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I06,heat_transfer,False,,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I06,mechanical,True,3.6354166666666665,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I06,cooling,True,6.302083333333333,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I06,mechanical,True,12.239583333333334,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I06,heat_transfer,True,0.3854166666666667,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I06,cooling,False,,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I06,mechanical,True,12.291666666666666,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I07,mechanical,True,9.90625,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I07,heat_transfer,True,7.270833333333333,True,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I07,cooling,True,11.84375,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I07,heat_transfer,True,3.8125,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I07,mechanical,True,6.447916666666667,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I07,cooling,True,11.322916666666666,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I07,mechanical,False,,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I07,heat_transfer,True,10.0,True,True,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I08,cooling,True,8.3125,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I08,heat_transfer,True,0.5416666666666666,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I08,mechanical,True,12.052083333333334,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I08,heat_transfer,True,5.697916666666667,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I08,cooling,True,12.614583333333334,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I08,mechanical,True,3.4479166666666665,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I08,cooling,True,9.541666666666666,True,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5I08,heat_transfer,True,6.875,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_irregular,irregular schedule,A
+V5R01,mechanical,True,7.53125,True,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R01,heat_transfer,True,1.7395833333333333,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R01,cooling,True,0.21875,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R01,cooling,True,3.34375,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R01,mechanical,True,9.1875,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R01,heat_transfer,True,1.3229166666666667,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R01,mechanical,True,6.614583333333333,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R01,cooling,True,13.114583333333334,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R01,heat_transfer,True,9.15625,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R01,heat_transfer,True,7.333333333333333,True,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R02,cooling,True,7.84375,True,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R02,heat_transfer,True,5.083333333333333,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R02,mechanical,True,0.3854166666666667,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R02,cooling,True,5.5,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R02,heat_transfer,True,0.71875,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R02,mechanical,True,5.40625,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R02,cooling,True,12.572916666666666,True,True,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R02,heat_transfer,True,10.583333333333334,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R02,mechanical,True,8.979166666666666,True,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R02,mechanical,True,2.7708333333333335,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R03,mechanical,True,1.6666666666666667,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R03,cooling,True,9.3125,True,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R03,heat_transfer,True,2.90625,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R03,mechanical,True,13.010416666666666,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R03,cooling,True,7.677083333333333,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R03,heat_transfer,True,10.385416666666666,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R03,mechanical,True,6.239583333333333,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R03,cooling,True,6.489583333333333,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R03,heat_transfer,True,4.4375,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R03,cooling,True,13.645833333333334,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R04,mechanical,True,0.6458333333333334,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R04,heat_transfer,True,6.75,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R04,cooling,True,1.6875,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R04,heat_transfer,False,,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R04,mechanical,True,0.9791666666666666,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R04,cooling,True,12.510416666666666,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R04,heat_transfer,True,13.322916666666666,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R04,mechanical,True,11.25,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R04,cooling,True,0.8541666666666666,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R04,cooling,True,11.947916666666666,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R05,cooling,True,8.791666666666666,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R05,mechanical,True,0.9479166666666666,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R05,heat_transfer,True,2.8125,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R05,cooling,True,1.2916666666666667,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R05,heat_transfer,True,3.46875,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R05,mechanical,True,9.010416666666666,True,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R05,cooling,True,8.041666666666666,True,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R05,heat_transfer,False,,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R05,mechanical,True,5.583333333333333,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R05,cooling,True,9.520833333333334,True,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R05,heat_transfer,True,4.489583333333333,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R06,heat_transfer,True,3.7708333333333335,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R06,cooling,True,13.083333333333334,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R06,mechanical,True,2.9479166666666665,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R06,heat_transfer,True,7.135416666666667,True,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R06,cooling,True,10.114583333333334,True,True,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R06,mechanical,True,1.4895833333333333,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R06,mechanical,True,12.270833333333334,True,True,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R06,cooling,True,4.270833333333333,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R06,heat_transfer,True,0.16666666666666666,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R06,mechanical,True,10.302083333333334,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R07,heat_transfer,True,11.46875,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R07,mechanical,True,6.21875,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R07,cooling,True,8.833333333333334,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R07,heat_transfer,True,1.1979166666666667,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R07,mechanical,True,8.739583333333334,True,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R07,cooling,True,7.395833333333333,True,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R07,mechanical,True,12.989583333333334,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R07,cooling,True,13.302083333333334,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R07,heat_transfer,False,,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R07,mechanical,True,8.34375,True,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R07,cooling,True,11.09375,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R08,mechanical,True,5.96875,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R08,cooling,True,12.760416666666666,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R08,heat_transfer,True,8.71875,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R08,mechanical,True,6.96875,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R08,cooling,True,10.53125,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R08,heat_transfer,True,7.375,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R08,heat_transfer,True,1.0104166666666667,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R08,cooling,True,10.15625,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R08,mechanical,True,10.010416666666666,True,True,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R09,heat_transfer,False,,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R09,mechanical,True,11.59375,True,True,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R09,cooling,False,,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R09,mechanical,True,8.614583333333334,True,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R09,heat_transfer,True,6.8125,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R09,cooling,True,5.9375,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R09,heat_transfer,True,5.260416666666667,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R09,cooling,True,4.125,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R09,mechanical,True,12.114583333333334,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R09,mechanical,True,9.0625,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R10,heat_transfer,True,11.3125,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R10,cooling,True,7.416666666666667,True,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R10,mechanical,True,9.25,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R10,mechanical,True,9.96875,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R10,cooling,True,7.510416666666667,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R10,heat_transfer,False,,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R10,heat_transfer,True,8.760416666666666,True,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R10,cooling,False,,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R10,mechanical,True,8.0625,True,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R10,cooling,True,7.520833333333333,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R11,heat_transfer,True,7.364583333333333,True,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R11,cooling,True,8.635416666666666,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R11,mechanical,True,8.65625,True,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R11,heat_transfer,True,1.875,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R11,mechanical,False,,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R11,cooling,True,6.416666666666667,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R11,cooling,True,8.833333333333334,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R11,mechanical,True,4.28125,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R11,heat_transfer,True,0.46875,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R11,cooling,True,7.78125,True,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R11,mechanical,True,8.03125,True,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R12,heat_transfer,True,8.916666666666666,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R12,cooling,True,4.510416666666667,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R12,mechanical,True,9.71875,True,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R12,cooling,True,12.645833333333334,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R12,heat_transfer,True,8.697916666666666,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R12,cooling,True,9.802083333333334,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R12,mechanical,True,13.427083333333334,True,True,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R12,heat_transfer,True,4.333333333333333,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5R12,heat_transfer,False,,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),7,development_oof,holdout_regular,regular schedule,A
+V5I01,mechanical,True,9.270833333333334,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I01,heat_transfer,True,0.5104166666666666,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I01,cooling,True,7.9375,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I01,mechanical,True,12.302083333333334,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I01,heat_transfer,True,9.052083333333334,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I01,cooling,True,12.041666666666666,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I01,mechanical,True,4.375,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I02,cooling,True,13.583333333333334,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I02,heat_transfer,True,4.364583333333333,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I02,mechanical,True,8.885416666666666,True,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I02,heat_transfer,True,0.4895833333333333,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I02,mechanical,True,11.458333333333334,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I02,cooling,True,2.46875,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I02,heat_transfer,True,1.8020833333333333,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I02,mechanical,True,0.4791666666666667,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I02,cooling,True,5.072916666666667,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I02,mechanical,True,5.072916666666667,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I02,heat_transfer,True,7.458333333333333,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I03,cooling,True,12.375,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I03,mechanical,True,8.833333333333334,True,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I03,heat_transfer,True,7.697916666666667,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I03,heat_transfer,True,13.75,True,True,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I04,heat_transfer,True,7.90625,True,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I04,cooling,True,4.791666666666667,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I04,mechanical,True,1.25,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I04,cooling,True,8.833333333333334,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I04,heat_transfer,True,2.3333333333333335,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I04,mechanical,True,7.375,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I04,cooling,True,5.166666666666667,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I05,mechanical,True,6.770833333333333,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I05,heat_transfer,True,4.4375,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I05,cooling,True,13.010416666666666,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I05,cooling,False,,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I05,mechanical,True,5.21875,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I05,heat_transfer,True,10.4375,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I06,heat_transfer,True,6.354166666666667,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I06,cooling,True,13.833333333333334,True,True,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I06,mechanical,True,13.229166666666666,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I06,cooling,True,6.4375,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I06,heat_transfer,False,,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I06,mechanical,True,4.010416666666667,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I06,cooling,True,6.09375,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I06,mechanical,True,12.614583333333334,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I06,heat_transfer,True,0.7083333333333334,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I06,cooling,False,,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I06,mechanical,True,12.6875,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I07,mechanical,True,10.364583333333334,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I07,heat_transfer,True,0.5,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I07,cooling,True,11.677083333333334,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I07,heat_transfer,True,0.5208333333333334,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I07,mechanical,True,8.15625,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I07,cooling,True,11.677083333333334,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I07,mechanical,True,0.11458333333333333,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I07,heat_transfer,True,10.1875,True,True,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I08,cooling,True,8.604166666666666,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I08,heat_transfer,True,0.07291666666666667,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I08,mechanical,True,12.197916666666666,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I08,heat_transfer,True,6.104166666666667,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I08,cooling,True,12.854166666666666,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I08,mechanical,True,4.416666666666667,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I08,cooling,True,2.75,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5I08,heat_transfer,True,1.6041666666666667,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_irregular,irregular schedule,A
+V5R01,mechanical,True,0.53125,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R01,heat_transfer,True,2.0416666666666665,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R01,cooling,True,0.3958333333333333,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R01,cooling,True,3.625,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R01,mechanical,True,9.479166666666666,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R01,heat_transfer,True,1.5833333333333333,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R01,mechanical,True,8.3125,True,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R01,cooling,True,13.395833333333334,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R01,heat_transfer,True,9.552083333333334,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R01,heat_transfer,True,0.3958333333333333,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R02,cooling,True,8.385416666666666,True,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R02,heat_transfer,True,5.322916666666667,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R02,mechanical,True,0.8333333333333334,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R02,cooling,True,5.854166666666667,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R02,heat_transfer,True,1.0416666666666667,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R02,mechanical,True,5.75,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R02,cooling,True,5.8125,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R02,heat_transfer,True,10.927083333333334,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R02,mechanical,True,2.15625,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R02,mechanical,True,3.09375,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R03,mechanical,True,5.802083333333333,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R03,cooling,True,2.53125,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R03,heat_transfer,True,3.1979166666666665,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R03,mechanical,True,12.96875,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R03,cooling,True,8.5625,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R03,heat_transfer,True,9.8125,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R03,mechanical,True,6.53125,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R03,cooling,True,6.833333333333333,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R03,heat_transfer,True,3.9375,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R03,cooling,True,8.895833333333334,True,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R04,mechanical,True,1.1458333333333333,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R04,heat_transfer,True,7.020833333333333,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R04,cooling,True,1.21875,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R04,heat_transfer,False,,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R04,mechanical,True,1.40625,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R04,cooling,True,12.583333333333334,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R04,heat_transfer,True,13.604166666666666,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R04,mechanical,True,11.604166666666666,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R04,cooling,True,0.78125,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R04,cooling,True,12.145833333333334,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R05,cooling,True,8.9375,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R05,mechanical,True,1.3229166666666667,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R05,heat_transfer,True,3.03125,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R05,cooling,True,1.5,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R05,heat_transfer,True,3.5729166666666665,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R05,mechanical,True,2.6770833333333335,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R05,cooling,True,1.2291666666666667,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R05,heat_transfer,False,,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R05,mechanical,True,5.822916666666667,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R05,cooling,True,2.5729166666666665,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R05,heat_transfer,True,4.6875,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R06,heat_transfer,True,3.5416666666666665,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R06,cooling,True,13.427083333333334,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R06,mechanical,True,3.3541666666666665,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R06,heat_transfer,True,7.447916666666667,True,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R06,cooling,True,2.6354166666666665,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R06,mechanical,True,1.75,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R06,mechanical,True,5.677083333333333,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R06,cooling,True,4.416666666666667,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R06,heat_transfer,True,0.4791666666666667,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R06,mechanical,True,10.552083333333334,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R07,heat_transfer,True,11.760416666666666,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R07,mechanical,True,6.479166666666667,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R07,cooling,True,9.104166666666666,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R07,heat_transfer,True,1.1041666666666667,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R07,mechanical,True,2.7604166666666665,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R07,cooling,True,0.5416666666666666,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R07,mechanical,True,13.364583333333334,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R07,cooling,True,13.260416666666666,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R07,heat_transfer,False,,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R07,mechanical,True,8.6875,True,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R07,cooling,True,11.427083333333334,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R08,mechanical,True,6.59375,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R08,cooling,True,13.0625,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R08,heat_transfer,True,8.46875,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R08,mechanical,True,7.333333333333333,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R08,cooling,True,11.59375,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R08,heat_transfer,True,7.5,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R08,heat_transfer,True,12.96875,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R08,cooling,True,10.479166666666666,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R08,mechanical,True,3.2083333333333335,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R09,heat_transfer,False,,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R09,mechanical,True,4.40625,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R09,cooling,False,,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R09,mechanical,True,1.8958333333333333,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R09,heat_transfer,True,6.989583333333333,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R09,cooling,True,6.333333333333333,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R09,heat_transfer,True,5.427083333333333,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R09,cooling,True,4.072916666666667,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R09,mechanical,True,12.479166666666666,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R09,mechanical,True,9.427083333333334,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R10,heat_transfer,True,11.666666666666666,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R10,cooling,True,10.125,True,True,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R10,mechanical,True,9.614583333333334,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R10,mechanical,True,10.260416666666666,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R10,cooling,True,7.78125,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R10,heat_transfer,False,,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R10,heat_transfer,True,12.385416666666666,True,True,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R10,cooling,False,,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R10,mechanical,True,7.875,True,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R10,cooling,True,6.885416666666667,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R11,heat_transfer,True,2.0520833333333335,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R11,cooling,True,8.958333333333334,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R11,mechanical,True,1.8229166666666667,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R11,heat_transfer,True,2.1145833333333335,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R11,mechanical,False,,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R11,cooling,True,6.416666666666667,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R11,cooling,True,7.03125,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R11,mechanical,True,4.614583333333333,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R11,heat_transfer,True,0.6354166666666666,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R11,cooling,True,13.729166666666666,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R11,mechanical,True,8.395833333333334,True,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R12,heat_transfer,True,9.260416666666666,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R12,cooling,True,4.84375,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R12,mechanical,True,10.041666666666666,True,True,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R12,cooling,True,9.375,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R12,heat_transfer,True,8.895833333333334,True,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R12,cooling,True,11.427083333333334,True,True,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R12,mechanical,True,13.78125,True,True,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R12,heat_transfer,True,4.25,False,False,False,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A
+V5R12,heat_transfer,False,,False,False,True,V5 candidate (RF + 39 + 6 v_ features),holdout (untouched),14,development_oof,holdout_regular,regular schedule,A

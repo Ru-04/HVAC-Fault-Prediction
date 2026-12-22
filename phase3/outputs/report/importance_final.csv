@@ -1,0 +1,185 @@
+variant,feature,importance,group,signal
+A,outdoor_temp,8.569255010295179e-05,Phase 2 historical,load / weather / calendar / other
+A,indoor_temp,0.001160446662657115,Phase 2 historical,indoor temperature
+A,humidity,3.38331606615034e-05,Phase 2 historical,load / weather / calendar / other
+A,load,0.00012524876065001813,Phase 2 historical,load / weather / calendar / other
+A,supply_temp,0.0015838391628334092,Phase 2 historical,supply air temperature
+A,return_temp,0.0007581384496877077,Phase 2 historical,load / weather / calendar / other
+A,power,0.00033255824427088,Phase 2 historical,power
+A,cop,0.0008725375253084938,Phase 2 historical,efficiency / COP
+A,vibration,0.012961566478280737,Phase 2 historical,vibration
+A,vibration_lag_1h,0.010764345275571659,Phase 2 historical,vibration
+A,vibration_lag_6h,0.005851279900272323,Phase 2 historical,vibration
+A,vibration_lag_1d,0.0015907177708915374,Phase 2 historical,vibration
+A,cop_lag_1h,0.0007368501051832711,Phase 2 historical,efficiency / COP
+A,cop_lag_6h,0.0005368039732175145,Phase 2 historical,efficiency / COP
+A,cop_lag_1d,0.0005933480266356437,Phase 2 historical,efficiency / COP
+A,supply_temp_lag_1h,0.0013244202791165857,Phase 2 historical,supply air temperature
+A,supply_temp_lag_6h,0.0008160465554265048,Phase 2 historical,supply air temperature
+A,supply_temp_lag_1d,0.000548287554514879,Phase 2 historical,supply air temperature
+A,vibration_mean_24h,0.017212926831255658,Phase 2 historical,vibration
+A,cop_dev_mean_24h,0.006303291892827457,Phase 2 historical,efficiency / COP
+A,supply_dev_mean_24h,0.027774465850756852,Phase 2 historical,supply air temperature
+A,indoor_dev_mean_24h,0.04757670273445945,Phase 2 historical,indoor temperature
+A,power_per_load_mean_24h,0.004486526583298964,Phase 2 historical,efficiency / COP
+A,output_per_load_mean_24h,0.0042345678343283875,Phase 2 historical,efficiency / COP
+A,cooling_dt_mean_24h,0.003369769405805013,Phase 2 historical,capacity / cooling dT
+A,vibration_std_24h,0.0029644670724978854,Phase 2 historical,vibration
+A,cop_dev_std_24h,0.008168790378417034,Phase 2 historical,efficiency / COP
+A,vibration_mean_7d,0.005801669756726436,Phase 2 historical,vibration
+A,cop_dev_mean_7d,0.007594277334266133,Phase 2 historical,efficiency / COP
+A,supply_dev_mean_7d,0.008990218176336115,Phase 2 historical,supply air temperature
+A,power_per_load_mean_7d,0.005544024499084346,Phase 2 historical,efficiency / COP
+A,output_per_load_mean_7d,0.005632981880819473,Phase 2 historical,efficiency / COP
+A,vibration_change_3d,0.00518098293748658,Phase 2 historical,vibration
+A,vibration_change_7d,0.016255523386848256,Phase 2 historical,vibration
+A,cop_dev_change_3d,0.010071867961510592,Phase 2 historical,efficiency / COP
+A,cop_dev_change_7d,0.030755170184083268,Phase 2 historical,efficiency / COP
+A,supply_dev_change_3d,0.01035559615343634,Phase 2 historical,supply air temperature
+A,supply_dev_change_7d,0.028810996033438067,Phase 2 historical,supply air temperature
+A,output_per_load_change_3d,0.009878357738551445,Phase 2 historical,load / weather / calendar / other
+A,output_per_load_change_7d,0.013876640213934945,Phase 2 historical,load / weather / calendar / other
+A,vibration_slope_3d,0.0061992977173779525,Phase 2 historical,vibration
+A,vibration_slope_7d,0.009642389295847348,Phase 2 historical,vibration
+A,cop_dev_slope_3d,0.01074395847629381,Phase 2 historical,efficiency / COP
+A,cop_dev_slope_7d,0.014185454482682247,Phase 2 historical,efficiency / COP
+A,supply_dev_slope_3d,0.012103544757786496,Phase 2 historical,supply air temperature
+A,supply_dev_slope_7d,0.014446390862181652,Phase 2 historical,supply air temperature
+A,vibration_24h_minus_7d,0.013625957902284637,Phase 2 historical,vibration
+A,cop_dev_24h_minus_7d,0.022873199921686415,Phase 2 historical,efficiency / COP
+A,supply_dev_24h_minus_7d,0.024129707606629202,Phase 2 historical,supply air temperature
+A,vibration_high_share_3d,0.006190347822126789,Phase 2 historical,vibration
+A,cop_low_share_3d,0.0023569478052996844,Phase 2 historical,efficiency / COP
+A,supply_high_share_3d,0.0021699191550051313,Phase 2 historical,supply air temperature
+A,vibration_std_ratio,0.0034904531453231196,Phase 2 historical,vibration
+A,d_vib_level_cusum,0.008821063705124747,degradation (d_),vibration
+A,d_vib_level_hours_above2,0.005895172211486378,degradation (d_),vibration
+A,d_vib_level_share7d,0.002233579014460526,degradation (d_),vibration
+A,d_vib_level_floor7d,0.010459628858697617,degradation (d_),vibration
+A,d_vib_level_ew_trend,0.0540926720972134,degradation (d_),vibration
+A,d_vib_level_acceleration,0.0016043387474276897,degradation (d_),vibration
+A,d_vib_variability_cusum,0.012391857784241988,degradation (d_),vibration
+A,d_vib_variability_hours_above2,0.0012447104697711293,degradation (d_),vibration
+A,d_vib_variability_share7d,0.00829564919001445,degradation (d_),vibration
+A,d_vib_variability_floor7d,0.02661900035043697,degradation (d_),vibration
+A,d_vib_variability_ew_trend,0.022398303997610194,degradation (d_),vibration
+A,d_vib_variability_acceleration,0.0006206143459968546,degradation (d_),vibration
+A,d_efficiency_loss_cusum,0.006980726874659269,degradation (d_),efficiency / COP
+A,d_efficiency_loss_hours_above2,0.0004997203945354958,degradation (d_),efficiency / COP
+A,d_efficiency_loss_share7d,0.0049691974575349455,degradation (d_),efficiency / COP
+A,d_efficiency_loss_floor7d,0.018739011504722666,degradation (d_),efficiency / COP
+A,d_efficiency_loss_ew_trend,0.03498785697787755,degradation (d_),efficiency / COP
+A,d_efficiency_loss_acceleration,0.0024142829356451215,degradation (d_),efficiency / COP
+A,d_supply_warm_cusum,0.005916599106452667,degradation (d_),supply air temperature
+A,d_supply_warm_hours_above2,0.00034745015368191877,degradation (d_),supply air temperature
+A,d_supply_warm_share7d,0.001334558855878674,degradation (d_),supply air temperature
+A,d_supply_warm_floor7d,0.01073569607506112,degradation (d_),supply air temperature
+A,d_supply_warm_ew_trend,0.018344879777972122,degradation (d_),supply air temperature
+A,d_supply_warm_acceleration,0.0020184238860847907,degradation (d_),supply air temperature
+A,d_indoor_warm_cusum,0.005636183544393789,degradation (d_),indoor temperature
+A,d_indoor_warm_hours_above2,0.010212779967401518,degradation (d_),indoor temperature
+A,d_indoor_warm_share7d,0.004558422868915234,degradation (d_),indoor temperature
+A,d_indoor_warm_floor7d,0.025490009245731558,degradation (d_),indoor temperature
+A,d_indoor_warm_ew_trend,0.03560778941950373,degradation (d_),indoor temperature
+A,d_indoor_warm_acceleration,0.0013828185285632226,degradation (d_),indoor temperature
+A,d_capacity_drop_cusum,0.008964639836672457,degradation (d_),capacity / cooling dT
+A,d_capacity_drop_hours_above2,0.0002252002097806847,degradation (d_),capacity / cooling dT
+A,d_capacity_drop_share7d,0.0037847971826062703,degradation (d_),capacity / cooling dT
+A,d_capacity_drop_floor7d,0.02226419631839417,degradation (d_),capacity / cooling dT
+A,d_capacity_drop_ew_trend,0.044788981042354924,degradation (d_),capacity / cooling dT
+A,d_capacity_drop_acceleration,0.004747386832732456,degradation (d_),capacity / cooling dT
+A,d_signals_above2,0.026114005137271742,degradation (d_),agreement of several signals
+A,d_largest,0.02851692055318946,degradation (d_),agreement of several signals
+A,d_top3_sum,0.052067530313924665,degradation (d_),agreement of several signals
+B,outdoor_temp,9.291239831780185e-05,Phase 2 historical,load / weather / calendar / other
+B,indoor_temp,0.0021157058619748217,Phase 2 historical,indoor temperature
+B,humidity,2.3759833456766687e-05,Phase 2 historical,load / weather / calendar / other
+B,load,3.014716501327356e-05,Phase 2 historical,load / weather / calendar / other
+B,supply_temp,0.0017350706692909655,Phase 2 historical,supply air temperature
+B,return_temp,0.0009790505072995045,Phase 2 historical,load / weather / calendar / other
+B,power,0.0003258984847863061,Phase 2 historical,power
+B,cop,0.0007826011462250146,Phase 2 historical,efficiency / COP
+B,vibration,0.015263419729956764,Phase 2 historical,vibration
+B,vibration_lag_1h,0.011343037448829675,Phase 2 historical,vibration
+B,vibration_lag_6h,0.006969288251966377,Phase 2 historical,vibration
+B,vibration_lag_1d,0.0017910429199712542,Phase 2 historical,vibration
+B,cop_lag_1h,0.0006776173983020196,Phase 2 historical,efficiency / COP
+B,cop_lag_6h,0.0007117486841336854,Phase 2 historical,efficiency / COP
+B,cop_lag_1d,0.0007490921756562624,Phase 2 historical,efficiency / COP
+B,supply_temp_lag_1h,0.0018100787888081118,Phase 2 historical,supply air temperature
+B,supply_temp_lag_6h,0.0011784914145140759,Phase 2 historical,supply air temperature
+B,supply_temp_lag_1d,0.00036262814690403607,Phase 2 historical,supply air temperature
+B,vibration_mean_24h,0.017330704200113345,Phase 2 historical,vibration
+B,cop_dev_mean_24h,0.006487092971920619,Phase 2 historical,efficiency / COP
+B,supply_dev_mean_24h,0.029940196822967672,Phase 2 historical,supply air temperature
+B,indoor_dev_mean_24h,0.05227669812530054,Phase 2 historical,indoor temperature
+B,power_per_load_mean_24h,0.006119108827606185,Phase 2 historical,efficiency / COP
+B,output_per_load_mean_24h,0.005240128332094652,Phase 2 historical,efficiency / COP
+B,cooling_dt_mean_24h,0.003319605163952002,Phase 2 historical,capacity / cooling dT
+B,vibration_std_24h,0.0028512661813777907,Phase 2 historical,vibration
+B,cop_dev_std_24h,0.006732141937901523,Phase 2 historical,efficiency / COP
+B,vibration_mean_7d,0.006490954436776106,Phase 2 historical,vibration
+B,cop_dev_mean_7d,0.008561088052494838,Phase 2 historical,efficiency / COP
+B,supply_dev_mean_7d,0.010528154659816156,Phase 2 historical,supply air temperature
+B,power_per_load_mean_7d,0.007122435829236436,Phase 2 historical,efficiency / COP
+B,output_per_load_mean_7d,0.006631879993519039,Phase 2 historical,efficiency / COP
+B,vibration_change_3d,0.0051018218867263454,Phase 2 historical,vibration
+B,vibration_change_7d,0.02094112253358074,Phase 2 historical,vibration
+B,cop_dev_change_3d,0.012263698984209332,Phase 2 historical,efficiency / COP
+B,cop_dev_change_7d,0.030011885217271703,Phase 2 historical,efficiency / COP
+B,supply_dev_change_3d,0.014587947746257587,Phase 2 historical,supply air temperature
+B,supply_dev_change_7d,0.03446623403183506,Phase 2 historical,supply air temperature
+B,output_per_load_change_3d,0.0001395464181383134,Phase 2 historical,load / weather / calendar / other
+B,output_per_load_change_7d,0.000193105575118121,Phase 2 historical,load / weather / calendar / other
+B,vibration_slope_3d,0.005534035741094052,Phase 2 historical,vibration
+B,vibration_slope_7d,0.010727342337934195,Phase 2 historical,vibration
+B,cop_dev_slope_3d,0.01143437938204358,Phase 2 historical,efficiency / COP
+B,cop_dev_slope_7d,0.018766771804823133,Phase 2 historical,efficiency / COP
+B,supply_dev_slope_3d,0.013418576388084918,Phase 2 historical,supply air temperature
+B,supply_dev_slope_7d,0.01651426240058654,Phase 2 historical,supply air temperature
+B,vibration_24h_minus_7d,0.013008447147691027,Phase 2 historical,vibration
+B,cop_dev_24h_minus_7d,0.025545413292431606,Phase 2 historical,efficiency / COP
+B,supply_dev_24h_minus_7d,0.028153132852493677,Phase 2 historical,supply air temperature
+B,vibration_high_share_3d,0.007277285514986086,Phase 2 historical,vibration
+B,cop_low_share_3d,0.0019301001456009806,Phase 2 historical,efficiency / COP
+B,supply_high_share_3d,0.0024404710715175398,Phase 2 historical,supply air temperature
+B,vibration_std_ratio,0.004046483318261954,Phase 2 historical,vibration
+B,d_vib_level_cusum,0.007781064018381499,degradation (d_),vibration
+B,d_vib_level_hours_above2,0.007464513088171833,degradation (d_),vibration
+B,d_vib_level_share7d,0.0025906545483166026,degradation (d_),vibration
+B,d_vib_level_floor7d,0.012033713979986815,degradation (d_),vibration
+B,d_vib_level_ew_trend,0.05278984151399607,degradation (d_),vibration
+B,d_vib_level_acceleration,0.0016242103374046587,degradation (d_),vibration
+B,d_vib_variability_cusum,0.012867280766819967,degradation (d_),vibration
+B,d_vib_variability_hours_above2,0.0013652862516391965,degradation (d_),vibration
+B,d_vib_variability_share7d,0.00742219206963869,degradation (d_),vibration
+B,d_vib_variability_floor7d,0.026116078608952785,degradation (d_),vibration
+B,d_vib_variability_ew_trend,0.024142368654511782,degradation (d_),vibration
+B,d_vib_variability_acceleration,0.0008060503658321991,degradation (d_),vibration
+B,d_efficiency_loss_cusum,0.008841247049180484,degradation (d_),efficiency / COP
+B,d_efficiency_loss_hours_above2,0.0005796812295202685,degradation (d_),efficiency / COP
+B,d_efficiency_loss_share7d,0.006993705367056336,degradation (d_),efficiency / COP
+B,d_efficiency_loss_floor7d,0.024671760787789807,degradation (d_),efficiency / COP
+B,d_efficiency_loss_ew_trend,0.04537730047732677,degradation (d_),efficiency / COP
+B,d_efficiency_loss_acceleration,0.003911291036664093,degradation (d_),efficiency / COP
+B,d_supply_warm_cusum,0.00738699927976328,degradation (d_),supply air temperature
+B,d_supply_warm_hours_above2,0.0004631131686675542,degradation (d_),supply air temperature
+B,d_supply_warm_share7d,0.0016985827377478697,degradation (d_),supply air temperature
+B,d_supply_warm_floor7d,0.01302289002770962,degradation (d_),supply air temperature
+B,d_supply_warm_ew_trend,0.023064845212461167,degradation (d_),supply air temperature
+B,d_supply_warm_acceleration,0.002588259134524003,degradation (d_),supply air temperature
+B,d_indoor_warm_cusum,0.007073175448765578,degradation (d_),indoor temperature
+B,d_indoor_warm_hours_above2,0.01376260548099212,degradation (d_),indoor temperature
+B,d_indoor_warm_share7d,0.004483764850747568,degradation (d_),indoor temperature
+B,d_indoor_warm_floor7d,0.02980597901732624,degradation (d_),indoor temperature
+B,d_indoor_warm_ew_trend,0.0387130354977389,degradation (d_),indoor temperature
+B,d_indoor_warm_acceleration,0.001728866537429181,degradation (d_),indoor temperature
+B,d_capacity_drop_cusum,0.0,degradation (d_),capacity / cooling dT
+B,d_capacity_drop_hours_above2,0.0,degradation (d_),capacity / cooling dT
+B,d_capacity_drop_share7d,5.9756516379081464e-05,degradation (d_),capacity / cooling dT
+B,d_capacity_drop_floor7d,0.007069282206057218,degradation (d_),capacity / cooling dT
+B,d_capacity_drop_ew_trend,0.001406727140590497,degradation (d_),capacity / cooling dT
+B,d_capacity_drop_acceleration,0.0006572909829285184,degradation (d_),capacity / cooling dT
+B,d_signals_above2,0.02499762334663177,degradation (d_),agreement of several signals
+B,d_largest,0.032343588889105664,degradation (d_),agreement of several signals
+B,d_top3_sum,0.04922026402207416,degradation (d_),agreement of several signals

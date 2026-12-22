@@ -1,0 +1,42 @@
+
+=== 02:32:11 p10_lstm.py A U32 TWO DROP SLOW CLIP FOCAL EVENT B128
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797886931.897723   83340 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797886937.950145   83340 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1797886967.143598   83340 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+U32 fold 0 trained 10s epochs 4 features 53
+TWO fold 0 trained 13s epochs 4 features 53
+DROP fold 0 trained 8s epochs 4 features 53
+SLOW fold 0 trained 11s epochs 8 features 53
+CLIP fold 0 trained 9s epochs 5 features 53
+FOCAL fold 0 trained 10s epochs 4 features 53
+EVENT fold 0 trained 12s epochs 5 features 53
+B128 fold 0 trained 13s epochs 4 features 53
+U32 fold 1 trained 24s epochs 4 features 53
+TWO fold 1 trained 29s epochs 4 features 53
+DROP fold 1 trained 18s epochs 5 features 53
+SLOW fold 1 trained 25s epochs 6 features 53
+CLIP fold 1 trained 17s epochs 4 features 53
+FOCAL fold 1 trained 16s epochs 4 features 53
+EVENT fold 1 trained 15s epochs 4 features 53
+B128 fold 1 trained 25s epochs 4 features 53
+U32 fold 2 trained 35s epochs 4 features 53
+TWO fold 2 trained 38s epochs 4 features 53
+DROP fold 2 trained 26s epochs 5 features 53
+SLOW fold 2 trained 25s epochs 6 features 53
+CLIP fold 2 trained 20s epochs 4 features 53
+FOCAL fold 2 trained 26s epochs 5 features 53
+EVENT fold 2 trained 21s epochs 4 features 53
+B128 fold 2 trained 33s epochs 4 features 53
+U32 fold 3 trained 37s epochs 4 features 53
+TWO fold 3 trained 57s epochs 4 features 53
+W0000 00:00:1797888472.501036   83340 prefetch_dataset_op.cc:476] SEVERE STARVATION: Element UID 1797887752867413200 in buffer 'PrefetchDataset/_4' sat unconsumed for 719.628 seconds!
+DROP fold 3 trained 761s epochs 5 features 53
+SLOW fold 3 trained 39s epochs 5 features 53
+CLIP fold 3 trained 25s epochs 4 features 53
+FOCAL fold 3 trained 35s epochs 4 features 53
+EVENT fold 3 trained 24s epochs 4 features 53
+B128 fold 3 trained 30s epochs 4 features 53
+scored A

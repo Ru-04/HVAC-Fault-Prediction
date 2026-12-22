@@ -1,0 +1,824 @@
+== .venv/Scripts/python experiments/evaluation/horizon_table.py B
+             name  h  folds    ap  noskill   lift  lift_min  lift_max   auc
+               lr  3      4 0.442    0.442  0.381     0.288     0.504 0.912
+               rf  3      4 0.429    0.429  0.368     0.251     0.490 0.906
+              xgb  3      4 0.390    0.390  0.329     0.226     0.509 0.895
+             lstm  3      4 0.388    0.388  0.327     0.191     0.408 0.875
+         calendar  3      4 0.351    0.351  0.291     0.267     0.326 0.867
+        vibration  3      4 0.240    0.240  0.179     0.135     0.209 0.740
+      vibration_z  3      4 0.198    0.198  0.137     0.084     0.194 0.726
+      supply_temp  3      4 0.187    0.187  0.126     0.073     0.175 0.714
+            COP_z  3      4 0.157    0.157  0.096     0.039     0.151 0.706
+    supply_temp_z  3      4 0.144    0.144  0.083     0.045     0.134 0.663
+              COP  3      4 0.137    0.137  0.077     0.046     0.103 0.641
+output_per_load_z  3      4 0.072    0.072  0.011     0.006     0.020 0.543
+  output_per_load  3      4 0.059    0.059 -0.002    -0.004     0.000 0.493
+         calendar  7      4 0.570    0.570  0.425     0.392     0.458 0.875
+               rf  7      4 0.565    0.565  0.420     0.313     0.503 0.866
+               lr  7      4 0.557    0.557  0.413     0.339     0.477 0.863
+              xgb  7      4 0.534    0.534  0.390     0.247     0.493 0.859
+             lstm  7      4 0.508    0.508  0.364     0.276     0.430 0.824
+        vibration  7      4 0.352    0.352  0.208     0.160     0.233 0.693
+      vibration_z  7      4 0.316    0.316  0.172     0.130     0.223 0.683
+      supply_temp  7      4 0.293    0.293  0.148     0.105     0.188 0.681
+            COP_z  7      4 0.259    0.259  0.115     0.048     0.166 0.659
+    supply_temp_z  7      4 0.245    0.245  0.101     0.062     0.139 0.635
+              COP  7      4 0.228    0.228  0.084     0.063     0.117 0.607
+output_per_load_z  7      4 0.150    0.150  0.006     0.001     0.012 0.512
+  output_per_load  7      4 0.139    0.139 -0.005    -0.012     0.002 0.486
+         calendar 14      4 0.775    0.775  0.479     0.446     0.521 0.885
+               rf 14      4 0.665    0.665  0.369     0.311     0.407 0.804
+              xgb 14      4 0.638    0.638  0.342     0.260     0.399 0.801
+               lr 14      4 0.613    0.613  0.317     0.273     0.356 0.785
+             lstm 14      4 0.602    0.602  0.305     0.262     0.323 0.753
+        vibration 14      4 0.475    0.475  0.178     0.123     0.212 0.634
+      vibration_z 14      4 0.445    0.445  0.148     0.109     0.190 0.628
+      supply_temp 14      4 0.430    0.430  0.133     0.083     0.174 0.648
+    supply_temp_z 14      4 0.396    0.396  0.099     0.083     0.136 0.614
+            COP_z 14      4 0.390    0.390  0.094     0.026     0.149 0.602
+              COP 14      4 0.364    0.364  0.068     0.043     0.118 0.566
+output_per_load_z 14      4 0.302    0.302  0.005    -0.008     0.028 0.506
+  output_per_load 14      4 0.283    0.283 -0.014    -0.022    -0.008 0.479
+== .venv/Scripts/python experiments/evaluation/hybrid.py B P0 hyb_rf_cal=rf__F3_historical__cwFalse_depth10_leaf200_trees200__h14
+hyb_rf_cal fold 0 AP 0.8174 member AP 0.5951
+hyb_rf_cal fold 1 AP 0.8223 member AP 0.6838
+hyb_rf_cal fold 2 AP 0.8426 member AP 0.7045
+hyb_rf_cal fold 3 AP 0.848 member AP 0.6756
+== .venv/Scripts/python experiments/evaluation/calib_ens.py calib B P0 lr__F3_historical__C0.01_cwFalse__h14 rf__F3_historical__cwFalse_depth10_leaf200_trees200__h14 xgb__F3_historical__cwTrue_depth3_lr0.03_mcw5_trees600__h14 lstm__F3_historical__cwTrue_dropout0.0_epochs12_lr0.003_units16_window_h24__h14 ens__hyb_rf_cal
+lr__F3_historical__C0.01_cwFalse__h14
+           brier  brier_constant     ece      ap
+method                                          
+isotonic  0.1634          0.2085  0.0407  0.6109
+raw       0.1627          0.2085  0.0346  0.6134
+sigmoid   0.1629          0.2085  0.0359  0.6134
+rf__F3_historical__cwFalse_depth10_leaf200_trees200__h14
+           brier  brier_constant     ece      ap
+method                                          
+isotonic  0.1554          0.2085  0.0440  0.6551
+raw       0.1551          0.2085  0.0456  0.6648
+sigmoid   0.1544          0.2085  0.0438  0.6648
+xgb__F3_historical__cwTrue_depth3_lr0.03_mcw5_trees600__h14
+           brier  brier_constant     ece      ap
+method                                          
+isotonic  0.1598          0.2085  0.0452  0.6225
+raw       0.1796          0.2085  0.1351  0.6381
+sigmoid   0.1591          0.2085  0.0488  0.6381
+lstm__F3_historical__cwTrue_dropout0.0_epochs12_lr0.003_units16_window_h24__h14
+           brier  brier_constant     ece      ap
+method                                          
+isotonic  0.1757           0.209  0.0693  0.5900
+raw       0.2035           0.209  0.1602  0.6025
+sigmoid   0.1752           0.209  0.0717  0.6025
+ens__hyb_rf_cal
+           brier  brier_constant     ece      ap
+method                                          
+isotonic  0.1123          0.2085  0.0500  0.8201
+raw       0.1096          0.2085  0.0425  0.8326
+sigmoid   0.1121          0.2085  0.0555  0.8326
+== .venv/Scripts/python experiments/evaluation/calib_ens.py ens B P0 rf_xgb=rf__F3_historical__cwFalse_depth10_leaf200_trees200__h14+xgb__F3_historical__cwTrue_depth3_lr0.03_mcw5_trees600__h14 rf_xgb_lr=rf__F3_historical__cwFalse_depth10_leaf200_trees200__h14+xgb__F3_historical__cwTrue_depth3_lr0.03_mcw5_trees600__h14+lr__F3_historical__C0.01_cwFalse__h14 xgb_lstm=xgb__F3_historical__cwTrue_depth3_lr0.03_mcw5_trees600__h14+lstm__F3_historical__cwTrue_dropout0.0_epochs12_lr0.003_units16_window_h24__h14 all4=rf__F3_historical__cwFalse_depth10_leaf200_trees200__h14+xgb__F3_historical__cwTrue_depth3_lr0.03_mcw5_trees600__h14+lr__F3_historical__C0.01_cwFalse__h14+lstm__F3_historical__cwTrue_dropout0.0_epochs12_lr0.003_units16_window_h24__h14
+rf_xgb [0.75, 0.25]
+rf_xgb_lr [0.5, 0.25, 0.25]
+xgb_lstm [0.75, 0.25]
+all4 [0.5, 0.25, 0.25, 0.0]
+== .venv/Scripts/python experiments/evaluation/rule_ensemble.py B
+vibration
+       ap_model  ap_ensemble    gain  folds_gain_02  weight
+model                                                      
+lr       0.6140       0.6234  0.0094              1  0.6875
+lstm     0.6025       0.6062  0.0037              0  0.6250
+rf       0.6649       0.6695  0.0046              0  0.7500
+xgb      0.6382       0.6453  0.0070              0  0.7500
+== .venv/Scripts/python experiments/registry/freeze_points.py B
+lr_h14 {'smoothing': 'ewma24h', 'threshold': 0.4784079407412431, 'k': 96, 'close_h': 24, 'dev_early_share': 0.3949579831932773, 'dev_fa_per_chiller_month': np.float64(0.4955044133019548)}
+lr_h7 {'smoothing': 'ewma6h', 'threshold': 0.6177556130927184, 'k': 4, 'close_h': 24, 'dev_early_share': 0.2689075630252101, 'dev_fa_per_chiller_month': np.float64(0.35321150106257465)}
+lr_h3 {'smoothing': 'ewma6h', 'threshold': 0.40609158359724884, 'k': 4, 'close_h': 24, 'dev_early_share': 0.24369747899159663, 'dev_fa_per_chiller_month': np.float64(0.418326808982926)}
+rf_h14 {'smoothing': 'ewma6h', 'threshold': 0.459775011136614, 'k': 96, 'close_h': 24, 'dev_early_share': 0.40336134453781514, 'dev_fa_per_chiller_month': np.float64(0.4955044133019548)}
+rf_h7 {'smoothing': 'ewma24h', 'threshold': 0.354172654624643, 'k': 48, 'close_h': 24, 'dev_early_share': 0.29411764705882354, 'dev_fa_per_chiller_month': np.float64(0.4955504641773435)}
+rf_h3 {'smoothing': 'ewma24h', 'threshold': 0.24502144579229682, 'k': 96, 'close_h': 24, 'dev_early_share': 0.24369747899159663, 'dev_fa_per_chiller_month': np.float64(0.4751366225485085)}
+xgb_h14 {'smoothing': 'ewma24h', 'threshold': 0.6276420063479193, 'k': 96, 'close_h': 48, 'dev_early_share': 0.36134453781512604, 'dev_fa_per_chiller_month': np.float64(0.4955044133019548)}
+xgb_h7 {'smoothing': 'ewma24h', 'threshold': 0.7365044376521276, 'k': 48, 'close_h': 24, 'dev_early_share': 0.24369747899159663, 'dev_fa_per_chiller_month': np.float64(0.41647326244691635)}
+xgb_h3 {'smoothing': 'ewma24h', 'threshold': 0.6572178992567392, 'k': 48, 'close_h': 48, 'dev_early_share': 0.18487394957983194, 'dev_fa_per_chiller_month': np.float64(0.49579473657235673)}
+lstm_h14 {'smoothing': 'ewma24h', 'threshold': 0.6807464766173527, 'k': 96, 'close_h': 24, 'dev_early_share': 0.31932773109243695, 'dev_fa_per_chiller_month': np.float64(0.4955044133019548)}
+lstm_h7 {'smoothing': 'ewma24h', 'threshold': 0.8066894414589323, 'k': 96, 'close_h': 24, 'dev_early_share': 0.25210084033613445, 'dev_fa_per_chiller_month': np.float64(0.3848423817547455)}
+lstm_h3 {'smoothing': 'ewma24h', 'threshold': 0.8642807133608851, 'k': 4, 'close_h': 24, 'dev_early_share': 0.25210084033613445, 'dev_fa_per_chiller_month': np.float64(0.4751366225485085)}
+rule_vibration_h14 {'smoothing': 'none', 'threshold': 1.1605207920074463, 'k': 96, 'close_h': 24, 'dev_early_share': 0.21008403361344538, 'dev_fa_per_chiller_month': np.float64(0.37026703411574646)}
+rule_vibration_h7 {'smoothing': 'none', 'threshold': 1.1775000095367432, 'k': 96, 'close_h': 48, 'dev_early_share': 0.17647058823529413, 'dev_fa_per_chiller_month': np.float64(0.49027865072864835)}
+rule_vibration_h3 {'smoothing': 'none', 'threshold': 1.341249942779541, 'k': 16, 'close_h': 24, 'dev_early_share': 0.16806722689075632, 'dev_fa_per_chiller_month': np.float64(0.48546567956043263)}
+rule_vibration_z_h14 {'smoothing': 'none', 'threshold': 1.9051899909973145, 'k': 96, 'close_h': 48, 'dev_early_share': 0.24369747899159663, 'dev_fa_per_chiller_month': np.float64(0.4900593098590762)}
+rule_vibration_z_h7 {'smoothing': 'ewma6h', 'threshold': 4.470022214067394, 'k': 96, 'close_h': 24, 'dev_early_share': 0.16806722689075632, 'dev_fa_per_chiller_month': np.float64(0.46391958348517265)}
+rule_vibration_z_h3 {'smoothing': 'ewma24h', 'threshold': 7.115565253685264, 'k': 48, 'close_h': 48, 'dev_early_share': 0.09243697478991597, 'dev_fa_per_chiller_month': np.float64(0.49579473657235673)}
+rule_COP_h14 {'smoothing': 'ewma24h', 'threshold': -4.415105155550201, 'k': 96, 'close_h': 48, 'dev_early_share': 0.15966386554621848, 'dev_fa_per_chiller_month': np.float64(0.4955044133019548)}
+rule_COP_h7 {'smoothing': 'none', 'threshold': -4.214583396911621, 'k': 4, 'close_h': 24, 'dev_early_share': 0.15126050420168066, 'dev_fa_per_chiller_month': np.float64(0.47446321038256295)}
+rule_COP_h3 {'smoothing': 'none', 'threshold': -4.122499942779541, 'k': 96, 'close_h': 24, 'dev_early_share': 0.09243697478991597, 'dev_fa_per_chiller_month': np.float64(0.33052982438157114)}
+rule_COP_z_h14 {'smoothing': 'ewma6h', 'threshold': 1.248539850103444, 'k': 96, 'close_h': 48, 'dev_early_share': 0.15126050420168066, 'dev_fa_per_chiller_month': np.float64(0.4900593098590762)}
+rule_COP_z_h7 {'smoothing': 'none', 'threshold': 2.4452500953756555, 'k': 48, 'close_h': 48, 'dev_early_share': 0.10084033613445378, 'dev_fa_per_chiller_month': np.float64(0.47446321038256295)}
+rule_COP_z_h3 {'smoothing': 'ewma6h', 'threshold': 3.518599295155755, 'k': 48, 'close_h': 24, 'dev_early_share': 0.13445378151260504, 'dev_fa_per_chiller_month': np.float64(0.4079977519710019)}
+rule_supply_temp_h14 {'smoothing': 'ewma24h', 'threshold': 14.954358288205903, 'k': 96, 'close_h': 48, 'dev_early_share': 0.2184873949579832, 'dev_fa_per_chiller_month': np.float64(0.47916910297331894)}
+rule_supply_temp_h7 {'smoothing': 'ewma6h', 'threshold': 15.266964253918879, 'k': 16, 'close_h': 48, 'dev_early_share': 0.16806722689075632, 'dev_fa_per_chiller_month': np.float64(0.49027865072864835)}
+rule_supply_temp_h3 {'smoothing': 'none', 'threshold': 15.434374809265137, 'k': 96, 'close_h': 24, 'dev_early_share': 0.12605042016806722, 'dev_fa_per_chiller_month': np.float64(0.4544785085246603)}
+rule_supply_temp_z_h14 {'smoothing': 'none', 'threshold': 8.50269534196522, 'k': 16, 'close_h': 24, 'dev_early_share': 0.15966386554621848, 'dev_fa_per_chiller_month': np.float64(0.48461420641619757)}
+rule_supply_temp_z_h7 {'smoothing': 'none', 'threshold': 13.33992862701416, 'k': 4, 'close_h': 24, 'dev_early_share': 0.12605042016806722, 'dev_fa_per_chiller_month': np.float64(0.3110369934730135)}
+rule_supply_temp_z_h3 {'smoothing': 'none', 'threshold': 16.43454360961914, 'k': 96, 'close_h': 24, 'dev_early_share': 0.08403361344537816, 'dev_fa_per_chiller_month': np.float64(0.309871710357723)}
+rule_output_per_load_h14 {'smoothing': 'none', 'threshold': -20.610062910934975, 'k': 4, 'close_h': 24, 'dev_early_share': 0.14285714285714285, 'dev_fa_per_chiller_month': np.float64(0.4682788960875617)}
+rule_output_per_load_h7 {'smoothing': 'none', 'threshold': -19.736784719796017, 'k': 96, 'close_h': 24, 'dev_early_share': 0.07563025210084033, 'dev_fa_per_chiller_month': np.float64(0.4481041431390872)}
+rule_output_per_load_h3 {'smoothing': 'ewma24h', 'threshold': -18.541183471679688, 'k': 4, 'close_h': 24, 'dev_early_share': 0.025210084033613446, 'dev_fa_per_chiller_month': np.float64(0.3873396379471537)}
+rule_output_per_load_z_h14 {'smoothing': 'none', 'threshold': 1.871701520229208, 'k': 48, 'close_h': 48, 'dev_early_share': 0.17647058823529413, 'dev_fa_per_chiller_month': np.float64(0.48461420641619757)}
+rule_output_per_load_z_h7 {'smoothing': 'ewma24h', 'threshold': 1.46391753485285, 'k': 96, 'close_h': 24, 'dev_early_share': 0.04201680672268908, 'dev_fa_per_chiller_month': np.float64(0.47446321038256295)}
+rule_output_per_load_z_h3 {'smoothing': 'none', 'threshold': 1.4067588091883165, 'k': 96, 'close_h': 24, 'dev_early_share': 0.07563025210084033, 'dev_fa_per_chiller_month': np.float64(0.48546567956043263)}
+rule_calendar_h14 {'smoothing': 'none', 'threshold': 38.92708206176758, 'k': 4, 'close_h': 24, 'dev_early_share': 0.3949579831932773, 'dev_fa_per_chiller_month': np.float64(0.2885904824725671)}
+rule_calendar_h7 {'smoothing': 'none', 'threshold': 44.73958206176758, 'k': 96, 'close_h': 24, 'dev_early_share': 0.31092436974789917, 'dev_fa_per_chiller_month': np.float64(0.4322887027930018)}
+rule_calendar_h3 {'smoothing': 'none', 'threshold': 54.80208206176758, 'k': 4, 'close_h': 24, 'dev_early_share': 0.18487394957983194, 'dev_fa_per_chiller_month': np.float64(0.43382039450081217)}
+wrote 40 candidates
+== .venv/Scripts/python experiments/evaluation/dev_criteria.py B
+14 lr [(0.5, 0.395, np.float64(0.52)), (1.0, 0.471, np.float64(0.91))]
+14 rf [(0.5, 0.303, np.float64(0.43)), (1.0, 0.403, np.float64(0.98))]
+14 xgb [(0.5, 0.261, np.float64(0.46)), (1.0, 0.437, np.float64(0.99))]
+14 lstm [(0.5, 0.269, np.float64(0.52)), (1.0, 0.353, np.float64(1.0))]
+14 hybrid_rf_calendar [(0.5, 0.445, np.float64(0.51)), (1.0, 0.597, np.float64(0.93))]
+14 rule_calendar [(0.5, 0.328, np.float64(0.38)), (1.0, 0.454, np.float64(0.72))]
+14 rule_vibration [(0.5, 0.151, np.float64(0.5)), (1.0, 0.345, np.float64(0.98))]
+14 rule_vibration_z [(0.5, 0.244, np.float64(0.53)), (1.0, 0.42, np.float64(0.99))]
+14 rule_supply_temp [(0.5, 0.218, np.float64(0.52)), (1.0, 0.378, np.float64(1.05))]
+14 rule_supply_temp_z [(0.5, 0.193, np.float64(0.58)), (1.0, 0.378, np.float64(1.01))]
+14 rule_COP [(0.5, 0.134, np.float64(0.48)), (1.0, 0.286, np.float64(0.99))]
+14 rule_COP_z [(0.5, 0.16, np.float64(0.5)), (1.0, 0.311, np.float64(0.99))]
+14 rule_output_per_load [(0.5, 0.176, np.float64(0.72)), (1.0, 0.303, np.float64(1.06))]
+14 rule_output_per_load_z [(0.5, 0.16, np.float64(0.52)), (1.0, 0.37, np.float64(0.94))]
+7 lr [(0.5, 0.21, np.float64(0.5)), (1.0, 0.345, np.float64(0.96))]
+7 rf [(0.5, 0.277, np.float64(0.45)), (1.0, 0.277, np.float64(0.92))]
+7 xgb [(0.5, 0.218, np.float64(0.47)), (1.0, 0.361, np.float64(0.93))]
+7 lstm [(0.5, 0.244, np.float64(0.52)), (1.0, 0.227, np.float64(0.8))]
+7 rule_calendar [(0.5, 0.261, np.float64(0.41)), (1.0, 0.336, np.float64(0.72))]
+7 rule_vibration [(0.5, 0.185, np.float64(0.51)), (1.0, 0.294, np.float64(0.96))]
+7 rule_vibration_z [(0.5, 0.101, np.float64(0.5)), (1.0, 0.235, np.float64(1.06))]
+7 rule_supply_temp [(0.5, 0.151, np.float64(0.53)), (1.0, 0.185, np.float64(1.03))]
+7 rule_supply_temp_z [(0.5, 0.16, np.float64(0.66)), (1.0, 0.193, np.float64(1.23))]
+7 rule_COP [(0.5, 0.092, np.float64(0.52)), (1.0, 0.151, np.float64(0.88))]
+7 rule_COP_z [(0.5, 0.092, np.float64(0.56)), (1.0, 0.244, np.float64(1.07))]
+7 rule_output_per_load [(0.5, 0.092, np.float64(0.83)), (1.0, 0.151, np.float64(1.39))]
+7 rule_output_per_load_z [(0.5, 0.042, np.float64(0.47)), (1.0, 0.109, np.float64(1.01))]
+3 lr [(0.5, 0.202, np.float64(0.44)), (1.0, 0.336, np.float64(0.94))]
+3 rf [(0.5, 0.269, np.float64(0.55)), (1.0, 0.252, np.float64(0.9))]
+3 xgb [(0.5, 0.151, np.float64(0.37)), (1.0, 0.269, np.float64(0.98))]
+3 lstm [(0.5, 0.227, np.float64(0.49)), (1.0, 0.185, np.float64(0.89))]
+3 rule_calendar [(0.5, 0.16, np.float64(0.43)), (1.0, 0.235, np.float64(0.9))]
+3 rule_vibration [(0.5, 0.168, np.float64(0.44)), (1.0, 0.193, np.float64(0.98))]
+3 rule_vibration_z [(0.5, 0.076, np.float64(0.48)), (1.0, 0.143, np.float64(0.98))]
+3 rule_supply_temp [(0.5, 0.101, np.float64(0.44)), (1.0, 0.151, np.float64(1.01))]
+3 rule_supply_temp_z [(0.5, 0.084, np.float64(0.67)), (1.0, 0.092, np.float64(1.1))]
+3 rule_COP [(0.5, 0.05, np.float64(0.48)), (1.0, 0.076, np.float64(0.92))]
+3 rule_COP_z [(0.5, 0.134, np.float64(0.57)), (1.0, 0.168, np.float64(1.2))]
+3 rule_output_per_load [(0.5, 0.025, np.float64(0.63)), (1.0, 0.017, np.float64(0.64))]
+3 rule_output_per_load_z [(0.5, 0.059, np.float64(0.51)), (1.0, 0.118, np.float64(0.96))]
+== .venv/Scripts/python experiments/evaluation/score_set.py --set pilot --variant B
+I0000 00:00:1797839353.100675   97260 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1797839354.515660   97260 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1797839355.298921   97260 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+                 candidate  h     rows  prevalence    ap   lift   auc
+                    lr_h14 14 172887.0       0.292 0.612  0.319 0.794
+                     lr_h7  7 179515.0       0.143 0.502  0.359 0.863
+                     lr_h3  3 183472.0       0.060 0.376  0.316 0.916
+                    rf_h14 14 172887.0       0.292 0.695  0.403 0.814
+                     rf_h7  7 179515.0       0.143 0.602  0.459 0.864
+                     rf_h3  3 183472.0       0.060 0.435  0.375 0.916
+                   xgb_h14 14 172887.0       0.292 0.674  0.382 0.812
+                    xgb_h7  7 179515.0       0.143 0.550  0.407 0.858
+                    xgb_h3  3 183472.0       0.060 0.371  0.311 0.909
+                  lstm_h14 14 167456.0       0.293 0.587  0.294 0.724
+                   lstm_h7  7 173508.0       0.146 0.544  0.398 0.847
+                   lstm_h3  3 177076.0       0.063 0.428  0.365 0.915
+        rule_vibration_h14 14 172746.0       0.293 0.526  0.233 0.672
+         rule_vibration_h7  7 179327.0       0.143 0.397  0.254 0.689
+         rule_vibration_h3  3 183237.0       0.060 0.272  0.212 0.715
+      rule_vibration_z_h14 14 172746.0       0.293 0.491  0.198 0.672
+       rule_vibration_z_h7  7 179327.0       0.143 0.347  0.204 0.701
+       rule_vibration_z_h3  3 183237.0       0.060 0.207  0.147 0.732
+              rule_COP_h14 14 172746.0       0.293 0.344  0.051 0.570
+               rule_COP_h7  7 179327.0       0.143 0.196  0.053 0.594
+               rule_COP_h3  3 183237.0       0.060 0.097  0.037 0.605
+            rule_COP_z_h14 14 172746.0       0.293 0.379  0.086 0.629
+             rule_COP_z_h7  7 179327.0       0.143 0.243  0.100 0.685
+             rule_COP_z_h3  3 183237.0       0.060 0.128  0.067 0.710
+      rule_supply_temp_h14 14 172746.0       0.293 0.359  0.066 0.571
+       rule_supply_temp_h7  7 179327.0       0.143 0.247  0.104 0.641
+       rule_supply_temp_h3  3 183237.0       0.060 0.166  0.105 0.690
+    rule_supply_temp_z_h14 14 172746.0       0.293 0.311  0.018 0.522
+     rule_supply_temp_z_h7  7 179327.0       0.143 0.188  0.045 0.561
+     rule_supply_temp_z_h3  3 183237.0       0.060 0.099  0.038 0.578
+  rule_output_per_load_h14 14 172746.0       0.293 0.288 -0.005 0.503
+   rule_output_per_load_h7  7 179327.0       0.143 0.140 -0.003 0.504
+   rule_output_per_load_h3  3 183237.0       0.060 0.059 -0.001 0.504
+rule_output_per_load_z_h14 14 172746.0       0.293 0.299  0.006 0.500
+ rule_output_per_load_z_h7  7 179327.0       0.143 0.147  0.004 0.500
+ rule_output_per_load_z_h3  3 183237.0       0.060 0.060 -0.001 0.484
+         rule_calendar_h14 14 172887.0       0.292 0.750  0.458 0.898
+          rule_calendar_h7  7 179515.0       0.143 0.509  0.366 0.885
+          rule_calendar_h3  3 183472.0       0.060 0.274  0.214 0.875
+    hybrid_rf_calendar_h14 14 172887.0       0.292 0.829  0.536 0.931
+           original_rf_h14 14 169311.0       0.293 0.454  0.161 0.659
+          original_xgb_h14 14 169311.0       0.293 0.413  0.119 0.586
+         original_lstm_h14 14 169311.0       0.293 0.362  0.069 0.571
+                 candidate  h  events  early  detected  early_share  fa_per_chiller_month
+                    lr_h14 14    39.0   12.0      35.0         0.31                  0.34
+                     lr_h7  7    39.0    5.0      20.0         0.13                  0.24
+                     lr_h3  3    39.0    6.0      16.0         0.15                  0.33
+                    rf_h14 14    39.0   18.0      35.0         0.46                  0.49
+                     rf_h7  7    39.0   13.0      29.0         0.33                  0.41
+                     rf_h3  3    39.0   10.0      20.0         0.26                  0.33
+                   xgb_h14 14    39.0   17.0      35.0         0.44                  0.57
+                    xgb_h7  7    39.0   12.0      30.0         0.31                  0.55
+                    xgb_h3  3    39.0   15.0      32.0         0.38                  1.40
+                  lstm_h14 14    39.0   14.0      36.0         0.36                  0.79
+                   lstm_h7  7    39.0   12.0      27.0         0.31                  0.55
+                   lstm_h3  3    39.0   10.0      24.0         0.26                  0.59
+        rule_vibration_h14 14    39.0   12.0      18.0         0.31                  0.37
+         rule_vibration_h7  7    39.0    4.0      18.0         0.10                  0.67
+         rule_vibration_h3  3    39.0   10.0      15.0         0.26                  0.70
+      rule_vibration_z_h14 14    39.0    9.0      20.0         0.23                  0.44
+       rule_vibration_z_h7  7    39.0    8.0      14.0         0.21                  0.46
+       rule_vibration_z_h3  3    39.0    6.0      11.0         0.15                  0.67
+              rule_COP_h14 14    39.0    6.0      11.0         0.15                  0.47
+               rule_COP_h7  7    39.0    6.0       9.0         0.15                  0.36
+               rule_COP_h3  3    39.0    2.0       3.0         0.05                  0.29
+            rule_COP_z_h14 14    39.0    6.0      14.0         0.15                  0.39
+             rule_COP_z_h7  7    39.0    3.0       9.0         0.08                  0.34
+             rule_COP_z_h3  3    39.0    2.0       3.0         0.05                  0.19
+      rule_supply_temp_h14 14    39.0    6.0      18.0         0.15                  0.69
+       rule_supply_temp_h7  7    39.0    2.0      13.0         0.05                  0.62
+       rule_supply_temp_h3  3    39.0    4.0       7.0         0.10                  0.38
+    rule_supply_temp_z_h14 14    39.0    6.0      14.0         0.15                  0.56
+     rule_supply_temp_z_h7  7    39.0    2.0       7.0         0.05                  0.44
+     rule_supply_temp_z_h3  3    39.0    2.0       5.0         0.05                  0.45
+  rule_output_per_load_h14 14    39.0    0.0       0.0         0.00                  0.00
+   rule_output_per_load_h7  7    39.0    0.0       0.0         0.00                  0.00
+   rule_output_per_load_h3  3    39.0    0.0       0.0         0.00                  0.00
+rule_output_per_load_z_h14 14    39.0    5.0       9.0         0.13                  0.42
+ rule_output_per_load_z_h7  7    39.0    2.0       3.0         0.05                  0.29
+ rule_output_per_load_z_h3  3    39.0    0.0       0.0         0.00                  0.30
+         rule_calendar_h14 14    39.0   13.0      32.0         0.33                  0.25
+          rule_calendar_h7  7    39.0    6.0      20.0         0.15                  0.36
+          rule_calendar_h3  3    39.0    3.0       9.0         0.08                  0.35
+    hybrid_rf_calendar_h14 14    39.0   19.0      37.0         0.49                  0.41
+           original_rf_h14 14    39.0   13.0      18.0         0.33                  0.78
+          original_xgb_h14 14    39.0   13.0      17.0         0.33                  0.90
+         original_lstm_h14 14    39.0   10.0      14.0         0.26                  0.64
+== .venv/Scripts/python experiments/evaluation/score_set.py --set stress --variant B
+I0000 00:00:1797839726.707454   94364 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1797839728.068984   94364 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1797839728.754101   94364 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+                 candidate  h     rows  prevalence    ap   lift   auc
+                    lr_h14 14 181504.0       0.302 0.510  0.208 0.744
+                     lr_h7  7 186316.0       0.148 0.403  0.255 0.800
+                     lr_h3  3 189388.0       0.062 0.248  0.186 0.844
+                    rf_h14 14 181504.0       0.302 0.577  0.275 0.762
+                     rf_h7  7 186316.0       0.148 0.442  0.294 0.820
+                     rf_h3  3 189388.0       0.062 0.249  0.187 0.846
+                   xgb_h14 14 181504.0       0.302 0.552  0.249 0.748
+                    xgb_h7  7 186316.0       0.148 0.448  0.300 0.825
+                    xgb_h3  3 189388.0       0.062 0.251  0.189 0.851
+                  lstm_h14 14 176959.0       0.300 0.437  0.137 0.629
+                   lstm_h7  7 181771.0       0.147 0.383  0.236 0.757
+                   lstm_h3  3 184843.0       0.062 0.268  0.206 0.825
+        rule_vibration_h14 14 181316.0       0.302 0.414  0.112 0.629
+         rule_vibration_h7  7 186128.0       0.148 0.285  0.137 0.671
+         rule_vibration_h3  3 189200.0       0.062 0.164  0.102 0.693
+      rule_vibration_z_h14 14 181316.0       0.302 0.420  0.117 0.634
+       rule_vibration_z_h7  7 186128.0       0.148 0.314  0.166 0.674
+       rule_vibration_z_h3  3 189200.0       0.062 0.193  0.131 0.687
+              rule_COP_h14 14 181316.0       0.302 0.341  0.039 0.544
+               rule_COP_h7  7 186128.0       0.148 0.204  0.056 0.588
+               rule_COP_h3  3 189200.0       0.062 0.112  0.049 0.624
+            rule_COP_z_h14 14 181316.0       0.302 0.325  0.023 0.540
+             rule_COP_z_h7  7 186128.0       0.148 0.194  0.046 0.592
+             rule_COP_z_h3  3 189200.0       0.062 0.103  0.041 0.637
+      rule_supply_temp_h14 14 181316.0       0.302 0.406  0.104 0.621
+       rule_supply_temp_h7  7 186128.0       0.148 0.233  0.085 0.652
+       rule_supply_temp_h3  3 189200.0       0.062 0.119  0.056 0.684
+    rule_supply_temp_z_h14 14 181316.0       0.302 0.401  0.099 0.610
+     rule_supply_temp_z_h7  7 186128.0       0.148 0.234  0.087 0.639
+     rule_supply_temp_z_h3  3 189200.0       0.062 0.114  0.052 0.670
+  rule_output_per_load_h14 14 181316.0       0.302 0.326  0.024 0.520
+   rule_output_per_load_h7  7 186128.0       0.148 0.164  0.016 0.516
+   rule_output_per_load_h3  3 189200.0       0.062 0.067  0.005 0.512
+rule_output_per_load_z_h14 14 181316.0       0.302 0.320  0.018 0.528
+ rule_output_per_load_z_h7  7 186128.0       0.148 0.156  0.008 0.520
+ rule_output_per_load_z_h3  3 189200.0       0.062 0.062 -0.000 0.504
+         rule_calendar_h14 14 181504.0       0.302 0.783  0.480 0.883
+          rule_calendar_h7  7 186316.0       0.148 0.587  0.439 0.874
+          rule_calendar_h3  3 189388.0       0.062 0.360  0.297 0.868
+    hybrid_rf_calendar_h14 14 181504.0       0.302 0.829  0.526 0.905
+           original_rf_h14 14 178448.0       0.301 0.404  0.103 0.639
+          original_xgb_h14 14 178448.0       0.301 0.358  0.057 0.586
+         original_lstm_h14 14 178448.0       0.301 0.327  0.026 0.529
+                 candidate  h  events  early  detected  early_share  fa_per_chiller_month
+                    lr_h14 14    41.0    0.0       6.0         0.00                  0.08
+                     lr_h7  7    41.0    1.0       3.0         0.02                  0.11
+                     lr_h3  3    41.0    1.0       3.0         0.02                  0.11
+                    rf_h14 14    41.0    9.0      25.0         0.22                  0.32
+                     rf_h7  7    41.0    6.0      11.0         0.15                  0.25
+                     rf_h3  3    41.0    1.0       6.0         0.02                  0.17
+                   xgb_h14 14    41.0    4.0      12.0         0.10                  0.16
+                    xgb_h7  7    41.0    1.0       4.0         0.02                  0.05
+                    xgb_h3  3    41.0    5.0      13.0         0.12                  0.59
+                  lstm_h14 14    41.0    8.0      20.0         0.20                  0.43
+                   lstm_h7  7    41.0    6.0      11.0         0.15                  0.13
+                   lstm_h3  3    41.0    1.0       5.0         0.02                  0.06
+        rule_vibration_h14 14    41.0   12.0      21.0         0.29                  0.50
+         rule_vibration_h7  7    41.0    6.0      15.0         0.15                  0.64
+         rule_vibration_h3  3    41.0    4.0      11.0         0.10                  0.39
+      rule_vibration_z_h14 14    41.0   10.0      19.0         0.24                  0.43
+       rule_vibration_z_h7  7    41.0    4.0      12.0         0.10                  0.20
+       rule_vibration_z_h3  3    41.0    1.0       4.0         0.02                  0.09
+              rule_COP_h14 14    41.0    8.0      16.0         0.20                  0.58
+               rule_COP_h7  7    41.0    5.0      10.0         0.12                  0.58
+               rule_COP_h3  3    41.0    4.0       5.0         0.10                  0.35
+            rule_COP_z_h14 14    41.0    1.0       5.0         0.02                  0.26
+             rule_COP_z_h7  7    41.0    0.0       0.0         0.00                  0.06
+             rule_COP_z_h3  3    41.0    0.0       0.0         0.00                  0.05
+      rule_supply_temp_h14 14    41.0    4.0       9.0         0.10                  0.24
+       rule_supply_temp_h7  7    41.0    3.0       6.0         0.07                  0.24
+       rule_supply_temp_h3  3    41.0    0.0       1.0         0.00                  0.22
+    rule_supply_temp_z_h14 14    41.0    5.0      13.0         0.12                  0.39
+     rule_supply_temp_z_h7  7    41.0    1.0       6.0         0.02                  0.33
+     rule_supply_temp_z_h3  3    41.0    0.0       0.0         0.00                  0.15
+  rule_output_per_load_h14 14    41.0    0.0       0.0         0.00                  0.00
+   rule_output_per_load_h7  7    41.0    0.0       0.0         0.00                  0.00
+   rule_output_per_load_h3  3    41.0    0.0       0.0         0.00                  0.00
+rule_output_per_load_z_h14 14    41.0    4.0       6.0         0.10                  0.19
+ rule_output_per_load_z_h7  7    41.0    2.0       3.0         0.05                  0.13
+ rule_output_per_load_z_h3  3    41.0    1.0       1.0         0.02                  0.19
+         rule_calendar_h14 14    41.0   19.0      30.0         0.46                  0.29
+          rule_calendar_h7  7    41.0   11.0      26.0         0.27                  0.45
+          rule_calendar_h3  3    41.0   10.0      15.0         0.24                  0.37
+    hybrid_rf_calendar_h14 14    41.0   12.0      36.0         0.29                  0.37
+           original_rf_h14 14    41.0   10.0      16.0         0.24                  0.47
+          original_xgb_h14 14    41.0    5.0      11.0         0.12                  0.37
+         original_lstm_h14 14    41.0   12.0      19.0         0.29                  0.77
+== .venv/Scripts/python experiments/evaluation/score_set.py --set memoryless --variant B
+I0000 00:00:1797840088.083577   86040 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1797840089.432961   86040 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1797840090.140346   86040 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+                 candidate  h     rows  prevalence    ap  lift   auc
+                    lr_h14 14 271303.0       0.299 0.629 0.330 0.805
+                     lr_h7  7 278468.0       0.147 0.548 0.401 0.874
+                     lr_h3  3 283068.0       0.062 0.370 0.308 0.904
+                    rf_h14 14 271303.0       0.299 0.712 0.414 0.830
+                     rf_h7  7 278468.0       0.147 0.593 0.446 0.879
+                     rf_h3  3 283068.0       0.062 0.399 0.337 0.905
+                   xgb_h14 14 271303.0       0.299 0.693 0.394 0.824
+                    xgb_h7  7 278468.0       0.147 0.603 0.456 0.881
+                    xgb_h3  3 283068.0       0.062 0.379 0.317 0.901
+                  lstm_h14 14 264703.0       0.301 0.627 0.326 0.746
+                   lstm_h7  7 271868.0       0.149 0.534 0.385 0.836
+                   lstm_h3  3 276212.0       0.063 0.372 0.309 0.887
+        rule_vibration_h14 14 271021.0       0.299 0.477 0.177 0.630
+         rule_vibration_h7  7 278186.0       0.147 0.353 0.205 0.699
+         rule_vibration_h3  3 282786.0       0.062 0.211 0.148 0.722
+      rule_vibration_z_h14 14 271021.0       0.299 0.467 0.168 0.636
+       rule_vibration_z_h7  7 278186.0       0.147 0.336 0.189 0.701
+       rule_vibration_z_h3  3 282786.0       0.062 0.196 0.134 0.723
+              rule_COP_h14 14 271021.0       0.299 0.353 0.054 0.551
+               rule_COP_h7  7 278186.0       0.147 0.212 0.065 0.592
+               rule_COP_h3  3 282786.0       0.062 0.109 0.047 0.614
+            rule_COP_z_h14 14 271021.0       0.299 0.386 0.086 0.593
+             rule_COP_z_h7  7 278186.0       0.147 0.256 0.109 0.657
+             rule_COP_z_h3  3 282786.0       0.062 0.140 0.078 0.694
+      rule_supply_temp_h14 14 271021.0       0.299 0.422 0.122 0.632
+       rule_supply_temp_h7  7 278186.0       0.147 0.294 0.147 0.696
+       rule_supply_temp_h3  3 282786.0       0.062 0.172 0.110 0.711
+    rule_supply_temp_z_h14 14 271021.0       0.299 0.417 0.118 0.639
+     rule_supply_temp_z_h7  7 278186.0       0.147 0.290 0.143 0.699
+     rule_supply_temp_z_h3  3 282786.0       0.062 0.168 0.106 0.714
+  rule_output_per_load_h14 14 271021.0       0.299 0.318 0.019 0.530
+   rule_output_per_load_h7  7 278186.0       0.147 0.155 0.008 0.527
+   rule_output_per_load_h3  3 282786.0       0.062 0.066 0.004 0.524
+rule_output_per_load_z_h14 14 271021.0       0.299 0.318 0.019 0.518
+ rule_output_per_load_z_h7  7 278186.0       0.147 0.156 0.008 0.513
+ rule_output_per_load_z_h3  3 282786.0       0.062 0.067 0.005 0.507
+         rule_calendar_h14 14 271303.0       0.299 0.464 0.165 0.685
+          rule_calendar_h7  7 278468.0       0.147 0.278 0.131 0.701
+          rule_calendar_h3  3 283068.0       0.062 0.147 0.085 0.707
+    hybrid_rf_calendar_h14 14 271303.0       0.299 0.477 0.178 0.747
+           original_rf_h14 14 266910.0       0.301 0.435 0.135 0.646
+          original_xgb_h14 14 266910.0       0.301 0.382 0.082 0.591
+         original_lstm_h14 14 266910.0       0.301 0.384 0.083 0.578
+                 candidate  h  events  early  detected  early_share  fa_per_chiller_month
+                    lr_h14 14    61.0   21.0      51.0         0.34                  0.43
+                     lr_h7  7    61.0   19.0      33.0         0.31                  0.18
+                     lr_h3  3    61.0   13.0      24.0         0.21                  0.31
+                    rf_h14 14    61.0   29.0      52.0         0.48                  0.46
+                     rf_h7  7    61.0   20.0      44.0         0.33                  0.45
+                     rf_h3  3    61.0   15.0      32.0         0.25                  0.43
+                   xgb_h14 14    61.0   28.0      53.0         0.46                  0.57
+                    xgb_h7  7    61.0   22.0      44.0         0.36                  0.58
+                    xgb_h3  3    61.0   23.0      46.0         0.38                  1.47
+                  lstm_h14 14    61.0   22.0      52.0         0.36                  0.61
+                   lstm_h7  7    61.0   21.0      39.0         0.34                  0.41
+                   lstm_h3  3    61.0   13.0      31.0         0.21                  0.42
+        rule_vibration_h14 14    61.0   11.0      24.0         0.18                  0.36
+         rule_vibration_h7  7    61.0   10.0      22.0         0.16                  0.46
+         rule_vibration_h3  3    61.0    8.0      18.0         0.13                  0.47
+      rule_vibration_z_h14 14    61.0   11.0      28.0         0.18                  0.39
+       rule_vibration_z_h7  7    61.0    6.0      15.0         0.10                  0.15
+       rule_vibration_z_h3  3    61.0    5.0      11.0         0.08                  0.23
+              rule_COP_h14 14    61.0    7.0      17.0         0.11                  0.42
+               rule_COP_h7  7    61.0    4.0      14.0         0.07                  0.41
+               rule_COP_h3  3    61.0    4.0       9.0         0.07                  0.36
+            rule_COP_z_h14 14    61.0    9.0      25.0         0.15                  0.45
+             rule_COP_z_h7  7    61.0    5.0      19.0         0.08                  0.46
+             rule_COP_z_h3  3    61.0    4.0      12.0         0.07                  0.55
+      rule_supply_temp_h14 14    61.0   17.0      36.0         0.28                  0.62
+       rule_supply_temp_h7  7    61.0   15.0      28.0         0.25                  0.65
+       rule_supply_temp_h3  3    61.0    8.0      24.0         0.13                  0.69
+    rule_supply_temp_z_h14 14    61.0   18.0      37.0         0.30                  0.80
+     rule_supply_temp_z_h7  7    61.0   14.0      26.0         0.23                  0.52
+     rule_supply_temp_z_h3  3    61.0    5.0      16.0         0.08                  0.49
+  rule_output_per_load_h14 14    61.0    1.0       1.0         0.02                  0.02
+   rule_output_per_load_h7  7    61.0    0.0       0.0         0.00                  0.00
+   rule_output_per_load_h3  3    61.0    0.0       0.0         0.00                  0.00
+rule_output_per_load_z_h14 14    61.0   19.0      37.0         0.31                  0.66
+ rule_output_per_load_z_h7  7    61.0    6.0      17.0         0.10                  0.75
+ rule_output_per_load_z_h3  3    61.0    4.0       8.0         0.07                  0.75
+         rule_calendar_h14 14    61.0   12.0      33.0         0.20                  0.54
+          rule_calendar_h7  7    61.0   12.0      28.0         0.20                  0.90
+          rule_calendar_h3  3    61.0    8.0      20.0         0.13                  1.49
+    hybrid_rf_calendar_h14 14    61.0   26.0      54.0         0.43                  0.57
+           original_rf_h14 14    61.0   29.0      50.0         0.48                  1.30
+          original_xgb_h14 14    61.0   32.0      44.0         0.52                  1.56
+         original_lstm_h14 14    61.0   17.0      45.0         0.28                  1.06
+== .venv/Scripts/python experiments/evaluation/score_set.py --set irregular_dev --variant B
+I0000 00:00:1797840736.390538   86044 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1797840738.064727   86044 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1797840738.826456   86044 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+                 candidate  h     rows  prevalence    ap   lift   auc
+                    lr_h14 14 367126.0       0.200 0.539  0.339 0.811
+                     lr_h7  7 375746.0       0.100 0.496  0.396 0.880
+                     lr_h3  3 381660.0       0.043 0.372  0.329 0.918
+                    rf_h14 14 367126.0       0.200 0.635  0.436 0.835
+                     rf_h7  7 375746.0       0.100 0.555  0.455 0.897
+                     rf_h3  3 381660.0       0.043 0.399  0.356 0.931
+                   xgb_h14 14 367126.0       0.200 0.603  0.403 0.834
+                    xgb_h7  7 375746.0       0.100 0.529  0.430 0.894
+                    xgb_h3  3 381660.0       0.043 0.370  0.327 0.934
+                  lstm_h14 14 359654.0       0.201 0.474  0.273 0.716
+                   lstm_h7  7 368274.0       0.100 0.500  0.400 0.850
+                   lstm_h3  3 374188.0       0.043 0.367  0.324 0.914
+        rule_vibration_h14 14 366750.0       0.199 0.382  0.182 0.647
+         rule_vibration_h7  7 375370.0       0.100 0.308  0.208 0.700
+         rule_vibration_h3  3 381284.0       0.043 0.202  0.159 0.717
+      rule_vibration_z_h14 14 366750.0       0.199 0.369  0.170 0.635
+       rule_vibration_z_h7  7 375370.0       0.100 0.282  0.183 0.679
+       rule_vibration_z_h3  3 381284.0       0.043 0.180  0.138 0.693
+              rule_COP_h14 14 366750.0       0.199 0.302  0.103 0.628
+               rule_COP_h7  7 375370.0       0.100 0.173  0.073 0.660
+               rule_COP_h3  3 381284.0       0.043 0.094  0.051 0.694
+            rule_COP_z_h14 14 366750.0       0.199 0.303  0.104 0.648
+             rule_COP_z_h7  7 375370.0       0.100 0.204  0.104 0.709
+             rule_COP_z_h3  3 381284.0       0.043 0.122  0.079 0.765
+      rule_supply_temp_h14 14 366750.0       0.199 0.312  0.112 0.650
+       rule_supply_temp_h7  7 375370.0       0.100 0.227  0.127 0.706
+       rule_supply_temp_h3  3 381284.0       0.043 0.143  0.100 0.745
+    rule_supply_temp_z_h14 14 366750.0       0.199 0.319  0.119 0.632
+     rule_supply_temp_z_h7  7 375370.0       0.100 0.233  0.133 0.668
+     rule_supply_temp_z_h3  3 381284.0       0.043 0.140  0.097 0.702
+  rule_output_per_load_h14 14 366750.0       0.199 0.202  0.003 0.497
+   rule_output_per_load_h7  7 375370.0       0.100 0.101  0.001 0.497
+   rule_output_per_load_h3  3 381284.0       0.043 0.043  0.000 0.495
+rule_output_per_load_z_h14 14 366750.0       0.199 0.193 -0.006 0.488
+ rule_output_per_load_z_h7  7 375370.0       0.100 0.093 -0.007 0.471
+ rule_output_per_load_z_h3  3 381284.0       0.043 0.042 -0.001 0.481
+         rule_calendar_h14 14 367126.0       0.200 0.232  0.032 0.576
+          rule_calendar_h7  7 375746.0       0.100 0.131  0.031 0.596
+          rule_calendar_h3  3 381660.0       0.043 0.068  0.025 0.604
+    hybrid_rf_calendar_h14 14 367126.0       0.200 0.237  0.037 0.634
+           original_rf_h14 14 362160.0       0.200 0.348  0.148 0.659
+          original_xgb_h14 14 362160.0       0.200 0.273  0.073 0.551
+         original_lstm_h14 14 362160.0       0.200 0.280  0.080 0.583
+                 candidate  h  events  early  detected  early_share  fa_per_chiller_month
+                    lr_h14 14    57.0   16.0      50.0         0.28                  0.49
+                     lr_h7  7    57.0   10.0      33.0         0.18                  0.23
+                     lr_h3  3    57.0   16.0      26.0         0.28                  0.29
+                    rf_h14 14    57.0   21.0      50.0         0.37                  0.37
+                     rf_h7  7    57.0   19.0      40.0         0.33                  0.33
+                     rf_h3  3    57.0   16.0      30.0         0.28                  0.32
+                   xgb_h14 14    57.0   16.0      51.0         0.28                  0.49
+                    xgb_h7  7    57.0   19.0      38.0         0.33                  0.35
+                    xgb_h3  3    57.0   23.0      47.0         0.40                  0.92
+                  lstm_h14 14    57.0   14.0      44.0         0.25                  0.68
+                   lstm_h7  7    57.0   11.0      35.0         0.19                  0.27
+                   lstm_h3  3    57.0   12.0      28.0         0.21                  0.28
+        rule_vibration_h14 14    57.0    9.0      25.0         0.16                  0.33
+         rule_vibration_h7  7    57.0    9.0      24.0         0.16                  0.42
+         rule_vibration_h3  3    57.0    9.0      19.0         0.16                  0.42
+      rule_vibration_z_h14 14    57.0   15.0      32.0         0.26                  0.70
+       rule_vibration_z_h7  7    57.0   12.0      20.0         0.21                  0.37
+       rule_vibration_z_h3  3    57.0    8.0      13.0         0.14                  0.33
+              rule_COP_h14 14    57.0    5.0      12.0         0.09                  0.25
+               rule_COP_h7  7    57.0    6.0      10.0         0.11                  0.38
+               rule_COP_h3  3    57.0    3.0       9.0         0.05                  0.56
+            rule_COP_z_h14 14    57.0    9.0      33.0         0.16                  0.60
+             rule_COP_z_h7  7    57.0    5.0      25.0         0.09                  0.52
+             rule_COP_z_h3  3    57.0    3.0      13.0         0.05                  0.58
+      rule_supply_temp_h14 14    57.0    9.0      32.0         0.16                  0.56
+       rule_supply_temp_h7  7    57.0    8.0      20.0         0.14                  0.48
+       rule_supply_temp_h3  3    57.0    6.0      11.0         0.11                  0.40
+    rule_supply_temp_z_h14 14    57.0   12.0      29.0         0.21                  0.67
+     rule_supply_temp_z_h7  7    57.0    8.0      16.0         0.14                  0.31
+     rule_supply_temp_z_h3  3    57.0    4.0       8.0         0.07                  0.23
+  rule_output_per_load_h14 14    57.0   11.0      14.0         0.19                  0.45
+   rule_output_per_load_h7  7    57.0    4.0      14.0         0.07                  1.01
+   rule_output_per_load_h3  3    57.0    0.0       0.0         0.00                  0.00
+rule_output_per_load_z_h14 14    57.0    5.0       9.0         0.09                  0.49
+ rule_output_per_load_z_h7  7    57.0    0.0       3.0         0.00                  0.41
+ rule_output_per_load_z_h3  3    57.0    3.0       4.0         0.05                  0.28
+         rule_calendar_h14 14    57.0   16.0      35.0         0.28                  0.93
+          rule_calendar_h7  7    57.0   15.0      29.0         0.26                  1.70
+          rule_calendar_h3  3    57.0    5.0      20.0         0.09                  3.53
+    hybrid_rf_calendar_h14 14    57.0   23.0      54.0         0.40                  1.07
+           original_rf_h14 14    57.0   19.0      29.0         0.33                  0.90
+          original_xgb_h14 14    57.0   16.0      24.0         0.28                  1.08
+         original_lstm_h14 14    57.0    7.0      23.0         0.12                  0.58
+== .venv/Scripts/python experiments/evaluation/score_set.py --set rep1 --variant B --boot 0
+I0000 00:00:1797841656.083058   96592 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1797841657.851341   96592 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1797841658.602307   96592 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+                 candidate  h     rows  prevalence    ap   lift   auc
+                    lr_h14 14 363761.0       0.276 0.599  0.324 0.813
+                     lr_h7  7 372683.0       0.135 0.504  0.369 0.870
+                     lr_h3  3 378724.0       0.057 0.365  0.308 0.907
+                    rf_h14 14 363761.0       0.276 0.644  0.368 0.824
+                     rf_h7  7 372683.0       0.135 0.527  0.392 0.874
+                     rf_h3  3 378724.0       0.057 0.374  0.317 0.904
+                   xgb_h14 14 363761.0       0.276 0.631  0.356 0.825
+                    xgb_h7  7 372683.0       0.135 0.513  0.378 0.875
+                    xgb_h3  3 378724.0       0.057 0.358  0.301 0.903
+                  lstm_h14 14 356540.0       0.274 0.516  0.242 0.699
+                   lstm_h7  7 365201.0       0.134 0.479  0.345 0.833
+                   lstm_h3  3 370612.0       0.057 0.362  0.305 0.886
+        rule_vibration_h14 14 363432.0       0.276 0.462  0.186 0.671
+         rule_vibration_h7  7 372354.0       0.135 0.340  0.205 0.718
+         rule_vibration_h3  3 378348.0       0.057 0.205  0.148 0.743
+      rule_vibration_z_h14 14 363432.0       0.276 0.421  0.145 0.643
+       rule_vibration_z_h7  7 372354.0       0.135 0.292  0.157 0.686
+       rule_vibration_z_h3  3 378348.0       0.057 0.177  0.119 0.711
+              rule_COP_h14 14 363432.0       0.276 0.377  0.101 0.590
+               rule_COP_h7  7 372354.0       0.135 0.236  0.101 0.621
+               rule_COP_h3  3 378348.0       0.057 0.119  0.062 0.643
+            rule_COP_z_h14 14 363432.0       0.276 0.398  0.122 0.653
+             rule_COP_z_h7  7 372354.0       0.135 0.257  0.122 0.699
+             rule_COP_z_h3  3 378348.0       0.057 0.140  0.082 0.734
+      rule_supply_temp_h14 14 363432.0       0.276 0.415  0.139 0.632
+       rule_supply_temp_h7  7 372354.0       0.135 0.280  0.145 0.662
+       rule_supply_temp_h3  3 378348.0       0.057 0.175  0.118 0.696
+    rule_supply_temp_z_h14 14 363432.0       0.276 0.379  0.104 0.586
+     rule_supply_temp_z_h7  7 372354.0       0.135 0.227  0.092 0.615
+     rule_supply_temp_z_h3  3 378348.0       0.057 0.122  0.065 0.643
+  rule_output_per_load_h14 14 363432.0       0.276 0.270 -0.006 0.500
+   rule_output_per_load_h7  7 372354.0       0.135 0.133 -0.002 0.499
+   rule_output_per_load_h3  3 378348.0       0.057 0.057 -0.001 0.500
+rule_output_per_load_z_h14 14 363432.0       0.276 0.268 -0.008 0.493
+ rule_output_per_load_z_h7  7 372354.0       0.135 0.132 -0.003 0.496
+ rule_output_per_load_z_h3  3 378348.0       0.057 0.058  0.001 0.507
+         rule_calendar_h14 14 363761.0       0.276 0.786  0.511 0.893
+          rule_calendar_h7  7 372683.0       0.135 0.613  0.478 0.882
+          rule_calendar_h3  3 378724.0       0.057 0.411  0.354 0.874
+    hybrid_rf_calendar_h14 14 363761.0       0.276 0.856  0.580 0.930
+           original_rf_h14 14 358986.0       0.275 0.364  0.089 0.605
+          original_xgb_h14 14 358986.0       0.275 0.309  0.034 0.529
+         original_lstm_h14 14 358986.0       0.275 0.367  0.092 0.541
+                 candidate  h  events  early  detected  early_share  fa_per_chiller_month
+                    lr_h14 14    75.0   20.0      54.0         0.27                  0.24
+                     lr_h7  7    75.0    6.0      35.0         0.08                  0.10
+                     lr_h3  3    75.0   10.0      26.0         0.13                  0.17
+                    rf_h14 14    75.0   29.0      62.0         0.39                  0.34
+                     rf_h7  7    75.0   22.0      44.0         0.29                  0.24
+                     rf_h3  3    75.0   11.0      23.0         0.15                  0.26
+                   xgb_h14 14    75.0   23.0      59.0         0.31                  0.35
+                    xgb_h7  7    75.0   16.0      44.0         0.21                  0.31
+                    xgb_h3  3    75.0   23.0      48.0         0.31                  0.83
+                  lstm_h14 14    75.0   20.0      45.0         0.27                  0.29
+                   lstm_h7  7    75.0   11.0      34.0         0.15                  0.20
+                   lstm_h3  3    75.0   10.0      26.0         0.13                  0.22
+        rule_vibration_h14 14    75.0   12.0      27.0         0.16                  0.18
+         rule_vibration_h7  7    75.0   12.0      27.0         0.16                  0.28
+         rule_vibration_h3  3    75.0   11.0      25.0         0.15                  0.45
+      rule_vibration_z_h14 14    75.0   12.0      29.0         0.16                  0.26
+       rule_vibration_z_h7  7    75.0    6.0      15.0         0.08                  0.17
+       rule_vibration_z_h3  3    75.0    4.0      11.0         0.05                  0.23
+              rule_COP_h14 14    75.0   10.0      21.0         0.13                  0.31
+               rule_COP_h7  7    75.0    3.0      14.0         0.04                  0.17
+               rule_COP_h3  3    75.0    2.0       2.0         0.03                  0.10
+            rule_COP_z_h14 14    75.0   20.0      40.0         0.27                  0.59
+             rule_COP_z_h7  7    75.0    9.0      27.0         0.12                  0.56
+             rule_COP_z_h3  3    75.0    8.0      17.0         0.11                  0.55
+      rule_supply_temp_h14 14    75.0   14.0      37.0         0.19                  0.63
+       rule_supply_temp_h7  7    75.0    9.0      26.0         0.12                  0.60
+       rule_supply_temp_h3  3    75.0    7.0      18.0         0.09                  0.56
+    rule_supply_temp_z_h14 14    75.0   11.0      25.0         0.15                  0.49
+     rule_supply_temp_z_h7  7    75.0    3.0      16.0         0.04                  0.42
+     rule_supply_temp_z_h3  3    75.0    5.0      11.0         0.07                  0.35
+  rule_output_per_load_h14 14    75.0    0.0       1.0         0.00                  0.16
+   rule_output_per_load_h7  7    75.0    0.0       0.0         0.00                  0.00
+   rule_output_per_load_h3  3    75.0    0.0       0.0         0.00                  0.00
+rule_output_per_load_z_h14 14    75.0   18.0      30.0         0.24                  0.88
+ rule_output_per_load_z_h7  7    75.0   10.0      17.0         0.13                  1.15
+ rule_output_per_load_z_h3  3    75.0    1.0       8.0         0.01                  1.09
+         rule_calendar_h14 14    75.0   32.0      60.0         0.43                  0.35
+          rule_calendar_h7  7    75.0   20.0      47.0         0.27                  0.57
+          rule_calendar_h3  3    75.0   19.0      34.0         0.25                  0.58
+    hybrid_rf_calendar_h14 14    75.0   34.0      71.0         0.45                  0.45
+           original_rf_h14 14    75.0   21.0      49.0         0.28                  1.23
+          original_xgb_h14 14    75.0   15.0      41.0         0.20                  1.47
+         original_lstm_h14 14    75.0   19.0      40.0         0.25                  0.96
+== .venv/Scripts/python experiments/evaluation/score_set.py --set rep2 --variant B --boot 0
+I0000 00:00:1797841786.139814   96260 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1797841787.801538   96260 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1797841788.568085   96260 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+                 candidate  h     rows  prevalence    ap   lift   auc
+                    lr_h14 14 364309.0       0.296 0.593  0.297 0.796
+                     lr_h7  7 372943.0       0.145 0.488  0.343 0.853
+                     lr_h3  3 378632.0       0.062 0.330  0.268 0.886
+                    rf_h14 14 364309.0       0.296 0.672  0.376 0.819
+                     rf_h7  7 372943.0       0.145 0.553  0.408 0.869
+                     rf_h3  3 378632.0       0.062 0.378  0.316 0.893
+                   xgb_h14 14 364309.0       0.296 0.651  0.355 0.817
+                    xgb_h7  7 372943.0       0.145 0.511  0.365 0.865
+                    xgb_h3  3 378632.0       0.062 0.337  0.276 0.893
+                  lstm_h14 14 355648.0       0.298 0.580  0.282 0.745
+                   lstm_h7  7 364016.0       0.146 0.472  0.325 0.840
+                   lstm_h3  3 369623.0       0.062 0.307  0.244 0.874
+        rule_vibration_h14 14 363933.0       0.296 0.471  0.175 0.650
+         rule_vibration_h7  7 372567.0       0.145 0.334  0.189 0.694
+         rule_vibration_h3  3 378256.0       0.062 0.207  0.145 0.721
+      rule_vibration_z_h14 14 363933.0       0.296 0.476  0.180 0.658
+       rule_vibration_z_h7  7 372567.0       0.145 0.339  0.193 0.707
+       rule_vibration_z_h3  3 378256.0       0.062 0.206  0.144 0.738
+              rule_COP_h14 14 363933.0       0.296 0.364  0.068 0.582
+               rule_COP_h7  7 372567.0       0.145 0.210  0.065 0.609
+               rule_COP_h3  3 378256.0       0.062 0.100  0.039 0.624
+            rule_COP_z_h14 14 363933.0       0.296 0.397  0.101 0.612
+             rule_COP_z_h7  7 372567.0       0.145 0.258  0.113 0.664
+             rule_COP_z_h3  3 378256.0       0.062 0.139  0.077 0.683
+      rule_supply_temp_h14 14 363933.0       0.296 0.416  0.120 0.620
+       rule_supply_temp_h7  7 372567.0       0.145 0.294  0.148 0.673
+       rule_supply_temp_h3  3 378256.0       0.062 0.168  0.106 0.698
+    rule_supply_temp_z_h14 14 363933.0       0.296 0.391  0.095 0.584
+     rule_supply_temp_z_h7  7 372567.0       0.145 0.252  0.107 0.628
+     rule_supply_temp_z_h3  3 378256.0       0.062 0.134  0.072 0.647
+  rule_output_per_load_h14 14 363933.0       0.296 0.288 -0.009 0.500
+   rule_output_per_load_h7  7 372567.0       0.145 0.140 -0.005 0.499
+   rule_output_per_load_h3  3 378256.0       0.062 0.060 -0.002 0.494
+rule_output_per_load_z_h14 14 363933.0       0.296 0.294 -0.002 0.502
+ rule_output_per_load_z_h7  7 372567.0       0.145 0.136 -0.009 0.480
+ rule_output_per_load_z_h3  3 378256.0       0.062 0.056 -0.006 0.464
+         rule_calendar_h14 14 364309.0       0.296 0.745  0.449 0.869
+          rule_calendar_h7  7 372943.0       0.145 0.543  0.397 0.860
+          rule_calendar_h3  3 378632.0       0.062 0.326  0.264 0.853
+    hybrid_rf_calendar_h14 14 364309.0       0.296 0.834  0.538 0.916
+           original_rf_h14 14 358579.0       0.298 0.469  0.172 0.660
+          original_xgb_h14 14 358579.0       0.298 0.398  0.101 0.594
+         original_lstm_h14 14 358579.0       0.298 0.381  0.083 0.563
+                 candidate  h  events  early  detected  early_share  fa_per_chiller_month
+                    lr_h14 14    82.0   23.0      61.0         0.28                  0.38
+                     lr_h7  7    82.0    9.0      36.0         0.11                  0.17
+                     lr_h3  3    82.0   10.0      26.0         0.12                  0.29
+                    rf_h14 14    82.0   31.0      69.0         0.38                  0.43
+                     rf_h7  7    82.0   23.0      50.0         0.28                  0.30
+                     rf_h3  3    82.0   14.0      31.0         0.17                  0.29
+                   xgb_h14 14    82.0   30.0      70.0         0.37                  0.50
+                    xgb_h7  7    82.0   21.0      46.0         0.26                  0.36
+                    xgb_h3  3    82.0   24.0      51.0         0.29                  0.99
+                  lstm_h14 14    82.0   22.0      62.0         0.27                  0.40
+                   lstm_h7  7    82.0   16.0      36.0         0.20                  0.31
+                   lstm_h3  3    82.0   15.0      26.0         0.18                  0.30
+        rule_vibration_h14 14    82.0   15.0      38.0         0.18                  0.30
+         rule_vibration_h7  7    82.0   12.0      33.0         0.15                  0.46
+         rule_vibration_h3  3    82.0   10.0      25.0         0.12                  0.51
+      rule_vibration_z_h14 14    82.0   17.0      49.0         0.21                  0.56
+       rule_vibration_z_h7  7    82.0   10.0      31.0         0.12                  0.34
+       rule_vibration_z_h3  3    82.0   11.0      21.0         0.13                  0.43
+              rule_COP_h14 14    82.0    8.0      20.0         0.10                  0.34
+               rule_COP_h7  7    82.0    6.0      15.0         0.07                  0.34
+               rule_COP_h3  3    82.0    2.0       5.0         0.02                  0.27
+            rule_COP_z_h14 14    82.0   16.0      37.0         0.20                  0.55
+             rule_COP_z_h7  7    82.0    5.0      25.0         0.06                  0.43
+             rule_COP_z_h3  3    82.0    8.0      11.0         0.10                  0.39
+      rule_supply_temp_h14 14    82.0   15.0      46.0         0.18                  0.54
+       rule_supply_temp_h7  7    82.0   13.0      28.0         0.16                  0.52
+       rule_supply_temp_h3  3    82.0    8.0      17.0         0.10                  0.46
+    rule_supply_temp_z_h14 14    82.0   13.0      32.0         0.16                  0.46
+     rule_supply_temp_z_h7  7    82.0    5.0      16.0         0.06                  0.29
+     rule_supply_temp_z_h3  3    82.0    2.0       7.0         0.02                  0.25
+  rule_output_per_load_h14 14    82.0    9.0      19.0         0.11                  0.39
+   rule_output_per_load_h7  7    82.0   12.0      19.0         0.15                  0.96
+   rule_output_per_load_h3  3    82.0    0.0       0.0         0.00                  0.03
+rule_output_per_load_z_h14 14    82.0   19.0      24.0         0.23                  0.82
+ rule_output_per_load_z_h7  7    82.0    2.0       5.0         0.02                  0.74
+ rule_output_per_load_z_h3  3    82.0    2.0       4.0         0.02                  0.67
+         rule_calendar_h14 14    82.0   33.0      60.0         0.40                  0.28
+          rule_calendar_h7  7    82.0   18.0      45.0         0.22                  0.46
+          rule_calendar_h3  3    82.0   14.0      27.0         0.17                  0.49
+    hybrid_rf_calendar_h14 14    82.0   33.0      78.0         0.40                  0.43
+           original_rf_h14 14    82.0   30.0      51.0         0.37                  1.13
+          original_xgb_h14 14    82.0   27.0      48.0         0.33                  1.44
+         original_lstm_h14 14    82.0   20.0      45.0         0.24                  0.76
+== .venv/Scripts/python experiments/evaluation/score_set.py --set rep3 --variant B --boot 0
+I0000 00:00:1797841917.271666   95688 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1797841919.074763   95688 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1797841919.898298   95688 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+                 candidate  h     rows  prevalence    ap   lift   auc
+                    lr_h14 14 364613.0       0.292 0.557  0.265 0.758
+                     lr_h7  7 373256.0       0.144 0.459  0.315 0.829
+                     lr_h3  3 379015.0       0.061 0.338  0.277 0.875
+                    rf_h14 14 364613.0       0.292 0.645  0.353 0.789
+                     rf_h7  7 373256.0       0.144 0.537  0.393 0.844
+                     rf_h3  3 379015.0       0.061 0.376  0.315 0.885
+                   xgb_h14 14 364613.0       0.292 0.616  0.323 0.781
+                    xgb_h7  7 373256.0       0.144 0.499  0.355 0.836
+                    xgb_h3  3 379015.0       0.061 0.333  0.273 0.880
+                  lstm_h14 14 356458.0       0.292 0.494  0.202 0.667
+                   lstm_h7  7 364507.0       0.145 0.444  0.299 0.770
+                   lstm_h3  3 370218.0       0.061 0.330  0.269 0.849
+        rule_vibration_h14 14 364237.0       0.292 0.454  0.162 0.616
+         rule_vibration_h7  7 372880.0       0.144 0.333  0.189 0.649
+         rule_vibration_h3  3 378639.0       0.061 0.215  0.154 0.671
+      rule_vibration_z_h14 14 364237.0       0.292 0.468  0.176 0.633
+       rule_vibration_z_h7  7 372880.0       0.144 0.327  0.183 0.663
+       rule_vibration_z_h3  3 378639.0       0.061 0.205  0.144 0.685
+              rule_COP_h14 14 364237.0       0.292 0.339  0.046 0.561
+               rule_COP_h7  7 372880.0       0.144 0.197  0.053 0.592
+               rule_COP_h3  3 378639.0       0.061 0.105  0.044 0.619
+            rule_COP_z_h14 14 364237.0       0.292 0.375  0.083 0.613
+             rule_COP_z_h7  7 372880.0       0.144 0.255  0.111 0.675
+             rule_COP_z_h3  3 378639.0       0.061 0.143  0.082 0.722
+      rule_supply_temp_h14 14 364237.0       0.292 0.410  0.118 0.621
+       rule_supply_temp_h7  7 372880.0       0.144 0.283  0.139 0.662
+       rule_supply_temp_h3  3 378639.0       0.061 0.180  0.119 0.704
+    rule_supply_temp_z_h14 14 364237.0       0.292 0.375  0.083 0.602
+     rule_supply_temp_z_h7  7 372880.0       0.144 0.233  0.089 0.636
+     rule_supply_temp_z_h3  3 378639.0       0.061 0.126  0.065 0.671
+  rule_output_per_load_h14 14 364237.0       0.292 0.285 -0.008 0.474
+   rule_output_per_load_h7  7 372880.0       0.144 0.139 -0.005 0.473
+   rule_output_per_load_h3  3 378639.0       0.061 0.059 -0.002 0.477
+rule_output_per_load_z_h14 14 364237.0       0.292 0.293  0.001 0.507
+ rule_output_per_load_z_h7  7 372880.0       0.144 0.141 -0.004 0.492
+ rule_output_per_load_z_h3  3 378639.0       0.061 0.062  0.001 0.499
+         rule_calendar_h14 14 364613.0       0.292 0.778  0.486 0.891
+          rule_calendar_h7  7 373256.0       0.144 0.569  0.425 0.879
+          rule_calendar_h3  3 379015.0       0.061 0.341  0.280 0.871
+    hybrid_rf_calendar_h14 14 364613.0       0.292 0.865  0.573 0.929
+           original_rf_h14 14 359091.0       0.292 0.424  0.131 0.650
+          original_xgb_h14 14 359091.0       0.292 0.339  0.046 0.542
+         original_lstm_h14 14 359091.0       0.292 0.345  0.053 0.573
+                 candidate  h  events  early  detected  early_share  fa_per_chiller_month
+                    lr_h14 14    80.0   17.0      58.0         0.21                  0.50
+                     lr_h7  7    80.0   13.0      32.0         0.16                  0.27
+                     lr_h3  3    80.0    9.0      30.0         0.11                  0.38
+                    rf_h14 14    80.0   27.0      57.0         0.34                  0.38
+                     rf_h7  7    80.0   18.0      40.0         0.22                  0.35
+                     rf_h3  3    80.0    8.0      26.0         0.10                  0.28
+                   xgb_h14 14    80.0   18.0      59.0         0.22                  0.47
+                    xgb_h7  7    80.0   13.0      42.0         0.16                  0.39
+                    xgb_h3  3    80.0   20.0      50.0         0.25                  1.03
+                  lstm_h14 14    80.0   23.0      54.0         0.29                  0.59
+                   lstm_h7  7    80.0   16.0      40.0         0.20                  0.34
+                   lstm_h3  3    80.0   13.0      33.0         0.16                  0.45
+        rule_vibration_h14 14    80.0   19.0      39.0         0.24                  0.33
+         rule_vibration_h7  7    80.0   13.0      34.0         0.16                  0.54
+         rule_vibration_h3  3    80.0    8.0      24.0         0.10                  0.48
+      rule_vibration_z_h14 14    80.0   16.0      41.0         0.20                  0.53
+       rule_vibration_z_h7  7    80.0   10.0      27.0         0.12                  0.26
+       rule_vibration_z_h3  3    80.0   11.0      14.0         0.14                  0.20
+              rule_COP_h14 14    80.0   14.0      22.0         0.18                  0.33
+               rule_COP_h7  7    80.0    5.0      15.0         0.06                  0.33
+               rule_COP_h3  3    80.0    0.0       4.0         0.00                  0.21
+            rule_COP_z_h14 14    80.0   16.0      35.0         0.20                  0.48
+             rule_COP_z_h7  7    80.0    4.0      14.0         0.05                  0.23
+             rule_COP_z_h3  3    80.0    2.0       9.0         0.02                  0.22
+      rule_supply_temp_h14 14    80.0   19.0      44.0         0.24                  0.60
+       rule_supply_temp_h7  7    80.0   10.0      31.0         0.12                  0.59
+       rule_supply_temp_h3  3    80.0    9.0      20.0         0.11                  0.57
+    rule_supply_temp_z_h14 14    80.0    6.0      21.0         0.08                  0.38
+     rule_supply_temp_z_h7  7    80.0    4.0      11.0         0.05                  0.17
+     rule_supply_temp_z_h3  3    80.0    0.0       3.0         0.00                  0.14
+  rule_output_per_load_h14 14    80.0    5.0      10.0         0.06                  0.21
+   rule_output_per_load_h7  7    80.0    8.0      10.0         0.10                  0.46
+   rule_output_per_load_h3  3    80.0    6.0      10.0         0.08                  1.20
+rule_output_per_load_z_h14 14    80.0   10.0      19.0         0.12                  0.58
+ rule_output_per_load_z_h7  7    80.0    2.0       8.0         0.02                  0.47
+ rule_output_per_load_z_h3  3    80.0    6.0       7.0         0.08                  0.42
+         rule_calendar_h14 14    80.0   23.0      64.0         0.29                  0.32
+          rule_calendar_h7  7    80.0   20.0      44.0         0.25                  0.46
+          rule_calendar_h3  3    80.0   14.0      29.0         0.18                  0.44
+    hybrid_rf_calendar_h14 14    80.0   34.0      78.0         0.42                  0.41
+           original_rf_h14 14    80.0    4.0      12.0         0.05                  0.23
+          original_xgb_h14 14    80.0    5.0       9.0         0.06                  0.24
+         original_lstm_h14 14    80.0    2.0       8.0         0.02                  0.06
+ALL DONE B

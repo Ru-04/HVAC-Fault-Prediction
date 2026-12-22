@@ -1,0 +1,15 @@
+{
+ "A": {
+  "window_rows_compared": 12,
+  "largest_window_difference": 0.0,
+  "alert_rows_compared": 8,
+  "largest_alert_difference": 0.0
+ },
+ "B": {
+  "window_rows_compared": 12,
+  "largest_window_difference": 0.0,
+  "alert_rows_compared": 8,
+  "largest_alert_difference": 0.0
+ },
+ "identical_to_1e-9": true
+}

@@ -1,0 +1,96 @@
+{
+ "A": {
+  "featureset": "F3_historical",
+  "lstm_featureset": "F3_historical",
+  "s1_rule": "highest mean lift; smallest set within 0.01",
+  "s1_best_score": 0.3455559945328739,
+  "best": {
+   "lr": {
+    "C": 0.01,
+    "cw": false
+   },
+   "rf": {
+    "cw": false,
+    "depth": 10,
+    "leaf": 200,
+    "trees": 200
+   },
+   "xgb": {
+    "cw": true,
+    "depth": 2,
+    "lr": 0.1,
+    "mcw": 5,
+    "trees": 600
+   },
+   "lstm": {
+    "cw": true,
+    "dropout": 0.0,
+    "epochs": 12,
+    "lr": 0.003,
+    "units": 16,
+    "window_h": 24
+   }
+  },
+  "final_fit": [
+   "lr:14",
+   "rf:14",
+   "xgb:14",
+   "lstm:14",
+   "lr:7",
+   "rf:7",
+   "xgb:7",
+   "lstm:7",
+   "lr:3",
+   "rf:3",
+   "xgb:3",
+   "lstm:3"
+  ]
+ },
+ "B": {
+  "featureset": "F3_historical",
+  "lstm_featureset": "F3_historical",
+  "s1_rule": "highest mean lift; smallest set within 0.01",
+  "s1_best_score": 0.345558196342512,
+  "best": {
+   "lr": {
+    "C": 0.01,
+    "cw": false
+   },
+   "rf": {
+    "cw": false,
+    "depth": 10,
+    "leaf": 200,
+    "trees": 200
+   },
+   "xgb": {
+    "cw": true,
+    "depth": 3,
+    "lr": 0.03,
+    "mcw": 5,
+    "trees": 600
+   },
+   "lstm": {
+    "cw": true,
+    "dropout": 0.0,
+    "epochs": 12,
+    "lr": 0.003,
+    "units": 16,
+    "window_h": 24
+   }
+  },
+  "final_fit": [
+   "lr:14",
+   "rf:14",
+   "xgb:14",
+   "lstm:14",
+   "lr:7",
+   "rf:7",
+   "xgb:7",
+   "lstm:7",
+   "lr:3",
+   "rf:3",
+   "xgb:3",
+   "lstm:3"
+  ]
+ }
+}

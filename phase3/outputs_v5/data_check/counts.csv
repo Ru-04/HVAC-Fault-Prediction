@@ -1,0 +1,5 @@
+set,chillers,events,n_mechanical,n_heat_transfer,n_cooling
+development,24,244,82,80,82
+holdout_irregular,8,63,22,21,20
+holdout_regular,12,122,41,39,42
+validation,12,123,41,40,42

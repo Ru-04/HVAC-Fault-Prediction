@@ -1,0 +1,17 @@
+system,split,alert_expiry_days,threshold_source,set,chiller,faults,detected,early,false,duplicate,rows,alert_rows,alerts,scored_rows,variant
+final (RF + degradation features),sealed final test (untouched),7,frozen rule,final_test,FIN01,10.0,9.0,4.0,4.0,4.0,49536.0,9919.0,19.0,45216.0,A
+final (RF + degradation features),sealed final test (untouched),7,frozen rule,final_test,FIN02,10.0,10.0,7.0,13.0,7.0,49536.0,16877.0,33.0,45960.0,A
+final (RF + degradation features),sealed final test (untouched),7,frozen rule,final_test,FIN03,10.0,10.0,7.0,7.0,7.0,49536.0,14633.0,27.0,45212.0,A
+final (RF + degradation features),sealed final test (untouched),7,frozen rule,final_test,FIN04,9.0,8.0,6.0,12.0,6.0,49536.0,15003.0,27.0,45120.0,A
+final (RF + degradation features),sealed final test (untouched),7,frozen rule,final_test,FIN05,10.0,10.0,4.0,7.0,4.0,49536.0,12939.0,26.0,45409.0,A
+final (RF + degradation features),sealed final test (untouched),7,frozen rule,final_test,FIN06,11.0,11.0,8.0,6.0,7.0,49536.0,14466.0,26.0,46337.0,A
+final (RF + degradation features),sealed final test (untouched),7,frozen rule,final_test,FIN07,10.0,10.0,8.0,9.0,8.0,49536.0,15452.0,29.0,46331.0,A
+final (RF + degradation features),sealed final test (untouched),7,frozen rule,final_test,FIN08,10.0,9.0,6.0,9.0,6.0,49536.0,14028.0,26.0,45604.0,A
+final (RF + degradation features),sealed final test (untouched),7,frozen rule,final_test_irregular,FIR01,8.0,7.0,2.0,7.0,2.0,49536.0,10938.0,21.0,45744.0,A
+final (RF + degradation features),sealed final test (untouched),7,frozen rule,final_test_irregular,FIR02,8.0,7.0,5.0,14.0,5.0,49536.0,13758.0,26.0,45424.0,A
+final (RF + degradation features),sealed final test (untouched),7,frozen rule,final_test_irregular,FIR03,4.0,3.0,3.0,7.0,3.0,49536.0,8033.0,16.0,45844.0,A
+final (RF + degradation features),sealed final test (untouched),7,frozen rule,final_test_irregular,FIR04,10.0,8.0,4.0,9.0,5.0,49536.0,12317.0,24.0,45822.0,A
+final (RF + degradation features),sealed final test (untouched),7,frozen rule,final_test_irregular,FIR05,9.0,8.0,4.0,11.0,4.0,49536.0,13388.0,26.0,47056.0,A
+final (RF + degradation features),sealed final test (untouched),7,frozen rule,final_test_irregular,FIR06,9.0,8.0,3.0,10.0,3.0,49536.0,12075.0,23.0,46740.0,A
+final (RF + degradation features),sealed final test (untouched),7,frozen rule,final_test_irregular,FIR07,10.0,9.0,4.0,7.0,4.0,49536.0,12540.0,24.0,46147.0,A
+final (RF + degradation features),sealed final test (untouched),7,frozen rule,final_test_irregular,FIR08,6.0,6.0,4.0,10.0,4.0,49536.0,11529.0,23.0,45824.0,A

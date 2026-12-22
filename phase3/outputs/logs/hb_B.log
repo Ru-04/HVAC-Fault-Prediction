@@ -1,0 +1,12 @@
+B plus_history_basic__rf fold 0 16s
+B degradation_history_basic__rf fold 0 18s
+B plus_history_basic__rf fold 1 37s
+B degradation_history_basic__rf fold 1 42s
+B plus_history_basic__rf fold 2 55s
+B degradation_history_basic__rf fold 2 64s
+B plus_history_basic__rf fold 3 76s
+B degradation_history_basic__rf fold 3 87s
+                         name    ap  early7_share  alert_precision  time_in_alert
+                  control__rf 0.665         0.303            0.568          0.187
+       plus_history_basic__rf 0.799         0.420            0.537          0.345
+degradation_history_basic__rf 0.794         0.479            0.557          0.349

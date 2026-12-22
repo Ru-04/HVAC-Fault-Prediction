@@ -1,0 +1,205 @@
+
+=== 23:09:17 p06_rerun_xgb.py
+A control__xgb fold 0 3s
+A plus_comm__xgb fold 0 3s
+A plus_recent__xgb fold 0 6s
+A raw_recent__xgb fold 0 3s
+A plus_comm_recent__xgb fold 0 6s
+A plus_degradation__xgb fold 0 5s
+A plus_recent_degradation__xgb fold 0 9s
+A plus_history__xgb fold 0 2s
+A plus_recent_degradation_history__xgb fold 0 4s
+A history_only__xgb fold 0 1s
+A control__xgb fold 1 5s
+A plus_comm__xgb fold 1 7s
+A plus_recent__xgb fold 1 19s
+A raw_recent__xgb fold 1 7s
+A plus_comm_recent__xgb fold 1 18s
+A plus_degradation__xgb fold 1 16s
+A plus_recent_degradation__xgb fold 1 19s
+A plus_history__xgb fold 1 4s
+A plus_recent_degradation_history__xgb fold 1 6s
+A history_only__xgb fold 1 1s
+A control__xgb fold 2 13s
+A plus_comm__xgb fold 2 23s
+A plus_recent__xgb fold 2 19s
+A raw_recent__xgb fold 2 14s
+A plus_comm_recent__xgb fold 2 37s
+A plus_degradation__xgb fold 2 14s
+A plus_recent_degradation__xgb fold 2 16s
+A plus_history__xgb fold 2 7s
+A plus_recent_degradation_history__xgb fold 2 18s
+A history_only__xgb fold 2 3s
+A control__xgb fold 3 24s
+A plus_comm__xgb fold 3 20s
+A plus_recent__xgb fold 3 21s
+A raw_recent__xgb fold 3 7s
+A plus_comm_recent__xgb fold 3 34s
+A plus_degradation__xgb fold 3 21s
+A plus_recent_degradation__xgb fold 3 30s
+A plus_history__xgb fold 3 11s
+A plus_recent_degradation_history__xgb fold 3 24s
+A history_only__xgb fold 3 3s
+model  max_score_difference
+   rf                   0.0
+  xgb                   0.0
+   lr                   0.0
+scored control__rf
+scored control__xgb
+scored control__lr
+scored plus_comm__rf
+scored plus_comm__xgb
+scored plus_comm__lr
+scored plus_recent__rf
+scored plus_recent__xgb
+scored plus_recent__lr
+scored raw_recent__rf
+scored raw_recent__xgb
+scored raw_recent__lr
+scored plus_comm_recent__rf
+scored plus_comm_recent__xgb
+scored plus_comm_recent__lr
+scored plus_degradation__rf
+scored plus_degradation__xgb
+scored plus_degradation__lr
+scored plus_recent_degradation__rf
+scored plus_recent_degradation__xgb
+scored plus_recent_degradation__lr
+scored plus_history__rf
+scored plus_history__xgb
+scored plus_history__lr
+scored plus_recent_degradation_history__rf
+scored plus_recent_degradation_history__xgb
+scored plus_recent_degradation_history__lr
+scored history_only__rf
+scored history_only__xgb
+scored history_only__lr
+B control__xgb fold 0 3s
+B plus_comm__xgb fold 0 5s
+B plus_recent__xgb fold 0 5s
+B raw_recent__xgb fold 0 1s
+B plus_comm_recent__xgb fold 0 7s
+B plus_degradation__xgb fold 0 9s
+B plus_recent_degradation__xgb fold 0 9s
+B plus_history__xgb fold 0 3s
+B plus_recent_degradation_history__xgb fold 0 8s
+B history_only__xgb fold 0 1s
+B control__xgb fold 1 8s
+B plus_comm__xgb fold 1 8s
+B plus_recent__xgb fold 1 10s
+B raw_recent__xgb fold 1 12s
+B plus_comm_recent__xgb fold 1 57s
+B plus_degradation__xgb fold 1 7s
+B plus_recent_degradation__xgb fold 1 17s
+B plus_history__xgb fold 1 6s
+B plus_recent_degradation_history__xgb fold 1 13s
+B history_only__xgb fold 1 2s
+B control__xgb fold 2 19s
+B plus_comm__xgb fold 2 10s
+B plus_recent__xgb fold 2 11s
+B raw_recent__xgb fold 2 14s
+B plus_comm_recent__xgb fold 2 13s
+B plus_degradation__xgb fold 2 18s
+B plus_recent_degradation__xgb fold 2 22s
+B plus_history__xgb fold 2 12s
+B plus_recent_degradation_history__xgb fold 2 29s
+B history_only__xgb fold 2 2s
+B control__xgb fold 3 19s
+B plus_comm__xgb fold 3 33s
+B plus_recent__xgb fold 3 21s
+B raw_recent__xgb fold 3 5s
+B plus_comm_recent__xgb fold 3 39s
+B plus_degradation__xgb fold 3 30s
+B plus_recent_degradation__xgb fold 3 37s
+B plus_history__xgb fold 3 15s
+B plus_recent_degradation_history__xgb fold 3 36s
+B history_only__xgb fold 3 2s
+model  max_score_difference
+   rf                   0.0
+  xgb                   0.0
+   lr                   0.0
+scored control__rf
+scored control__xgb
+scored control__lr
+scored plus_comm__rf
+scored plus_comm__xgb
+scored plus_comm__lr
+scored plus_recent__rf
+scored plus_recent__xgb
+scored plus_recent__lr
+scored raw_recent__rf
+scored raw_recent__xgb
+scored raw_recent__lr
+scored plus_comm_recent__rf
+scored plus_comm_recent__xgb
+scored plus_comm_recent__lr
+scored plus_degradation__rf
+scored plus_degradation__xgb
+scored plus_degradation__lr
+scored plus_recent_degradation__rf
+scored plus_recent_degradation__xgb
+scored plus_recent_degradation__lr
+scored plus_history__rf
+scored plus_history__xgb
+scored plus_history__lr
+scored plus_recent_degradation_history__rf
+scored plus_recent_degradation_history__xgb
+scored plus_recent_degradation_history__lr
+scored history_only__rf
+scored history_only__xgb
+scored history_only__lr
+experiment                        features model variant  ap_gain  folds_up  early7_change  detected_change  kept
+       P06                       plus_comm    rf       A   -0.013         0          0.000            0.059 False
+       P06                       plus_comm    rf       B   -0.009         0          0.126            0.143 False
+       P06                       plus_comm   xgb       A   -0.007         0          0.050           -0.008 False
+       P06                       plus_comm   xgb       B   -0.027         1          0.076            0.084 False
+       P06                       plus_comm    lr       A   -0.003         2         -0.042            0.017 False
+       P06                       plus_comm    lr       B   -0.004         2         -0.034            0.000 False
+       P06                     plus_recent    rf       A   -0.002         2         -0.025            0.042 False
+       P06                     plus_recent    rf       B   -0.001         2          0.143            0.143 False
+       P06                     plus_recent   xgb       A   -0.002         1         -0.017           -0.008 False
+       P06                     plus_recent   xgb       B   -0.022         1          0.084            0.151 False
+       P06                     plus_recent    lr       A    0.007         4         -0.017            0.000 False
+       P06                     plus_recent    lr       B    0.006         2         -0.151            0.000 False
+       P06                      raw_recent    rf       A   -0.066         0         -0.059            0.008 False
+       P06                      raw_recent    rf       B   -0.062         0          0.084            0.109 False
+       P06                      raw_recent   xgb       A   -0.064         0          0.025            0.042 False
+       P06                      raw_recent   xgb       B   -0.043         1         -0.034           -0.059 False
+       P06                      raw_recent    lr       A   -0.017         0         -0.118           -0.050 False
+       P06                      raw_recent    lr       B   -0.019         1         -0.109           -0.050 False
+       P06                plus_comm_recent    rf       A   -0.005         2         -0.025            0.076 False
+       P06                plus_comm_recent    rf       B   -0.006         1          0.084            0.134 False
+       P06                plus_comm_recent   xgb       A   -0.017         0          0.000            0.017 False
+       P06                plus_comm_recent   xgb       B   -0.025         2          0.151            0.160 False
+       P06                plus_comm_recent    lr       A   -0.011         1         -0.067           -0.042 False
+       P06                plus_comm_recent    lr       B   -0.006         2         -0.126           -0.042 False
+       P07                plus_degradation    rf       A    0.027         3          0.050            0.151  True
+       P07                plus_degradation    rf       B    0.024         3          0.084            0.168  True
+       P07                plus_degradation   xgb       A    0.001         3          0.017            0.059 False
+       P07                plus_degradation   xgb       B    0.028         3          0.143            0.210 False
+       P07                plus_degradation    lr       A    0.025         3          0.008            0.059 False
+       P07                plus_degradation    lr       B    0.014         2         -0.126            0.034 False
+       P07         plus_recent_degradation    rf       A    0.021         3         -0.034            0.126 False
+       P07         plus_recent_degradation    rf       B    0.022         2          0.067            0.227 False
+       P07         plus_recent_degradation   xgb       A    0.002         3          0.143            0.092 False
+       P07         plus_recent_degradation   xgb       B    0.030         3          0.126            0.227 False
+       P07         plus_recent_degradation    lr       A    0.032         2         -0.025            0.042 False
+       P07         plus_recent_degradation    lr       B    0.026         2         -0.042            0.092 False
+     P07-H                    plus_history    rf       A    0.138         4          0.008            0.118  True
+     P07-H                    plus_history    rf       B    0.146         4          0.168            0.202  True
+     P07-H                    plus_history   xgb       A    0.152         4          0.126            0.235  True
+     P07-H                    plus_history   xgb       B    0.170         4          0.193            0.261  True
+     P07-H                    plus_history    lr       A    0.185         4         -0.034           -0.025 False
+     P07-H                    plus_history    lr       B    0.182         4         -0.092            0.000 False
+     P07-H plus_recent_degradation_history    rf       A    0.133         4          0.059            0.143  True
+     P07-H plus_recent_degradation_history    rf       B    0.142         4          0.143            0.218  True
+     P07-H plus_recent_degradation_history   xgb       A    0.146         4          0.143            0.235  True
+     P07-H plus_recent_degradation_history   xgb       B    0.173         4          0.193            0.261  True
+     P07-H plus_recent_degradation_history    lr       A    0.171         4          0.067            0.076  True
+     P07-H plus_recent_degradation_history    lr       B    0.171         4          0.092            0.109  True
+     P07-H                    history_only    rf       A    0.082         4         -0.042            0.059  True
+     P07-H                    history_only    rf       B    0.084         4          0.076            0.143  True
+     P07-H                    history_only   xgb       A    0.100         4          0.059            0.092  True
+     P07-H                    history_only   xgb       B    0.086         3          0.143            0.143  True
+     P07-H                    history_only    lr       A    0.153         4          0.034           -0.050  True
+     P07-H                    history_only    lr       B    0.151         4         -0.017           -0.034  True

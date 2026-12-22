@@ -1,0 +1,73 @@
+system,split,alert_expiry_days,threshold_source,set,chiller,faults,detected,early,false,duplicate,rows,alert_rows,alerts,scored_rows,variant
+"control (original RF, 53 features)",validation fleet (threshold fitted here),7,validation,validation,V5V01,10.0,10.0,4.0,5.0,4.0,49536.0,9846.0,20.0,45758.0,A
+"control (original RF, 53 features)",validation fleet (threshold fitted here),7,validation,validation,V5V02,10.0,7.0,6.0,5.0,6.0,49536.0,8428.0,19.0,45753.0,A
+"control (original RF, 53 features)",validation fleet (threshold fitted here),7,validation,validation,V5V03,10.0,9.0,6.0,4.0,6.0,49536.0,10891.0,21.0,45304.0,A
+"control (original RF, 53 features)",validation fleet (threshold fitted here),7,validation,validation,V5V04,10.0,9.0,6.0,6.0,6.0,49536.0,10983.0,23.0,45128.0,A
+"control (original RF, 53 features)",validation fleet (threshold fitted here),7,validation,validation,V5V05,10.0,10.0,9.0,18.0,9.0,49536.0,18135.0,37.0,45516.0,A
+"control (original RF, 53 features)",validation fleet (threshold fitted here),7,validation,validation,V5V06,9.0,9.0,4.0,5.0,5.0,49536.0,7045.0,19.0,45622.0,A
+"control (original RF, 53 features)",validation fleet (threshold fitted here),7,validation,validation,V5V07,9.0,8.0,6.0,13.0,6.0,49536.0,12945.0,27.0,45407.0,A
+"control (original RF, 53 features)",validation fleet (threshold fitted here),7,validation,validation,V5V08,10.0,7.0,3.0,5.0,3.0,49536.0,8035.0,18.0,46006.0,A
+"control (original RF, 53 features)",validation fleet (threshold fitted here),7,validation,validation,V5V09,9.0,7.0,2.0,4.0,3.0,49536.0,6802.0,16.0,46065.0,A
+"control (original RF, 53 features)",validation fleet (threshold fitted here),7,validation,validation,V5V10,11.0,11.0,6.0,9.0,6.0,49536.0,11219.0,27.0,44780.0,A
+"control (original RF, 53 features)",validation fleet (threshold fitted here),7,validation,validation,V5V11,11.0,11.0,6.0,6.0,7.0,49536.0,11150.0,26.0,46035.0,A
+"control (original RF, 53 features)",validation fleet (threshold fitted here),7,validation,validation,V5V12,11.0,10.0,5.0,7.0,5.0,49536.0,11097.0,23.0,45682.0,A
+"control (original RF, 53 features)",validation fleet (threshold fitted here),14,validation,validation,V5V01,10.0,10.0,5.0,5.0,2.0,49536.0,11000.0,17.0,45758.0,A
+"control (original RF, 53 features)",validation fleet (threshold fitted here),14,validation,validation,V5V02,10.0,7.0,6.0,5.0,2.0,49536.0,8878.0,16.0,45753.0,A
+"control (original RF, 53 features)",validation fleet (threshold fitted here),14,validation,validation,V5V03,10.0,9.0,3.0,6.0,2.0,49536.0,11827.0,18.0,45304.0,A
+"control (original RF, 53 features)",validation fleet (threshold fitted here),14,validation,validation,V5V04,10.0,9.0,6.0,7.0,1.0,49536.0,12100.0,18.0,45128.0,A
+"control (original RF, 53 features)",validation fleet (threshold fitted here),14,validation,validation,V5V05,10.0,10.0,6.0,17.0,1.0,49536.0,18614.0,28.0,45516.0,A
+"control (original RF, 53 features)",validation fleet (threshold fitted here),14,validation,validation,V5V06,9.0,9.0,3.0,5.0,3.0,49536.0,7345.0,17.0,45622.0,A
+"control (original RF, 53 features)",validation fleet (threshold fitted here),14,validation,validation,V5V07,9.0,8.0,5.0,12.0,2.0,49536.0,13587.0,22.0,45407.0,A
+"control (original RF, 53 features)",validation fleet (threshold fitted here),14,validation,validation,V5V08,10.0,7.0,4.0,5.0,2.0,49536.0,8666.0,17.0,46006.0,A
+"control (original RF, 53 features)",validation fleet (threshold fitted here),14,validation,validation,V5V09,9.0,7.0,3.0,4.0,2.0,49536.0,7081.0,14.0,46065.0,A
+"control (original RF, 53 features)",validation fleet (threshold fitted here),14,validation,validation,V5V10,11.0,11.0,5.0,11.0,3.0,49536.0,13192.0,27.0,44780.0,A
+"control (original RF, 53 features)",validation fleet (threshold fitted here),14,validation,validation,V5V11,11.0,11.0,6.0,6.0,4.0,49536.0,11426.0,22.0,46035.0,A
+"control (original RF, 53 features)",validation fleet (threshold fitted here),14,validation,validation,V5V12,11.0,10.0,4.0,9.0,1.0,49536.0,12446.0,21.0,45682.0,A
+final design (RF + 39 degradation features),validation fleet (threshold fitted here),7,validation,validation,V5V01,10.0,10.0,7.0,6.0,7.0,49536.0,12879.0,23.0,45758.0,A
+final design (RF + 39 degradation features),validation fleet (threshold fitted here),7,validation,validation,V5V02,10.0,10.0,7.0,6.0,9.0,49536.0,13028.0,26.0,45753.0,A
+final design (RF + 39 degradation features),validation fleet (threshold fitted here),7,validation,validation,V5V03,10.0,10.0,8.0,4.0,9.0,49536.0,12466.0,23.0,45304.0,A
+final design (RF + 39 degradation features),validation fleet (threshold fitted here),7,validation,validation,V5V04,10.0,10.0,6.0,7.0,7.0,49536.0,12400.0,25.0,45128.0,A
+final design (RF + 39 degradation features),validation fleet (threshold fitted here),7,validation,validation,V5V05,10.0,10.0,7.0,14.0,7.0,49536.0,17443.0,35.0,45516.0,A
+final design (RF + 39 degradation features),validation fleet (threshold fitted here),7,validation,validation,V5V06,9.0,9.0,5.0,5.0,8.0,49536.0,10421.0,24.0,45622.0,A
+final design (RF + 39 degradation features),validation fleet (threshold fitted here),7,validation,validation,V5V07,9.0,9.0,9.0,11.0,8.0,49536.0,14474.0,29.0,45407.0,A
+final design (RF + 39 degradation features),validation fleet (threshold fitted here),7,validation,validation,V5V08,10.0,8.0,5.0,7.0,4.0,49536.0,9501.0,20.0,46006.0,A
+final design (RF + 39 degradation features),validation fleet (threshold fitted here),7,validation,validation,V5V09,9.0,8.0,6.0,7.0,7.0,49536.0,9543.0,24.0,46065.0,A
+final design (RF + 39 degradation features),validation fleet (threshold fitted here),7,validation,validation,V5V10,11.0,11.0,5.0,11.0,6.0,49536.0,13482.0,31.0,44780.0,A
+final design (RF + 39 degradation features),validation fleet (threshold fitted here),7,validation,validation,V5V11,11.0,11.0,7.0,4.0,8.0,49536.0,11640.0,26.0,46035.0,A
+final design (RF + 39 degradation features),validation fleet (threshold fitted here),7,validation,validation,V5V12,11.0,9.0,6.0,9.0,7.0,49536.0,12133.0,27.0,45682.0,A
+final design (RF + 39 degradation features),validation fleet (threshold fitted here),14,validation,validation,V5V01,10.0,10.0,7.0,5.0,0.0,49536.0,13862.0,15.0,45758.0,A
+final design (RF + 39 degradation features),validation fleet (threshold fitted here),14,validation,validation,V5V02,10.0,10.0,4.0,7.0,1.0,49536.0,13854.0,20.0,45753.0,A
+final design (RF + 39 degradation features),validation fleet (threshold fitted here),14,validation,validation,V5V03,10.0,10.0,5.0,3.0,2.0,49536.0,13015.0,16.0,45304.0,A
+final design (RF + 39 degradation features),validation fleet (threshold fitted here),14,validation,validation,V5V04,10.0,10.0,5.0,9.0,1.0,49536.0,13473.0,21.0,45128.0,A
+final design (RF + 39 degradation features),validation fleet (threshold fitted here),14,validation,validation,V5V05,10.0,10.0,5.0,11.0,2.0,49536.0,18601.0,24.0,45516.0,A
+final design (RF + 39 degradation features),validation fleet (threshold fitted here),14,validation,validation,V5V06,9.0,8.0,6.0,5.0,3.0,49536.0,11363.0,18.0,45622.0,A
+final design (RF + 39 degradation features),validation fleet (threshold fitted here),14,validation,validation,V5V07,9.0,9.0,7.0,10.0,0.0,49536.0,15175.0,20.0,45407.0,A
+final design (RF + 39 degradation features),validation fleet (threshold fitted here),14,validation,validation,V5V08,10.0,10.0,3.0,7.0,1.0,49536.0,10539.0,18.0,46006.0,A
+final design (RF + 39 degradation features),validation fleet (threshold fitted here),14,validation,validation,V5V09,9.0,8.0,5.0,7.0,2.0,49536.0,10677.0,19.0,46065.0,A
+final design (RF + 39 degradation features),validation fleet (threshold fitted here),14,validation,validation,V5V10,11.0,11.0,5.0,11.0,4.0,49536.0,14868.0,26.0,44780.0,A
+final design (RF + 39 degradation features),validation fleet (threshold fitted here),14,validation,validation,V5V11,11.0,11.0,7.0,5.0,2.0,49536.0,12921.0,22.0,46035.0,A
+final design (RF + 39 degradation features),validation fleet (threshold fitted here),14,validation,validation,V5V12,11.0,9.0,5.0,8.0,1.0,49536.0,12974.0,20.0,45682.0,A
+V5 candidate (RF + 39 + 6 v_ features),validation fleet (threshold fitted here),7,validation,validation,V5V01,10.0,10.0,6.0,5.0,6.0,49536.0,12874.0,22.0,45758.0,A
+V5 candidate (RF + 39 + 6 v_ features),validation fleet (threshold fitted here),7,validation,validation,V5V02,10.0,10.0,7.0,6.0,7.0,49536.0,12824.0,25.0,45753.0,A
+V5 candidate (RF + 39 + 6 v_ features),validation fleet (threshold fitted here),7,validation,validation,V5V03,10.0,10.0,7.0,6.0,8.0,49536.0,12589.0,25.0,45304.0,A
+V5 candidate (RF + 39 + 6 v_ features),validation fleet (threshold fitted here),7,validation,validation,V5V04,10.0,10.0,6.0,9.0,7.0,49536.0,12556.0,28.0,45128.0,A
+V5 candidate (RF + 39 + 6 v_ features),validation fleet (threshold fitted here),7,validation,validation,V5V05,10.0,10.0,7.0,13.0,8.0,49536.0,17540.0,34.0,45516.0,A
+V5 candidate (RF + 39 + 6 v_ features),validation fleet (threshold fitted here),7,validation,validation,V5V06,9.0,9.0,5.0,4.0,7.0,49536.0,10189.0,23.0,45622.0,A
+V5 candidate (RF + 39 + 6 v_ features),validation fleet (threshold fitted here),7,validation,validation,V5V07,9.0,8.0,8.0,11.0,8.0,49536.0,13994.0,29.0,45407.0,A
+V5 candidate (RF + 39 + 6 v_ features),validation fleet (threshold fitted here),7,validation,validation,V5V08,10.0,9.0,4.0,9.0,4.0,49536.0,9481.0,23.0,46006.0,A
+V5 candidate (RF + 39 + 6 v_ features),validation fleet (threshold fitted here),7,validation,validation,V5V09,9.0,8.0,6.0,5.0,8.0,49536.0,9090.0,22.0,46065.0,A
+V5 candidate (RF + 39 + 6 v_ features),validation fleet (threshold fitted here),7,validation,validation,V5V10,11.0,11.0,6.0,9.0,7.0,49536.0,13300.0,30.0,44780.0,A
+V5 candidate (RF + 39 + 6 v_ features),validation fleet (threshold fitted here),7,validation,validation,V5V11,11.0,11.0,6.0,7.0,7.0,49536.0,11996.0,26.0,46035.0,A
+V5 candidate (RF + 39 + 6 v_ features),validation fleet (threshold fitted here),7,validation,validation,V5V12,11.0,9.0,6.0,7.0,8.0,49536.0,12253.0,26.0,45682.0,A
+V5 candidate (RF + 39 + 6 v_ features),validation fleet (threshold fitted here),14,validation,validation,V5V01,10.0,10.0,6.0,4.0,1.0,49536.0,13343.0,16.0,45758.0,A
+V5 candidate (RF + 39 + 6 v_ features),validation fleet (threshold fitted here),14,validation,validation,V5V02,10.0,10.0,6.0,6.0,2.0,49536.0,13156.0,20.0,45753.0,A
+V5 candidate (RF + 39 + 6 v_ features),validation fleet (threshold fitted here),14,validation,validation,V5V03,10.0,10.0,4.0,6.0,2.0,49536.0,12944.0,19.0,45304.0,A
+V5 candidate (RF + 39 + 6 v_ features),validation fleet (threshold fitted here),14,validation,validation,V5V04,10.0,10.0,5.0,9.0,2.0,49536.0,12834.0,23.0,45128.0,A
+V5 candidate (RF + 39 + 6 v_ features),validation fleet (threshold fitted here),14,validation,validation,V5V05,10.0,10.0,5.0,11.0,0.0,49536.0,17843.0,22.0,45516.0,A
+V5 candidate (RF + 39 + 6 v_ features),validation fleet (threshold fitted here),14,validation,validation,V5V06,9.0,9.0,5.0,5.0,3.0,49536.0,10499.0,18.0,45622.0,A
+V5 candidate (RF + 39 + 6 v_ features),validation fleet (threshold fitted here),14,validation,validation,V5V07,9.0,8.0,7.0,11.0,1.0,49536.0,14424.0,22.0,45407.0,A
+V5 candidate (RF + 39 + 6 v_ features),validation fleet (threshold fitted here),14,validation,validation,V5V08,10.0,9.0,4.0,10.0,1.0,49536.0,9814.0,20.0,46006.0,A
+V5 candidate (RF + 39 + 6 v_ features),validation fleet (threshold fitted here),14,validation,validation,V5V09,9.0,8.0,5.0,6.0,3.0,49536.0,9463.0,18.0,46065.0,A
+V5 candidate (RF + 39 + 6 v_ features),validation fleet (threshold fitted here),14,validation,validation,V5V10,11.0,11.0,6.0,9.0,3.0,49536.0,13667.0,23.0,44780.0,A
+V5 candidate (RF + 39 + 6 v_ features),validation fleet (threshold fitted here),14,validation,validation,V5V11,11.0,11.0,6.0,6.0,2.0,49536.0,12467.0,21.0,46035.0,A
+V5 candidate (RF + 39 + 6 v_ features),validation fleet (threshold fitted here),14,validation,validation,V5V12,11.0,9.0,5.0,9.0,1.0,49536.0,12660.0,21.0,45682.0,A

@@ -1,0 +1,6 @@
+data,set,chillers,events,n_mechanical,n_heat_transfer,n_cooling
+original,development,24,245,84,79,82
+original,irregular_dev,8,58,18,20,20
+v4,development,24,247,77,85,85
+v4,holdout_irregular,8,62,22,20,20
+v4,holdout_regular,12,122,42,41,39

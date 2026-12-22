@@ -1,0 +1,12 @@
+A plus_long__rf fold 0 40s
+A degradation_long__rf fold 0 41s
+A plus_long__rf fold 1 72s
+A degradation_long__rf fold 1 75s
+A plus_long__rf fold 2 103s
+A degradation_long__rf fold 2 114s
+A plus_long__rf fold 3 138s
+A degradation_long__rf fold 3 133s
+scored control__rf
+scored plus_degradation__rf
+scored plus_long__rf
+scored degradation_long__rf

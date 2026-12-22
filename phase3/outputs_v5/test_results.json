@@ -1,0 +1,47 @@
+{
+ "repository tests (Phase 1 and 2)": {
+  "path": "tests",
+  "exit_code": 1,
+  "summary": "1 failed, 104 passed in 39.82s",
+  "counts": {
+   "failed": 1,
+   "passed": 104
+  },
+  "seconds": 41,
+  "failed_tests": [
+   "tests/test_environment.py::test_keras_lstm_fit_save_load"
+  ],
+  "skipped": []
+ },
+ "Phase 3 tests": {
+  "path": "phase3/tests",
+  "exit_code": 0,
+  "summary": "26 passed in 18.18s",
+  "counts": {
+   "passed": 26
+  },
+  "seconds": 19,
+  "failed_tests": [],
+  "skipped": []
+ },
+ "V5 tests": {
+  "path": "phase3/tests_v5",
+  "exit_code": 0,
+  "summary": "19 passed in 3.36s",
+  "counts": {
+   "passed": 19
+  },
+  "seconds": 4,
+  "failed_tests": [],
+  "skipped": []
+ },
+ "experiment training smoke scripts (run as scripts)": {
+  "path": "experiments/training/test_prep.py, experiments/training/test_feats.py, experiments/training/test_fold.py",
+  "exit_code": 0,
+  "counts": {},
+  "failed_tests": [],
+  "skipped": [],
+  "seconds": 9,
+  "summary": "3 of 3 scripts ran without error"
+ }
+}

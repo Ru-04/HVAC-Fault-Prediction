@@ -1,0 +1,60 @@
+[S3 B P0 fold0] 8/8 jobs to run
+  done lr__F3_historical__C0.01_cwFalse__h3 0s
+  done lr__F3_historical__C0.01_cwFalse__h7 0s
+  done rf__F3_historical__cwTrue_depth10_leaf200_trees200__h3 14s
+  done rf__F3_historical__cwTrue_depth10_leaf200_trees200__h7 14s
+  done xgb__F3_historical__cwTrue_depth3_lr0.03_mcw5_trees600__h3 1s
+  done xgb__F3_historical__cwTrue_depth3_lr0.03_mcw5_trees600__h7 1s
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797810367.595387   41288 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797810369.179160   41288 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1797810370.051274   41288 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+  done lstm__F3_historical__cwTrue_dropout0.0_epochs12_lr0.003_units16_window_h24__h3 8s
+  done lstm__F3_historical__cwTrue_dropout0.0_epochs12_lr0.003_units16_window_h24__h7 5s
+[S3 B P0 fold1] 8/8 jobs to run
+  done lr__F3_historical__C0.01_cwFalse__h3 1s
+  done lr__F3_historical__C0.01_cwFalse__h7 1s
+  done rf__F3_historical__cwTrue_depth10_leaf200_trees200__h3 27s
+  done rf__F3_historical__cwTrue_depth10_leaf200_trees200__h7 28s
+  done xgb__F3_historical__cwTrue_depth3_lr0.03_mcw5_trees600__h3 2s
+  done xgb__F3_historical__cwTrue_depth3_lr0.03_mcw5_trees600__h7 4s
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797810450.312178   16188 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797810451.934086   16188 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1797810452.814186   16188 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+  done lstm__F3_historical__cwTrue_dropout0.0_epochs12_lr0.003_units16_window_h24__h3 10s
+  done lstm__F3_historical__cwTrue_dropout0.0_epochs12_lr0.003_units16_window_h24__h7 6s
+[S3 B P0 fold2] 8/8 jobs to run
+  done lr__F3_historical__C0.01_cwFalse__h3 1s
+  done lr__F3_historical__C0.01_cwFalse__h7 1s
+  done rf__F3_historical__cwTrue_depth10_leaf200_trees200__h3 43s
+  done rf__F3_historical__cwTrue_depth10_leaf200_trees200__h7 42s
+  done xgb__F3_historical__cwTrue_depth3_lr0.03_mcw5_trees600__h3 7s
+  done xgb__F3_historical__cwTrue_depth3_lr0.03_mcw5_trees600__h7 5s
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797810575.613539   24372 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797810577.320955   24372 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1797810578.274527   24372 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+  done lstm__F3_historical__cwTrue_dropout0.0_epochs12_lr0.003_units16_window_h24__h3 9s
+  done lstm__F3_historical__cwTrue_dropout0.0_epochs12_lr0.003_units16_window_h24__h7 9s
+[S3 B P0 fold3] 8/8 jobs to run
+  done lr__F3_historical__C0.01_cwFalse__h3 1s
+  done lr__F3_historical__C0.01_cwFalse__h7 1s
+  done rf__F3_historical__cwTrue_depth10_leaf200_trees200__h3 60s
+  done rf__F3_historical__cwTrue_depth10_leaf200_trees200__h7 60s
+  done xgb__F3_historical__cwTrue_depth3_lr0.03_mcw5_trees600__h3 3s
+  done xgb__F3_historical__cwTrue_depth3_lr0.03_mcw5_trees600__h7 6s
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797810736.025894   33064 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797810737.675665   33064 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1797810738.679661   33064 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+  done lstm__F3_historical__cwTrue_dropout0.0_epochs12_lr0.003_units16_window_h24__h3 13s
+  done lstm__F3_historical__cwTrue_dropout0.0_epochs12_lr0.003_units16_window_h24__h7 12s

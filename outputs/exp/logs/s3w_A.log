@@ -1,0 +1,12 @@
+[S3 A P0 fold0] 2/8 jobs to run
+  done rf__F3_historical__cwFalse_depth10_leaf200_trees200__h3 16s
+  done rf__F3_historical__cwFalse_depth10_leaf200_trees200__h7 15s
+[S3 A P0 fold1] 2/8 jobs to run
+  done rf__F3_historical__cwFalse_depth10_leaf200_trees200__h3 38s
+  done rf__F3_historical__cwFalse_depth10_leaf200_trees200__h7 37s
+[S3 A P0 fold2] 2/8 jobs to run
+  done rf__F3_historical__cwFalse_depth10_leaf200_trees200__h3 63s
+  done rf__F3_historical__cwFalse_depth10_leaf200_trees200__h7 51s
+[S3 A P0 fold3] 2/8 jobs to run
+  done rf__F3_historical__cwFalse_depth10_leaf200_trees200__h3 72s
+  done rf__F3_historical__cwFalse_depth10_leaf200_trees200__h7 68s

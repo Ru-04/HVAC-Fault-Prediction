@@ -1,0 +1,37 @@
+{
+ "schedule_parameters": {
+  "floor_days": 20,
+  "median_extra_days": 35,
+  "sigma": 1.0,
+  "cap_days": 240,
+  "why": "onset gap = floor + LogNormal(median 35 d, sigma 1.0), capped at 240 d: mean about 75 d with a long tail (long healthy periods) and no narrow preferred interval. Degradation length, severity, shape, fault length and all sensor effects are identical to the other sets, so only the spacing differs."
+ },
+ "sets": {
+  "final_test_irregular": {
+   "chillers": 8,
+   "months": 18,
+   "condition": "standard",
+   "variants": [
+    "A",
+    "B"
+   ],
+   "master_seed": 5002,
+   "role": "secondary robustness test (sealed)"
+  },
+  "irregular_dev": {
+   "chillers": 8,
+   "months": 18,
+   "condition": "standard",
+   "variants": [
+    "A",
+    "B"
+   ],
+   "master_seed": 7002,
+   "role": "development-side check and rehearsal"
+  }
+ },
+ "proposed_after_development_results": true,
+ "primary_final_test": "final_test (regular schedule), unchanged",
+ "rules": "seeds, schedules and equipment are not chosen or changed by model performance; no set is replaced or discarded",
+ "sha256": "8406614c331c8b5dcf2ce978c9dcc8ea741bcbd3832510cce2b0e920e53d6262"
+}

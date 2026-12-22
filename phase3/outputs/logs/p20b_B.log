@@ -1,0 +1,12 @@
+B plus_longsel__rf fold 0 21s
+B degradation_longsel__rf fold 0 24s
+B plus_longsel__rf fold 1 47s
+B degradation_longsel__rf fold 1 52s
+B plus_longsel__rf fold 2 63s
+B degradation_longsel__rf fold 2 79s
+B plus_longsel__rf fold 3 89s
+B degradation_longsel__rf fold 3 114s
+scored control__rf
+scored plus_degradation__rf
+scored plus_longsel__rf
+scored degradation_longsel__rf

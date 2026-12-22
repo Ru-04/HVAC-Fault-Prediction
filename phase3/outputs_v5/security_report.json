@@ -1,0 +1,116 @@
+{
+ "credential_patterns": {
+  "findings": [],
+  "files_scanned": 1012
+ },
+ "environment_files": [],
+ "unsafe_calls": [
+  {
+   "file": "src/build_report.py",
+   "line": 46,
+   "call": "subprocess.run"
+  },
+  {
+   "file": "src/verify_g3.py",
+   "line": 40,
+   "call": "subprocess.run"
+  },
+  {
+   "file": "tests/test_phase2_guard.py",
+   "line": 43,
+   "call": "__import__"
+  },
+  {
+   "file": "experiments/registry/seal_final.py",
+   "line": 26,
+   "call": "subprocess.run shell=True"
+  },
+  {
+   "file": "experiments/registry/seal_irregular.py",
+   "line": 31,
+   "call": "subprocess.run shell=True"
+  },
+  {
+   "file": "phase3/src/build_phase3_report.py",
+   "line": 27,
+   "call": "subprocess.run"
+  },
+  {
+   "file": "phase3/src/hpo.py",
+   "line": 59,
+   "call": "subprocess.run"
+  },
+  {
+   "file": "phase3/src/p10_lstm.py",
+   "line": 160,
+   "call": "__import__"
+  },
+  {
+   "file": "phase3/src/runqueue.py",
+   "line": 79,
+   "call": "subprocess.Popen"
+  },
+  {
+   "file": "phase3/src/runqueue.py",
+   "line": 51,
+   "call": "subprocess.run"
+  },
+  {
+   "file": "phase3/src/v4/evalkit.py",
+   "line": 39,
+   "call": "__import__"
+  },
+  {
+   "file": "phase3/src/v4/gen_precursor_v4.py",
+   "line": 72,
+   "call": "exec"
+  },
+  {
+   "file": "phase3/src/v4/gen_precursor_v4.py",
+   "line": 72,
+   "call": "compile"
+  },
+  {
+   "file": "phase3/src/v4/metrics_report.py",
+   "line": 178,
+   "call": "__import__"
+  },
+  {
+   "file": "phase3/src/v5/protect.py",
+   "line": 44,
+   "call": "subprocess.run"
+  },
+  {
+   "file": "phase3/src/v5/run_tests.py",
+   "line": 23,
+   "call": "subprocess.run"
+  },
+  {
+   "file": "phase3/src/v5/run_tests.py",
+   "line": 35,
+   "call": "subprocess.run"
+  },
+  {
+   "file": "phase3/src/v5/security_check.py",
+   "line": 106,
+   "call": "subprocess.run"
+  }
+ ],
+ "network_modules_imported": [],
+ "joblib_pickle_loads": {
+  "count": 45,
+  "note": "all load project-local artefacts; the V5 holdout stage hash-checks the forests against the freeze file first"
+ },
+ "tracked_confidential_or_secret_looking_files": [],
+ "review_archive": {
+  "entries": 503,
+  "entries_naming_sealed_sets": []
+ },
+ "dependencies": {
+  "direct_requirements": 13,
+  "unpinned": [],
+  "lock_file_lines": 139,
+  "known_vulnerability_check": "NOT RUN: needs an online vulnerability database; nothing is sent from this machine"
+ },
+ "clean": true
+}

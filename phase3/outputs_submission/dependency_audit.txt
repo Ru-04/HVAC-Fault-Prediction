@@ -1,0 +1,6 @@
+pip-audit (installed in a separate temporary environment, not in the project environment), run 2026-12-23 against requirements-lock.txt (--no-deps --disable-pip). Only package names and versions are sent to the vulnerability service.
+Found 1 known vulnerability in 1 package
+Name   Version ID              Fix Versions
+------ ------- --------------- ------------
+pillow 13.0.0  CVE-2026-137940
+audit exit 1

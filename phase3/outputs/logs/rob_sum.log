@@ -1,0 +1,17 @@
+variant      system               group  chillers  faults  ap_mean  prevalence  detected_share  early_share  alert_precision  fa_per_chiller_month  time_in_alert
+      A     control  irregular schedule         8      57    0.646       0.200           0.825        0.281            0.574                 0.318          0.144
+      A     control memoryless schedule         6      61    0.717       0.299           0.787        0.377            0.600                 0.366          0.207
+      A     control    regular schedule        30     276    0.671       0.289           0.732        0.301            0.672                 0.275          0.154
+      A     control              stress         4      41    0.582       0.302           0.463        0.146            0.647                 0.193          0.095
+      A degradation  irregular schedule         8      57    0.673       0.200           0.947        0.509            0.454                 0.661          0.216
+      A degradation memoryless schedule         6      61    0.731       0.299           0.934        0.393            0.584                 0.452          0.245
+      A degradation    regular schedule        30     276    0.724       0.289           0.946        0.435            0.622                 0.453          0.232
+      A degradation              stress         4      41    0.650       0.302           0.854        0.341            0.620                 0.435          0.170
+      B     control  irregular schedule         8      57    0.647       0.200           0.877        0.368            0.574                 0.366          0.161
+      B     control memoryless schedule         6      61    0.713       0.299           0.852        0.475            0.578                 0.463          0.232
+      B     control    regular schedule        30     276    0.668       0.289           0.808        0.380            0.614                 0.395          0.179
+      B     control              stress         4      41    0.586       0.302           0.610        0.220            0.600                 0.322          0.117
+      B degradation  irregular schedule         8      57    0.666       0.200           0.965        0.404            0.431                 0.621          0.217
+      B degradation memoryless schedule         6      61    0.722       0.299           0.902        0.475            0.531                 0.571          0.256
+      B degradation    regular schedule        30     276    0.711       0.289           0.949        0.406            0.593                 0.473          0.242
+      B degradation              stress         4      41    0.633       0.302           0.854        0.366            0.547                 0.547          0.211

@@ -1,0 +1,12 @@
+A events analysed 210 healthy windows 23526
+bin_days_before  14-8  21-15  30-22   7-1
+series                                   
+capacity_drop    0.57   0.48   0.45  0.76
+dt_raw           0.51   0.55   0.56  0.45
+dt_resid         0.54   0.50   0.49  0.65
+efficiency_loss  0.54   0.47   0.45  0.73
+indoor_warm      0.58   0.54   0.52  0.69
+power_excess     0.51   0.49   0.49  0.54
+supply_warm      0.56   0.50   0.49  0.68
+vib_level        0.58   0.56   0.53  0.73
+vib_variability  0.59   0.54   0.56  0.71

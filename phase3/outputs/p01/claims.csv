@@ -1,0 +1,20 @@
+claim,stated,recomputed,tolerance,verified
+RF average precision,0.667,0.6670926056448404,0.0006,True
+RF ROC-AUC,0.808,0.8083101168644051,0.0006,True
+RF precision,0.574,0.5737355149369571,0.0006,True
+RF recall,0.685,0.6849728230136956,0.0006,True
+RF F1,0.624,0.6236606164529013,0.0006,True
+RF events detected,0.81,0.8067226890756303,0.006,True
+RF 7-day early,0.42,0.42016806722689076,0.006,True
+RF false alerts / chiller-month,0.47,0.4682788960875617,0.006,True
+XGB average precision (about),0.649,0.6491676199826164,0.0006,True
+LSTM average precision (about),0.587,0.5872448773426913,0.0006,True
+RF training minus validation AP (fold means),0.22,0.22017619939868782,0.006,True
+"seed-100 rf AP, all features",0.735,0.7347902050752708,0.0006,True
+"seed-100 rf AP, without load-derived",0.834,0.8336612722261392,0.0006,True
+"seed-100 xgb AP, all features",0.728,0.727591026547094,0.0006,True
+"seed-100 xgb AP, without load-derived",0.816,0.816486589541678,0.0006,True
+"seed-100 lstm AP, all features",0.753,0.753379338702385,0.0006,True
+"seed-100 lstm AP, without load-derived",0.862,0.8615449069785417,0.0006,True
+seed-100 reduced LSTM faults warned 7 days early (of 3),3.0,3.0,0.0,True
+seed-100 reduced LSTM false alerts / month,0.34,0.33822222222222226,0.006,True

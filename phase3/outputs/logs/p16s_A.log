@@ -1,0 +1,27 @@
+A original 42 absolute
+A original 42 expiry7
+A final 42 absolute
+A final 42 expiry7
+A original 43 absolute
+A original 43 expiry7
+A final 43 absolute
+A final 43 expiry7
+A original 44 absolute
+A original 44 expiry7
+A final 44 absolute
+A final 44 expiry7
+A original 45 absolute
+A original 45 expiry7
+A final 45 absolute
+A final 45 expiry7
+A original 46 absolute
+A original 46 expiry7
+A final 46 absolute
+A final 46 expiry7
+                  early7_share        detected_share        alert_precision        fa_per_chiller_month        time_in_alert       
+                          mean    std           mean    std            mean    std                 mean    std          mean    std
+system   rule                                                                                                                      
+final    absolute        0.434  0.022          0.966  0.008           0.582  0.019                0.525  0.026         0.259  0.010
+         expiry7         0.529  0.000          0.958  0.006           0.645  0.013                0.535  0.031         0.254  0.012
+original absolute        0.387  0.027          0.813  0.031           0.564  0.016                0.467  0.033         0.208  0.010
+         expiry7         0.459  0.011          0.820  0.015           0.620  0.016                0.510  0.039         0.209  0.008

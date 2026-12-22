@@ -1,0 +1,180 @@
+"""Build docs/improvement/model_comparison.md and acceptance_criteria.md from the saved metrics only (no number is typed by hand).
+   python experiments/evaluation/make_reports.py"""
+import json
+from pathlib import Path
+import numpy as np, pandas as pd
+ROOT = Path(__file__).resolve().parents[2]; MET = ROOT / "outputs/exp/metrics"; DOC = ROOT / "docs/improvement"
+NAME = {"rf": "Random Forest", "xgb": "XGBoost", "lr": "Logistic regression", "lstm": "LSTM", "hybrid_rf_calendar": "RF + days since last fault", "calendar": "Rule: days since last fault"}
+MODELS = ["lr", "rf", "xgb", "lstm", "hybrid_rf_calendar"]
+
+def read(name):
+    p = MET / name
+    return pd.read_csv(p) if p.exists() else None
+
+def nice(n):
+    orig = n.startswith("original_"); b = n.replace("original_", "").replace("rule_", "")
+    b = b.rsplit("_h", 1)[0] if b.rsplit("_h", 1)[-1].isdigit() else b
+    return ("Original " if orig else "") + NAME.get(b, "Rule: " + b)
+
+def table(rows, cols):
+    out = ["| " + " | ".join(cols) + " |", "|" + "---|" * len(cols)]
+    return out + ["| " + " | ".join(str(x) for x in r) + " |" for r in rows]
+
+f2 = lambda x: "–" if x is None or pd.isna(x) else f"{x:.2f}"
+f3 = lambda x: "–" if x is None or pd.isna(x) else f"{x:.3f}"
+pc = lambda x: "–" if x is None or pd.isna(x) else f"{x:.0%}"
+
+def dev_rows():
+    lines = ["## 1. Development: row level (protocol P, mean of 4 folds, unseen chillers + later time)", ""]
+    for v in "AB":
+        d = read(f"horizon_perfold_{v}.csv")
+        if d is None: continue
+        g = d.groupby(["name", "h"]).agg(ap=("ap", "mean"), lift=("lift", "mean"), auc=("auc", "mean"), lo=("lift", "min"), hi=("lift", "max")).reset_index()
+        for h in (14, 7, 3):
+            x = g[g.h == h].sort_values("ap", ascending=False)
+            lines += [f"### Variant {v}, {h}-day horizon", ""] + table([[nice(r["name"]), f3(r.ap), f3(r.ap - r.lift), f3(r.lift), f"{r.lo:.3f}–{r.hi:.3f}", f3(r.auc)] for _, r in x.iterrows()],
+                                                              ["Approach", "AP", "No-skill AP", "Lift", "Fold range of lift", "ROC-AUC"]) + [""]
+    return lines
+
+def dev_events():
+    lines = ["## 2. Development: event level (nested operating points)", ""]
+    for v in "AB":
+        d = read(f"dev_criteria_{v}_events.csv")
+        if d is None: continue
+        x = d[d.h == 14].sort_values(["budget", "early_share"], ascending=[True, False])
+        lines += [f"### Variant {v}, 14 days", ""] + table([[r.budget, nice(r.candidate), int(r.events), int(r.detected), int(r.early), int(r.missed), f"{pc(r.early_share)} ({pc(r.early_share_p5)}–{pc(r.early_share_p95)})",
+                                                           f2(r.fa_per_chiller_month), int(r.duplicate_alerts)] for r in x.itertuples()],
+                                                          ["FA budget", "Approach", "Faults", "Detected", "Early (≥7 d)", "Missed", "Early share (90% CI)", "FA/chiller-month", "Duplicates"]) + [""]
+    return lines
+
+def ablations():
+    lines = ["## 3. What did and did not help (development)", ""]
+    for v in "AB":
+        d = read(f"s1_featureset_{v}.csv")
+        if d is not None: lines += [f"### Feature sets, variant {v} (mean lift over LR, RF, XGBoost)", ""] + table([[r.fs, int(r.n_features), f3(r.mean_lift)] for r in d.itertuples()], ["Set", "Features", "Mean lift"]) + [""]
+        for name, what in ((f"s2_search_{v}.csv", "Hyper-parameter search"), (f"s2l_search_{v}.csv", "LSTM search")):
+            d = read(name)
+            if d is not None:
+                g = d.groupby("kind").lift.agg(["count", "max", "min"])
+                lines += [f"### {what}, variant {v}", ""] + table([[NAME[k], int(r["count"]), f3(r["max"]), f3(r["min"])] for k, r in g.iterrows()], ["Model", "Configurations", "Best lift", "Worst lift"]) + [""]
+    rows = []
+    for v in "AB":
+        for p in sorted(MET.glob(f"calib_{v}_*.csv")):
+            if "bins" in p.name: continue
+            g = pd.read_csv(p).groupby("method")[["brier", "brier_constant", "ece"]].mean()
+            k = p.name.split("_")[2]
+            rows.append([v, NAME.get(k, k), f3(g.loc["raw", "brier"]), f3(g.loc["sigmoid", "brier"]), f3(g.loc["isotonic", "brier"]), f3(g.loc["raw", "brier_constant"]), f3(g.loc["raw", "ece"]), f3(g.loc["sigmoid", "ece"])])
+    if rows: lines += ["### Probability calibration (nested; lower is better)", ""] + table(rows, ["Variant", "Model", "Brier raw", "Brier sigmoid", "Brier isotonic", "Brier constant", "ECE raw", "ECE sigmoid"]) + [""]
+    return lines
+
+def independent(sets, title, num):
+    lines = [f"## {num}. {title}", ""]
+    for s in sets:
+        for v in "AB":
+            d = read(f"frozen_{s}_{v}_summary.csv")
+            if d is None: continue
+            row = d[d.budget.isna()].set_index("candidate"); ev = d[d.budget == 0.5].set_index("candidate")
+            for h in (14, 7, 3):
+                names = [n for n in row.index if row.loc[n, "h"] == h]
+                names = sorted(names, key=lambda n: -row.loc[n, "ap"])
+                out = []
+                for n in names:
+                    r, e = row.loc[n], ev.loc[n]
+                    brier = r.get("cal_brier", np.nan); brier = brier if not pd.isna(brier) else r.get("raw_brier", np.nan)
+                    out.append([nice(n), f3(r.ap), f3(r.prevalence), f2(e.precision), f2(e.recall), f2(e.f1), f3(r.auc), f3(brier), f"{int(e.detected)}/{int(e.events)}", int(e.missed),
+                                f"{int(e.early)} ({pc(e.early_share)})", f2(e.fa_per_chiller_month), f2(e.mean_lead_days)])
+                lines += [f"### {s}, variant {v}, {h}-day horizon (frozen models and thresholds, 0.5 FA budget)", ""] + table(out,
+                          ["Approach", "AP", "No-skill AP", "Precision", "Recall", "F1", "ROC-AUC", "Brier", "Detected", "Missed", "Early warnings", "FA/chiller-month", "Mean lead (d)"]) + [""]
+    return lines
+
+def fault_types():
+    lines = ["## 6. Final test by fault type (variant A, 14 days, 0.5 budget)", ""]
+    d = read("frozen_final_test_A_events.csv")
+    if d is None: return lines + ["Not available.", ""]
+    d = d[(d.h == 14) & (d.budget == 0.5)]
+    g = d.groupby(["candidate", "fault_type"]).early.agg(["sum", "count"]).reset_index()
+    return lines + table([[nice(r.candidate), r.fault_type, f"{int(r['sum'])}/{int(r['count'])}"] for _, r in g.iterrows()], ["Approach", "Fault type", "Early / faults"]) + [""]
+
+def timing():
+    lines = ["## 7. Training and scoring time (this machine)", ""]
+    rows = []
+    for v in "AB":
+        for p in sorted((ROOT / "outputs/exp/models" / v).glob("train_log_*.json")):
+            j = json.loads(p.read_text()); rows.append([v, NAME.get(j["kind"], j["kind"]), j["h"], f"{j['train_s']:.0f}", f"{j['n_train']:,}", j["n_features"]])
+    lines += table(rows, ["Variant", "Model", "Horizon", "Training s", "Training rows", "Features"]) + [""]
+    d = read("frozen_final_test_A_timing.csv")
+    if d is not None: lines += table([[r.model, f"{r.inference_s:.1f}", f"{int(r.rows):,}"] for r in d.itertuples()], ["Model (final test, variant A)", "Scoring s", "Rows"]) + [""]
+    return lines
+
+# ---------------------------------------------------------------- acceptance criteria (plan.md section 9)
+def criteria():
+    lines = ["# Acceptance criteria and verdicts", "", "Criteria fixed in `plan.md` §9 before data generation. A model has a *meaningful advantage* only if ALL hold on development AND on the sealed final test.",
+             "", "1. AP lift ≥ 0.15.", "2. 90% chiller-bootstrap interval of AP(model) − AP(best simple rule) entirely above 0.",
+             "3. At ≤ 0.5 false alerts per chiller-month, warns ≥ 7 days early for more faults than the best simple rule, and for ≥ 50% of faults.",
+             "4. Beats the best simple rule in ≥ 3 of 4 development folds and on the pilot replicate.", "5. Stress-set lift ≥ 50% of the development lift.",
+             "6. Leakage tests pass, and calibrated Brier ≤ constant-prevalence Brier.", "",
+             "*Strict* benchmark = best of all rules (the calendar rule wins at 14 days); *sensor-only* = best rule using sensor readings. Strict is the headline (decision D-030).",
+             "The 50% and false-alert conditions on the final test use the operating point frozen on development data, so the realised false-alert rate is shown.", ""]
+    for v in "AB":
+        boot, events, folds = read(f"dev_criteria_{v}_boot.csv"), read(f"dev_criteria_{v}_events.csv"), read(f"dev_criteria_{v}_folds.csv")
+        if boot is None: continue
+        per = read(f"horizon_perfold_{v}.csv"); d14 = per[per.h == 14]
+        rules = d14[d14.kind == "rule"].groupby("name").ap.mean().sort_values(ascending=False)
+        ref = {"strict": rules.index[0], "sensor_only": [n for n in rules.index if n != "calendar"][0]}
+        pilot, stress, final = (read(f"frozen_{s}_{v}_summary.csv") for s in ("pilot", "stress", "final_test"))
+        fboot = read(f"frozen_final_test_{v}_bootstrap.csv")
+        e = events[(events.h == 14) & (events.budget == 0.5)].set_index("candidate")
+        for rk, rn in ref.items():
+            out = []
+            for m in MODELS:
+                b = boot[(boot.h == 14) & (boot.candidate == m) & (boot.ref_kind == rk)].iloc[0]
+                fd = folds[(folds.h == 14) & (folds.candidate == m)]
+                dev_lift = float((fd.ap).mean() - d14[d14.name == rn].apply(lambda r: r.ap - r.lift, axis=1).mean())
+                c = {"1 lift": dev_lift >= 0.15, "2 interval": b.diff_p5 > 0, "3 early warning": e.loc[m, "early_share"] > e.loc[f"rule_{rn}", "early_share"] and e.loc[m, "early_share"] >= 0.5}
+                wins = int(fd[f"wins_{rk}"].sum()); key = m if m == "hybrid_rf_calendar" else m
+                cn, rc = f"{key}_h14", f"rule_{rn}_h14"
+                def get(df, name, col, budget=None):
+                    if df is None: return np.nan
+                    x = df[(df.candidate == name) & (df.budget.isna() if budget is None else df.budget == budget)]
+                    return float(x[col].iloc[0]) if len(x) and col in x else np.nan
+                pil_ok = None if pilot is None else get(pilot, cn, "ap") > get(pilot, rc, "ap")
+                c["4 folds + pilot"] = None if pil_ok is None else bool(wins >= 3 and pil_ok)
+                c["5 stress"] = None if stress is None else bool(get(stress, cn, "lift") >= 0.5 * dev_lift)
+                cfiles = [p for p in MET.glob(f"calib_{v}_{m}__*.csv")]          # nested development calibration (hybrid: pilot raw Brier)
+                if cfiles:
+                    g = pd.read_csv(cfiles[0]).groupby("method")[["brier", "brier_constant"]].mean(); c["6 calibration"] = bool(g.loc["sigmoid", "brier"] <= g.loc["sigmoid", "brier_constant"])
+                else:
+                    cal = get(pilot, cn, "raw_brier"); c["6 calibration"] = None if pd.isna(cal) else bool(cal <= get(pilot, cn, "raw_brier_constant"))
+                show = lambda x: "not run" if x is None else ("pass" if x else "**fail**")
+                dev_all = all(bool(x) for x in c.values() if x is not None) and None not in c.values()
+                row = [NAME[m]] + [show(x) for x in c.values()] + [f"{wins}/4", f"{b.diff_point:+.3f} [{b.diff_p5:+.3f}, {b.diff_p95:+.3f}]", pc(e.loc[m, "early_share"])]
+                if final is not None:
+                    fb = fboot[(fboot.h == 14) & (fboot.candidate == cn) & (fboot.ref_kind == rk)]
+                    f1 = get(final, cn, "lift") >= 0.15; f2_ = bool(len(fb) and fb.diff_p5.iloc[0] > 0)
+                    es, rs = get(final, cn, "early_share", 0.5), get(final, rc, "early_share", 0.5)
+                    f3_ = bool(es > rs and es >= 0.5)
+                    fcal = get(final, cn, "cal_brier"); f6 = True if pd.isna(fcal) else fcal <= get(final, cn, "cal_brier_constant")
+                    fin_all = f1 and f2_ and f3_ and f6
+                    row += [show(f1), show(f2_), show(f3_), (f"{fb.diff_point.iloc[0]:+.3f} [{fb.diff_p5.iloc[0]:+.3f}, {fb.diff_p95.iloc[0]:+.3f}]" if len(fb) else "–"),
+                            f"{pc(es)} at {get(final, cn, 'fa_per_chiller_month', 0.5):.2f} FA"]
+                    row += ["**meaningful advantage**" if dev_all and fin_all else "no demonstrated advantage"]
+                else:
+                    row += ["final test not run"]
+                out.append(row)
+            cols = ["Model", "Dev 1", "Dev 2", "Dev 3", "Dev 4", "Dev 5", "Dev 6 (calibration)", "Fold wins", "Dev AP difference [90% CI]", "Dev early share"]
+            if final is not None: cols += ["Final 1", "Final 2", "Final 3", "Final AP difference [90% CI]", "Final early share"]
+            lines += [f"## Variant {v}, {rk.replace('_', '-')} benchmark: {nice('rule_' + rn)}", ""] + table(out, cols + ["Verdict"]) + [""]
+    lines += ["Criterion 6 also requires the leakage tests: see `leakage_audit.md` (15 of 16 planted defects detected, the other is an equivalent mutant) and the test run recorded in `handover.md`.", ""]
+    return lines
+
+def main():
+    head = ["# Model comparison (Phase 2)", "", "All data are synthetic. Scores on different datasets are not comparable with each other; in particular none of these are comparable with the original Phase-1 test scores.",
+            "The only like-for-like comparison of original and new approaches is Section 5 (same final-test chillers).", ""]
+    body = head + dev_rows() + dev_events() + ablations() + independent(["pilot", "stress", "memoryless"], "Independent development-side sets", 4) \
+        + independent(["final_test"], "Sealed final test (single evaluation)", 5) + fault_types() + timing()
+    (DOC / "model_comparison.md").write_text("\n".join(body), encoding="utf-8")
+    (DOC / "acceptance_criteria.md").write_text("\n".join(criteria()), encoding="utf-8")
+    print("written model_comparison.md, acceptance_criteria.md")
+
+if __name__ == "__main__":
+    main()

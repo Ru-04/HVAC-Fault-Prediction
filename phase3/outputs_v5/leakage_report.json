@@ -1,0 +1,46 @@
+{
+ "causality": {
+  "passed": true,
+  "detail": "no feature at t changes when later rows change",
+  "features": 74
+ },
+ "label_proxy": {
+  "passed": true,
+  "detail": "max single-feature AUC 0.928 (h_days_since_repair)"
+ },
+ "label_recomputation": {
+  "passed": true,
+  "scored_rows_checked": 541960,
+  "mismatching_rows": 0
+ },
+ "split_hygiene": {
+  "passed": true,
+  "chillers": 56,
+  "chillers_in_more_than_one_set": [],
+  "unique_seeds": true,
+  "fold_groups_disjoint": true,
+  "purge_days_before_fold_cut": 14
+ },
+ "duplicates": {
+  "passed": true,
+  "sampled_rows": 5768,
+  "rows_shared_between_chillers": 0
+ },
+ "order_of_decisions": {
+  "passed": true,
+  "frozen_at": "2026-12-22 13:38:42",
+  "holdout_scores_written_after_freeze": true,
+  "operating_point_sources": [
+   "validation fleet scored by forests fitted on development chillers",
+   "development out-of-fold scores"
+  ],
+  "model_hashes_recorded": 6
+ },
+ "sealed_data": {
+  "passed": true,
+  "sealed_files_in_inventory_metadata_only": 258,
+  "sealed_files_whose_bytes_were_hashed": [],
+  "v5_files_mentioning_sealed_sets": []
+ },
+ "all_passed": true
+}

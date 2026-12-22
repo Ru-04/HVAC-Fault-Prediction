@@ -1,0 +1,50 @@
+{
+ "control__rf": {
+  "7": {
+   "smoothing": "ewma6h",
+   "threshold": 0.46626531441663877,
+   "consecutive_rows": 48,
+   "close_hours": 48.0,
+   "expiry_days": 7
+  },
+  "14": {
+   "smoothing": "ewma6h",
+   "threshold": 0.46626531441663877,
+   "consecutive_rows": 48,
+   "close_hours": 24.0,
+   "expiry_days": 14
+  }
+ },
+ "plus_degradation__rf": {
+  "7": {
+   "smoothing": "none",
+   "threshold": 0.4636448060541317,
+   "consecutive_rows": 48,
+   "close_hours": 24.0,
+   "expiry_days": 7
+  },
+  "14": {
+   "smoothing": "none",
+   "threshold": 0.4438359383262437,
+   "consecutive_rows": 48,
+   "close_hours": 24.0,
+   "expiry_days": 14
+  }
+ },
+ "plus_v5__rf": {
+  "7": {
+   "smoothing": "ewma6h",
+   "threshold": 0.4381843091907172,
+   "consecutive_rows": 96,
+   "close_hours": 24.0,
+   "expiry_days": 7
+  },
+  "14": {
+   "smoothing": "none",
+   "threshold": 0.4389314241244875,
+   "consecutive_rows": 48,
+   "close_hours": 24.0,
+   "expiry_days": 14
+  }
+ }
+}

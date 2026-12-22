@@ -1,0 +1,37 @@
+variant          type  last_days  events  with_signature  share_with_signature  healthy_windows  healthy_false_signature_rate  excess
+      A    mechanical         30      67              51                  0.76              202                          0.10    0.66
+      A    mechanical         21      67              51                  0.76              411                          0.10    0.66
+      A    mechanical         14      67              54                  0.81              673                          0.10    0.71
+      A    mechanical         10      67              58                  0.87              860                          0.09    0.78
+      A    mechanical          7      67              59                  0.88             1020                          0.09    0.79
+      A    mechanical          3      67              60                  0.90             1252                          0.09    0.80
+      A heat_transfer         30      73              45                  0.62              202                          0.15    0.47
+      A heat_transfer         21      73              51                  0.70              411                          0.17    0.53
+      A heat_transfer         14      73              54                  0.74              673                          0.16    0.58
+      A heat_transfer         10      73              57                  0.78              860                          0.16    0.62
+      A heat_transfer          7      73              58                  0.79             1020                          0.16    0.64
+      A heat_transfer          3      73              52                  0.71             1252                          0.15    0.56
+      A       cooling         30      74              52                  0.70              202                          0.16    0.54
+      A       cooling         21      74              52                  0.70              411                          0.14    0.56
+      A       cooling         14      74              59                  0.80              673                          0.14    0.66
+      A       cooling         10      74              64                  0.86              860                          0.14    0.73
+      A       cooling          7      74              65                  0.88             1020                          0.13    0.75
+      A       cooling          3      74              68                  0.92             1252                          0.13    0.79
+variant          type          signal  events  with_onset  median_lead  p25  p75
+      A       cooling   capacity_drop      74          22          5.5  4.2  7.8
+      A       cooling        dt_resid      74          12          8.0  4.8  9.0
+      A       cooling     indoor_warm      74          35          7.0  5.0  8.0
+      A       cooling     supply_warm      74          17          8.0  5.0 10.0
+      A heat_transfer efficiency_loss      73          21         12.0  6.0 15.0
+      A heat_transfer    power_excess      73          11         11.0  8.0 16.0
+      A    mechanical       vib_level      67          35          9.0  7.0 13.5
+      A    mechanical vib_variability      67          16          9.0  7.8 15.0
+effect_at_14d {'cooling': 0.12, 'heat_transfer': 0.37, 'mechanical': 0.24} share > .15: {'cooling': 0.39, 'heat_transfer': 0.84, 'mechanical': 0.7}
+effect_at_7d {'cooling': 0.38, 'heat_transfer': 0.54, 'mechanical': 0.43} share > .15: {'cooling': 0.81, 'heat_transfer': 0.84, 'mechanical': 0.83}
+effect_at_3d {'cooling': 0.58, 'heat_transfer': 0.65, 'mechanical': 0.6} share > .15: {'cooling': 0.92, 'heat_transfer': 0.89, 'mechanical': 0.9}
+events with signature at 14d / 7d by effect tercile at 14d:
+           events     sig14      sig7
+tercile14                            
+low            83      0.48  0.666667
+mid            82  0.954545  0.954545
+high           82  0.931507  0.945205

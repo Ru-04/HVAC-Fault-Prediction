@@ -1,0 +1,7 @@
+{"time": "2026-12-21 03:34:35", "activity": "X0 started", "detail": "Created branch improvement/phase2 from afb1a65 (no commits); integrity snapshot of 162 protected files; registry helpers."}
+{"time": "2026-12-21 03:42:35", "activity": "X1/X2", "detail": "Wrote experiments/diagnostics/root_cause.py, leakage_mutations.py, src/phase2/leakage_suite.py, docs/improvement/plan.md (AI-authored, to be reviewed by the owner)."}
+{"time": "2026-12-21 04:57:12", "activity": "Phase 2 variant-A model search & alert evaluation", "detail": "Ran S2/S2L/S3 searches, alert evaluation; analysed results; logged findings without selecting on final-test data."}
+{"time": "2026-12-21 11:48:16", "activity": "Owner-approved irregular-schedule design recorded before generation", "detail": "8406614c331c8b5dcf2ce978c9dcc8ea741bcbd3832510cce2b0e920e53d6262"}
+{"time": "2026-12-21 14:00:40", "activity": "Executed the owner-approved work list: fixes, irregular and replicate fleets, missing experiments, diagnostics, guard and final-test pipeline, documents", "detail": "see registry entries M2-IRR .. X5-PREP-F3"}
+{"time": "2026-12-21 15:29:15", "activity": "Sealed-test rehearsal, heading correction and re-freeze, local backup, readiness report", "detail": "see M8-REHEARSAL and D-048; no sealed set opened"}
+{"time": "2026-12-21 18:44:13", "activity": "Wrote consolidated performance report (compute script, table builder, template, findings)", "detail": "see M8-PERFREPORT"}

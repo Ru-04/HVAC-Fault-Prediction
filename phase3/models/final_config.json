@@ -1,0 +1,8 @@
+{
+  "system": "degradation",
+  "model": "RandomForestClassifier (scikit-learn)",
+  "hyperparameters_frozen_from": "experiments/registry/selection.json (Phase 2), re-checked in phase3/outputs/rf_audit",
+  "feature_groups": ["F3_historical (53 columns, history up to about 8 days)", "d_ degradation features (39 columns; 92 columns in total)"],
+  "horizon_days": 14,
+  "seed": 42
+}

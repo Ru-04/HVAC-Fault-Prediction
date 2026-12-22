@@ -1,0 +1,13 @@
+B control__rf fold 0 13s
+B plus_degradation__rf fold 0 16s
+B plus_v5__rf fold 0 16s
+B control__rf fold 1 29s
+B plus_degradation__rf fold 1 34s
+B plus_v5__rf fold 1 33s
+B control__rf fold 2 44s
+B plus_degradation__rf fold 2 52s
+B plus_v5__rf fold 2 52s
+B control__rf fold 3 59s
+B plus_degradation__rf fold 3 68s
+B plus_v5__rf fold 3 69s
+B development stage done

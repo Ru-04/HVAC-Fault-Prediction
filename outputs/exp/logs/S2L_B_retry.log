@@ -1,0 +1,35 @@
+[S2L B P0 fold0] 1/6 jobs to run
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797809999.723568   42124 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797810001.223288   42124 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1797810002.134383   42124 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+  done lstm__F3_historical__cwTrue_dropout0.3_epochs12_lr0.003_units32_window_h72__h14 17s
+[S2L B P0 fold1] 6/6 jobs to run
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797810024.387706   26480 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797810026.047879   26480 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1797810026.990712   26480 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+  done lstm__F3_historical__cwTrue_dropout0.0_epochs12_lr0.003_units16_window_h24__h14 9s
+  done lstm__F3_historical__cwTrue_dropout0.0_epochs12_lr0.003_units16_window_h48__h14 9s
+  done lstm__F3_historical__cwTrue_dropout0.0_epochs12_lr0.003_units16_window_h72__h14 12s
+  done lstm__F3_historical__cwTrue_dropout0.0_epochs12_lr0.003_units32_window_h48__h14 21s
+  done lstm__F3_historical__cwTrue_dropout0.3_epochs12_lr0.003_units32_window_h48__h14 19s
+  done lstm__F3_historical__cwTrue_dropout0.3_epochs12_lr0.003_units32_window_h72__h14 31s
+[S2L B P0 fold2] 0/6 jobs to run
+[S2L B P0 fold3] 6/6 jobs to run
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797810138.736044   34232 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797810140.412364   34232 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1797810141.460652   34232 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+  done lstm__F3_historical__cwTrue_dropout0.0_epochs12_lr0.003_units16_window_h24__h14 10s
+  done lstm__F3_historical__cwTrue_dropout0.0_epochs12_lr0.003_units16_window_h48__h14 16s
+  done lstm__F3_historical__cwTrue_dropout0.0_epochs12_lr0.003_units16_window_h72__h14 17s
+  done lstm__F3_historical__cwTrue_dropout0.0_epochs12_lr0.003_units32_window_h48__h14 26s
+  done lstm__F3_historical__cwTrue_dropout0.3_epochs12_lr0.003_units32_window_h48__h14 32s
+  done lstm__F3_historical__cwTrue_dropout0.3_epochs12_lr0.003_units32_window_h72__h14 53s

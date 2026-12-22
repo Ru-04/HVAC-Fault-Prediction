@@ -1,0 +1,28 @@
+
+=== 03:08:43 hpo.py A rf
+A rf fold 0 candidate 0 ap 0.605 early 0.175 60s
+A rf fold 0 candidate 1 ap 0.599 early 0.225 123s
+A rf fold 0 candidate 2 ap 0.589 early 0.200 72s
+A rf fold 0 candidate 3 ap 0.599 early 0.150 70s
+A rf fold 0 candidate 4 ap 0.581 early 0.175 55s
+A rf fold 0 candidate 5 ap 0.600 early 0.175 57s
+A rf fold 0 candidate 6 ap 0.590 early 0.200 36s
+A rf fold 0 candidate 7 ap 0.562 early 0.275 165s
+A rf fold 0 candidate 8 ap 0.608 early 0.200 43s
+A rf fold 0 candidate 9 ap 0.583 early 0.200 95s
+A rf fold 0 candidate 10 ap 0.600 early 0.175 131s
+A rf fold 0 candidate 11 ap 0.600 early 0.175 70s
+A rf fold 0 candidate 12 ap 0.567 early 0.200 259s
+fold 0 chosen 7 (by AP alone: 8 )
+A rf fold 1 candidate 0 ap 0.583 early 0.352 100s
+A rf fold 1 candidate 1 ap 0.602 early 0.282 225s
+A rf fold 1 candidate 2 ap 0.590 early 0.296 158s
+A rf fold 1 candidate 3 ap 0.598 early 0.310 147s
+A rf fold 1 candidate 4 ap 0.589 early 0.282 124s
+A rf fold 1 candidate 5 ap 0.601 early 0.268 173s
+A rf fold 1 candidate 6 ap 0.588 early 0.296 73s
+A rf fold 1 candidate 7 ap 0.593 early 0.268 327s
+A rf fold 1 candidate 8 ap 0.598 early 0.296 72s
+A rf fold 1 candidate 9 ap 0.596 early 0.324 204s
+A rf fold 1 candidate 10 ap 0.597 early 0.268 301s
+A rf fold 1 candidate 11 ap 0.596 early 0.282 155s

@@ -1,0 +1,15 @@
+B rf fold 0 candidate 0 ap 0.599 early 0.300 65s
+B rf fold 0 candidate 1 ap 0.585 early 0.225 130s
+B rf fold 0 candidate 2 ap 0.583 early 0.250 78s
+B rf fold 0 candidate 3 ap 0.595 early 0.225 82s
+B rf fold 0 candidate 4 ap 0.583 early 0.200 60s
+B rf fold 0 candidate 5 ap 0.593 early 0.225 73s
+B rf fold 0 candidate 6 ap 0.583 early 0.250 40s
+B rf fold 0 candidate 7 ap 0.545 early 0.225 170s
+B rf fold 0 candidate 8 ap 0.605 early 0.275 44s
+B rf fold 0 candidate 9 ap 0.588 early 0.250 94s
+B rf fold 0 candidate 10 ap 0.594 early 0.200 133s
+B rf fold 0 candidate 11 ap 0.597 early 0.225 72s
+B rf fold 0 candidate 12 ap 0.544 early 0.250 285s
+fold 0 chosen 0 (by AP alone: 8 )
+B rf fold 1 candidate 0 ap 0.585 early 0.310 109s

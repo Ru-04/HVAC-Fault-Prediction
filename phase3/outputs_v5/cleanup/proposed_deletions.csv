@@ -1,0 +1,59 @@
+path,kind,megabytes,reason
+experiments/evaluation/__pycache__/,directory,0.14,"Python byte-code cache, rebuilt automatically"
+experiments/registry/__pycache__/,directory,0.01,"Python byte-code cache, rebuilt automatically"
+experiments/training/__pycache__/,directory,0.01,"Python byte-code cache, rebuilt automatically"
+phase3/src/__pycache__/,directory,0.34,"Python byte-code cache, rebuilt automatically"
+phase3/src/v4/__pycache__/,directory,0.01,"Python byte-code cache, rebuilt automatically"
+phase3/src/v5/__pycache__/,directory,0.08,"Python byte-code cache, rebuilt automatically"
+phase3/tests/__pycache__/,directory,0.03,"Python byte-code cache, rebuilt automatically"
+phase3/tests_v5/__pycache__/,directory,0.06,"Python byte-code cache, rebuilt automatically"
+src/__pycache__/,directory,0.25,"Python byte-code cache, rebuilt automatically"
+src/phase2/__pycache__/,directory,0.12,"Python byte-code cache, rebuilt automatically"
+tests/__pycache__/,directory,0.3,"Python byte-code cache, rebuilt automatically"
+.pytest_cache/,directory,0.01,"pytest cache, rebuilt automatically"
+phase3/outputs/cache/norm_ew_A.joblib,file,104.07,"feature cache of the rejected P06b normalisation experiment; only p06b_norm.py writes and reads it, which stays and rebuilds it"
+phase3/outputs/cache/norm_ew_B.joblib,file,104.28,"feature cache of the rejected P06b normalisation experiment; only p06b_norm.py writes and reads it, which stays and rebuilds it"
+phase3/outputs/cache/norm_freeze_A.joblib,file,104.18,"feature cache of the rejected P06b normalisation experiment; only p06b_norm.py writes and reads it, which stays and rebuilds it"
+phase3/outputs/cache/norm_freeze_B.joblib,file,104.32,"feature cache of the rejected P06b normalisation experiment; only p06b_norm.py writes and reads it, which stays and rebuilds it"
+phase3/outputs/cache/norm_lag42_A.joblib,file,96.56,"feature cache of the rejected P06b normalisation experiment; only p06b_norm.py writes and reads it, which stays and rebuilds it"
+phase3/outputs/cache/norm_lag42_B.joblib,file,96.74,"feature cache of the rejected P06b normalisation experiment; only p06b_norm.py writes and reads it, which stays and rebuilds it"
+phase3/outputs/cache/norm_lag7_A.joblib,file,103.88,"feature cache of the rejected P06b normalisation experiment; only p06b_norm.py writes and reads it, which stays and rebuilds it"
+phase3/outputs/cache/norm_lag7_B.joblib,file,104.05,"feature cache of the rejected P06b normalisation experiment; only p06b_norm.py writes and reads it, which stays and rebuilds it"
+phase3/outputs/cache/norm_refit_A.joblib,file,108.7,"feature cache of the rejected P06b normalisation experiment; only p06b_norm.py writes and reads it, which stays and rebuilds it"
+phase3/outputs/cache/norm_refit_B.joblib,file,108.81,"feature cache of the rejected P06b normalisation experiment; only p06b_norm.py writes and reads it, which stays and rebuilds it"
+phase3/outputs/cache/norm_w14_A.joblib,file,105.0,"feature cache of the rejected P06b normalisation experiment; only p06b_norm.py writes and reads it, which stays and rebuilds it"
+phase3/outputs/cache/norm_w14_B.joblib,file,105.18,"feature cache of the rejected P06b normalisation experiment; only p06b_norm.py writes and reads it, which stays and rebuilds it"
+phase3/outputs/cache/norm_w30_A.joblib,file,102.34,"feature cache of the rejected P06b normalisation experiment; only p06b_norm.py writes and reads it, which stays and rebuilds it"
+phase3/outputs/cache/norm_w30_B.joblib,file,102.53,"feature cache of the rejected P06b normalisation experiment; only p06b_norm.py writes and reads it, which stays and rebuilds it"
+phase3/outputs/cache/norm_w7_A.joblib,file,104.63,"feature cache of the rejected P06b normalisation experiment; only p06b_norm.py writes and reads it, which stays and rebuilds it"
+phase3/outputs/cache/norm_w7_B.joblib,file,104.8,"feature cache of the rejected P06b normalisation experiment; only p06b_norm.py writes and reads it, which stays and rebuilds it"
+phase3/outputs/cache/physics_A.joblib,file,176.62,"feature cache of the rejected P07b physics experiment; only p07b_physics.py writes and reads it, which stays and rebuilds it"
+phase3/outputs/cache/physics_B.joblib,file,176.52,"feature cache of the rejected P07b physics experiment; only p07b_physics.py writes and reads it, which stays and rebuilds it"
+outputs/exp/cache/clean_development_A_P1.joblib,file,19.08,Phase 2 cache of cleaning methods P1-P4 (the submission uses P0); rebuilt by fleet.load_set when an experiment asks for them
+outputs/exp/cache/clean_development_A_P2.joblib,file,19.08,Phase 2 cache of cleaning methods P1-P4 (the submission uses P0); rebuilt by fleet.load_set when an experiment asks for them
+outputs/exp/cache/clean_development_A_P3.joblib,file,19.61,Phase 2 cache of cleaning methods P1-P4 (the submission uses P0); rebuilt by fleet.load_set when an experiment asks for them
+outputs/exp/cache/clean_development_A_P4.joblib,file,19.61,Phase 2 cache of cleaning methods P1-P4 (the submission uses P0); rebuilt by fleet.load_set when an experiment asks for them
+outputs/exp/cache/fold_development_A_P1_0.joblib,file,93.03,Phase 2 cache of cleaning methods P1-P4 (the submission uses P0); rebuilt by fleet.load_set when an experiment asks for them
+outputs/exp/cache/fold_development_A_P1_1.joblib,file,100.19,Phase 2 cache of cleaning methods P1-P4 (the submission uses P0); rebuilt by fleet.load_set when an experiment asks for them
+outputs/exp/cache/fold_development_A_P1_2.joblib,file,107.36,Phase 2 cache of cleaning methods P1-P4 (the submission uses P0); rebuilt by fleet.load_set when an experiment asks for them
+outputs/exp/cache/fold_development_A_P1_3.joblib,file,115.09,Phase 2 cache of cleaning methods P1-P4 (the submission uses P0); rebuilt by fleet.load_set when an experiment asks for them
+outputs/exp/cache/fold_development_A_P2_0.joblib,file,93.01,Phase 2 cache of cleaning methods P1-P4 (the submission uses P0); rebuilt by fleet.load_set when an experiment asks for them
+outputs/exp/cache/fold_development_A_P2_1.joblib,file,100.18,Phase 2 cache of cleaning methods P1-P4 (the submission uses P0); rebuilt by fleet.load_set when an experiment asks for them
+outputs/exp/cache/fold_development_A_P2_2.joblib,file,107.36,Phase 2 cache of cleaning methods P1-P4 (the submission uses P0); rebuilt by fleet.load_set when an experiment asks for them
+outputs/exp/cache/fold_development_A_P2_3.joblib,file,115.09,Phase 2 cache of cleaning methods P1-P4 (the submission uses P0); rebuilt by fleet.load_set when an experiment asks for them
+outputs/exp/cache/fold_development_A_P3_0.joblib,file,93.24,Phase 2 cache of cleaning methods P1-P4 (the submission uses P0); rebuilt by fleet.load_set when an experiment asks for them
+outputs/exp/cache/fold_development_A_P3_1.joblib,file,100.46,Phase 2 cache of cleaning methods P1-P4 (the submission uses P0); rebuilt by fleet.load_set when an experiment asks for them
+outputs/exp/cache/fold_development_A_P3_2.joblib,file,107.7,Phase 2 cache of cleaning methods P1-P4 (the submission uses P0); rebuilt by fleet.load_set when an experiment asks for them
+outputs/exp/cache/fold_development_A_P3_3.joblib,file,115.48,Phase 2 cache of cleaning methods P1-P4 (the submission uses P0); rebuilt by fleet.load_set when an experiment asks for them
+outputs/exp/cache/fold_development_A_P4_0.joblib,file,93.24,Phase 2 cache of cleaning methods P1-P4 (the submission uses P0); rebuilt by fleet.load_set when an experiment asks for them
+outputs/exp/cache/fold_development_A_P4_1.joblib,file,100.46,Phase 2 cache of cleaning methods P1-P4 (the submission uses P0); rebuilt by fleet.load_set when an experiment asks for them
+outputs/exp/cache/fold_development_A_P4_2.joblib,file,107.7,Phase 2 cache of cleaning methods P1-P4 (the submission uses P0); rebuilt by fleet.load_set when an experiment asks for them
+outputs/exp/cache/fold_development_A_P4_3.joblib,file,115.48,Phase 2 cache of cleaning methods P1-P4 (the submission uses P0); rebuilt by fleet.load_set when an experiment asks for them
+outputs/exp/after_models.sh,file,0.0,"one-off Phase 2 run chain or diagnostic in outputs/exp; referenced by no code, test or document"
+outputs/exp/after_s4.sh,file,0.0,"one-off Phase 2 run chain or diagnostic in outputs/exp; referenced by no code, test or document"
+outputs/exp/chain_B.sh,file,0.0,"one-off Phase 2 run chain or diagnostic in outputs/exp; referenced by no code, test or document"
+outputs/exp/chain_B2.sh,file,0.0,"one-off Phase 2 run chain or diagnostic in outputs/exp; referenced by no code, test or document"
+outputs/exp/run_stream.sh,file,0.0,"one-off Phase 2 run chain or diagnostic in outputs/exp; referenced by no code, test or document"
+outputs/exp/check_ap.py,file,0.0,"one-off Phase 2 run chain or diagnostic in outputs/exp; referenced by no code, test or document"
+outputs/exp/hazard.py,file,0.0,"one-off Phase 2 run chain or diagnostic in outputs/exp; referenced by no code, test or document"
+phase3/outputs_v4/x/,directory,0.0,empty folder created by an earlier run

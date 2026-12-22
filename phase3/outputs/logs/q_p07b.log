@@ -1,0 +1,35 @@
+
+=== 00:15:21 p07b_physics.py A
+A fold 0 done
+A fold 1 done
+A fold 2 done
+A fold 3 done
+scored
+
+=== 01:39:05 p07b_physics.py B
+B fold 0 done
+B fold 1 done
+B fold 2 done
+B fold 3 done
+scored
+
+=== 02:15:20 p07b_physics.py decide
+experiment          change model variant  ap_gain  folds_up  early7_change  detected_change  kept_v1
+      P07b    plus_physics    rf       A   -0.028         0         -0.025            0.025    False
+      P07b    plus_physics    rf       B   -0.026         1          0.042            0.059    False
+      P07b    plus_physics   xgb       A   -0.035         0          0.084            0.050    False
+      P07b    plus_physics   xgb       B   -0.030         0         -0.042           -0.050    False
+      P07b    plus_physics    lr       A    0.010         2         -0.034           -0.050    False
+      P07b    plus_physics    lr       B    0.013         3         -0.092           -0.017    False
+      P07b plus_indicators    rf       A    0.011         3         -0.025            0.084    False
+      P07b plus_indicators    rf       B    0.004         3          0.101            0.134    False
+      P07b plus_indicators   xgb       A    0.013         2          0.134            0.160    False
+      P07b plus_indicators   xgb       B   -0.007         2          0.092            0.143    False
+      P07b plus_indicators    lr       A    0.025         4          0.017            0.050     True
+      P07b plus_indicators    lr       B    0.012         4         -0.067            0.050     True
+      P07b      selected60    rf       A   -0.006         1         -0.059            0.067    False
+      P07b      selected60    rf       B   -0.013         1          0.034            0.118    False
+      P07b      selected60   xgb       A    0.004         3          0.059            0.118    False
+      P07b      selected60   xgb       B   -0.008         1          0.050            0.101    False
+      P07b      selected60    lr       A   -0.007         1          0.025            0.050    False
+      P07b      selected60    lr       B   -0.025         0         -0.126           -0.059    False

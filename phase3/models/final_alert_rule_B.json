@@ -1,0 +1,9 @@
+{
+  "system": "degradation",
+  "smoothing": "none",
+  "threshold": 0.46404390709153537,
+  "consecutive_rows": 48,
+  "close_hours": 48.0,
+  "expiry_days": 7,
+  "false_alert_budget_per_chiller_month": 0.5
+}

@@ -1,0 +1,60 @@
+{
+ "lr": {
+  "C": 0.01,
+  "cw": false
+ },
+ "rf": {
+  "cw": false,
+  "depth": 10,
+  "leaf": 200,
+  "trees": 200
+ },
+ "xgb": {
+  "cw": true,
+  "depth": 3,
+  "lr": 0.03,
+  "mcw": 5,
+  "trees": 600
+ }
+}
+                                                               cfg    lift  lift_min     auc  folds kind
+0                                         {"C": 0.01, "cw": false}  0.3172    0.2726  0.7847      4   lr
+2                                          {"C": 0.1, "cw": false}  0.3150    0.2664  0.7826      4   lr
+1                                          {"C": 0.01, "cw": true}  0.3142    0.2761  0.7864      4   lr
+3                                           {"C": 0.1, "cw": true}  0.3117    0.2690  0.7843      4   lr
+4                                           {"C": 1.0, "cw": true}  0.3109    0.2658  0.7836      4   lr
+0            {"cw": false, "depth": 10, "leaf": 200, "trees": 200}  0.3686    0.3110  0.8039      4   rf
+3            {"cw": false, "depth": 14, "leaf": 200, "trees": 200}  0.3674    0.3075  0.8020      4   rf
+1             {"cw": false, "depth": 10, "leaf": 50, "trees": 200}  0.3654    0.2982  0.8027      4   rf
+9             {"cw": true, "depth": 10, "leaf": 200, "trees": 200}  0.3623    0.3092  0.8042      4   rf
+5            {"cw": false, "depth": 14, "leaf": 500, "trees": 200}  0.3621    0.3029  0.8014      4   rf
+2            {"cw": false, "depth": 10, "leaf": 500, "trees": 200}  0.3616    0.3055  0.8016      4   rf
+7              {"cw": false, "depth": 6, "leaf": 50, "trees": 200}  0.3616    0.3107  0.8025      4   rf
+12            {"cw": true, "depth": 14, "leaf": 200, "trees": 200}  0.3614    0.3019  0.8026      4   rf
+11            {"cw": true, "depth": 10, "leaf": 500, "trees": 200}  0.3605    0.3006  0.8029      4   rf
+4             {"cw": false, "depth": 14, "leaf": 50, "trees": 200}  0.3601    0.2904  0.7976      4   rf
+14            {"cw": true, "depth": 14, "leaf": 500, "trees": 200}  0.3596    0.3001  0.8010      4   rf
+6             {"cw": false, "depth": 6, "leaf": 200, "trees": 200}  0.3570    0.3032  0.8019      4   rf
+8             {"cw": false, "depth": 6, "leaf": 500, "trees": 200}  0.3566    0.3038  0.8002      4   rf
+10             {"cw": true, "depth": 10, "leaf": 50, "trees": 200}  0.3564    0.2853  0.8024      4   rf
+15             {"cw": true, "depth": 6, "leaf": 200, "trees": 200}  0.3542    0.2939  0.8028      4   rf
+17             {"cw": true, "depth": 6, "leaf": 500, "trees": 200}  0.3539    0.2953  0.8023      4   rf
+13             {"cw": true, "depth": 14, "leaf": 50, "trees": 200}  0.3526    0.2802  0.7972      4   rf
+16              {"cw": true, "depth": 6, "leaf": 50, "trees": 200}  0.3515    0.2864  0.8026      4   rf
+17    {"cw": true, "depth": 3, "lr": 0.03, "mcw": 5, "trees": 600}  0.3419    0.2596  0.8008      4  xgb
+18    {"cw": true, "depth": 3, "lr": 0.1, "mcw": 20, "trees": 600}  0.3401    0.2763  0.7994      4  xgb
+16   {"cw": true, "depth": 3, "lr": 0.03, "mcw": 20, "trees": 600}  0.3355    0.2602  0.7980      4  xgb
+4   {"cw": false, "depth": 3, "lr": 0.03, "mcw": 20, "trees": 600}  0.3352    0.2671  0.7958      4  xgb
+7     {"cw": false, "depth": 3, "lr": 0.1, "mcw": 5, "trees": 600}  0.3334    0.2674  0.7928      4  xgb
+14    {"cw": true, "depth": 2, "lr": 0.1, "mcw": 20, "trees": 600}  0.3329    0.2574  0.7958      4  xgb
+22    {"cw": true, "depth": 5, "lr": 0.1, "mcw": 20, "trees": 600}  0.3328    0.2474  0.7983      4  xgb
+6    {"cw": false, "depth": 3, "lr": 0.1, "mcw": 20, "trees": 600}  0.3317    0.2708  0.7917      4  xgb
+5    {"cw": false, "depth": 3, "lr": 0.03, "mcw": 5, "trees": 600}  0.3311    0.2625  0.7937      4  xgb
+15     {"cw": true, "depth": 2, "lr": 0.1, "mcw": 5, "trees": 600}  0.3301    0.2531  0.7948      4  xgb
+19     {"cw": true, "depth": 3, "lr": 0.1, "mcw": 5, "trees": 600}  0.3281    0.2669  0.7953      4  xgb
+8   {"cw": false, "depth": 5, "lr": 0.03, "mcw": 20, "trees": 600}  0.3273    0.2646  0.7855      4  xgb
+10   {"cw": false, "depth": 5, "lr": 0.1, "mcw": 20, "trees": 600}  0.3268    0.2390  0.7915      4  xgb
+9    {"cw": false, "depth": 5, "lr": 0.03, "mcw": 5, "trees": 600}  0.3267    0.2515  0.7849      4  xgb
+21    {"cw": true, "depth": 5, "lr": 0.03, "mcw": 5, "trees": 600}  0.3265    0.2621  0.7913      4  xgb
+20   {"cw": true, "depth": 5, "lr": 0.03, "mcw": 20, "trees": 600}  0.3257    0.2636  0.7913      4  xgb
+11    {"cw": false, "depth": 5, "lr": 0.1, "mcw": 5, "trees": 600}  0.3223    0.2384  0.7862      4  xgb

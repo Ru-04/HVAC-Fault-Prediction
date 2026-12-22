@@ -1,0 +1,36 @@
+[S5 A P0 fold0] 0/3 jobs to run
+[S5 A P0 fold1] 0/3 jobs to run
+[S5 A P0 fold2] 0/3 jobs to run
+[S5 A P0 fold3] 0/3 jobs to run
+[S5 A P1 fold0] 1/3 jobs to run
+  done xgb__F3_historical__cwTrue_depth3_lr0.1_mcw20_trees600__h14 1s
+[S5 A P1 fold1] 1/3 jobs to run
+  done xgb__F3_historical__cwTrue_depth3_lr0.1_mcw20_trees600__h14 2s
+[S5 A P1 fold2] 1/3 jobs to run
+  done xgb__F3_historical__cwTrue_depth3_lr0.1_mcw20_trees600__h14 4s
+[S5 A P1 fold3] 1/3 jobs to run
+  done xgb__F3_historical__cwTrue_depth3_lr0.1_mcw20_trees600__h14 5s
+[S5 A P2 fold0] 1/3 jobs to run
+  done xgb__F3_historical__cwTrue_depth3_lr0.1_mcw20_trees600__h14 1s
+[S5 A P2 fold1] 1/3 jobs to run
+  done xgb__F3_historical__cwTrue_depth3_lr0.1_mcw20_trees600__h14 2s
+[S5 A P2 fold2] 1/3 jobs to run
+  done xgb__F3_historical__cwTrue_depth3_lr0.1_mcw20_trees600__h14 4s
+[S5 A P2 fold3] 1/3 jobs to run
+  done xgb__F3_historical__cwTrue_depth3_lr0.1_mcw20_trees600__h14 4s
+[S5 A P3 fold0] 1/3 jobs to run
+  done xgb__F3_historical__cwTrue_depth3_lr0.1_mcw20_trees600__h14 1s
+[S5 A P3 fold1] 1/3 jobs to run
+  done xgb__F3_historical__cwTrue_depth3_lr0.1_mcw20_trees600__h14 2s
+[S5 A P3 fold2] 1/3 jobs to run
+  done xgb__F3_historical__cwTrue_depth3_lr0.1_mcw20_trees600__h14 4s
+[S5 A P3 fold3] 1/3 jobs to run
+  done xgb__F3_historical__cwTrue_depth3_lr0.1_mcw20_trees600__h14 4s
+[S5 A P4 fold0] 1/3 jobs to run
+  done xgb__F3_historical__cwTrue_depth3_lr0.1_mcw20_trees600__h14 1s
+[S5 A P4 fold1] 1/3 jobs to run
+  done xgb__F3_historical__cwTrue_depth3_lr0.1_mcw20_trees600__h14 2s
+[S5 A P4 fold2] 1/3 jobs to run
+  done xgb__F3_historical__cwTrue_depth3_lr0.1_mcw20_trees600__h14 4s
+[S5 A P4 fold3] 1/3 jobs to run
+  done xgb__F3_historical__cwTrue_depth3_lr0.1_mcw20_trees600__h14 4s

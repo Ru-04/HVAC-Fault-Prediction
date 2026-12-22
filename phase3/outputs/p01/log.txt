@@ -1,0 +1,48 @@
+A rf done
+A xgb done
+A lr done
+A lstm done
+A calendar done
+A hybrid done
+B rf done
+B xgb done
+B lr done
+B lstm done
+B calendar done
+B hybrid done
+variant    model   rows  prevalence    ap  roc_auc  precision  recall    f1  events  detected_share  early7_share  fa_per_chiller_month  alert_precision  time_in_alert  ap_foldmean  roc_auc_foldmean  precision_foldmean  recall_foldmean  f1_foldmean
+      A       rf 536673       0.292 0.655    0.808      0.567   0.692 0.623   119.0           0.807         0.420                 0.468            0.559          0.208        0.667             0.808               0.574            0.685        0.624
+      A      xgb 536673       0.292 0.627    0.797      0.529   0.672 0.592   119.0           0.672         0.294                 0.463            0.528          0.192        0.649             0.808               0.546            0.689        0.602
+      A       lr 536673       0.292 0.602    0.783      0.507   0.690 0.585   119.0           0.798         0.345                 0.479            0.542          0.209        0.611             0.787               0.507            0.704        0.587
+      A     lstm 526812       0.293 0.565    0.734      0.486   0.627 0.548   119.0           0.613         0.235                 0.452            0.491          0.197        0.587             0.744               0.485            0.649        0.553
+      A calendar 536673       0.292 0.770    0.881      0.567   0.765 0.651   119.0           0.790         0.328                 0.376            0.577          0.274        0.775             0.885               0.594            0.755        0.653
+      A   hybrid 536673       0.292 0.820    0.907      0.687   0.758 0.720   119.0           0.950         0.445                 0.506            0.571          0.299        0.834             0.912               0.711            0.752        0.726
+      B       rf 536673       0.292 0.649    0.802      0.561   0.679 0.614   119.0           0.723         0.303                 0.430            0.568          0.187        0.665             0.804               0.564            0.677        0.613
+      B      xgb 536673       0.292 0.626    0.794      0.533   0.672 0.595   119.0           0.647         0.261                 0.463            0.509          0.195        0.638             0.801               0.544            0.689        0.600
+      B       lr 536673       0.292 0.606    0.781      0.514   0.682 0.586   119.0           0.782         0.395                 0.523            0.529          0.203        0.613             0.785               0.513            0.697        0.589
+      B     lstm 526812       0.293 0.574    0.733      0.477   0.620 0.539   119.0           0.664         0.269                 0.517            0.505          0.188        0.602             0.753               0.500            0.665        0.546
+      B calendar 536673       0.292 0.770    0.881      0.567   0.765 0.651   119.0           0.790         0.328                 0.376            0.577          0.274        0.775             0.885               0.594            0.755        0.653
+      B   hybrid 536673       0.292 0.820    0.906      0.684   0.751 0.716   119.0           0.950         0.445                 0.512            0.552          0.318        0.833             0.911               0.708            0.751        0.723
+                                                  claim  stated  recomputed  tolerance  verified
+                                   RF average precision   0.667      0.6671     0.0006      True
+                                             RF ROC-AUC   0.808      0.8083     0.0006      True
+                                           RF precision   0.574      0.5737     0.0006      True
+                                              RF recall   0.685      0.6850     0.0006      True
+                                                  RF F1   0.624      0.6237     0.0006      True
+                                     RF events detected   0.810      0.8067     0.0060      True
+                                         RF 7-day early   0.420      0.4202     0.0060      True
+                        RF false alerts / chiller-month   0.470      0.4683     0.0060      True
+                          XGB average precision (about)   0.649      0.6492     0.0006      True
+                         LSTM average precision (about)   0.587      0.5872     0.0006      True
+           RF training minus validation AP (fold means)   0.220      0.2202     0.0060      True
+                           seed-100 rf AP, all features   0.735      0.7348     0.0006      True
+                   seed-100 rf AP, without load-derived   0.834      0.8337     0.0006      True
+                          seed-100 xgb AP, all features   0.728      0.7276     0.0006      True
+                  seed-100 xgb AP, without load-derived   0.816      0.8165     0.0006      True
+                         seed-100 lstm AP, all features   0.753      0.7534     0.0006      True
+                 seed-100 lstm AP, without load-derived   0.862      0.8615     0.0006      True
+seed-100 reduced LSTM faults warned 7 days early (of 3)   3.000      3.0000     0.0000      True
+             seed-100 reduced LSTM false alerts / month   0.340      0.3382     0.0060      True
+claims verified: 19 of 19
+original vs new AP comparisons: 42 | new higher: 42 | sets: ['irregular_dev', 'memoryless', 'pilot', 'rep1', 'rep2', 'rep3', 'stress']
+seed-100 positive share (= no-skill AP): 0.653 | reduced LSTM share of time in alert: 0.549

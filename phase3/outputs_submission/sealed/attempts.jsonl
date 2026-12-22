@@ -1,0 +1,3 @@
+{"time": "2026-12-22 19:01:14", "pid": 33404, "event": "started", "mode": "real", "retry": null}
+{"time": "2026-12-22 19:06:29", "pid": 33404, "event": "scores_saved"}
+{"time": "2026-12-22 19:08:08", "pid": 33404, "event": "finished"}

@@ -1,0 +1,481 @@
+chiller,type,detected,lead_days,early7,lead_ge10,alert_30d_before_ge14,data,variant,system,expiry_days
+V4D04,mechanical,True,7.46875,True,False,False,v4,A,control (original RF),14
+V4D04,cooling,False,,False,False,False,v4,A,control (original RF),14
+V4D04,heat_transfer,False,,False,False,False,v4,A,control (original RF),14
+V4D04,mechanical,True,13.020833333333334,True,True,False,v4,A,control (original RF),14
+V4D04,heat_transfer,False,,False,False,False,v4,A,control (original RF),14
+V4D04,cooling,False,,False,False,False,v4,A,control (original RF),14
+V4D04,heat_transfer,False,,False,False,False,v4,A,control (original RF),14
+V4D04,cooling,False,,False,False,False,v4,A,control (original RF),14
+V4D05,mechanical,True,3.9479166666666665,False,False,False,v4,A,control (original RF),14
+V4D05,cooling,True,2.625,False,False,False,v4,A,control (original RF),14
+V4D05,mechanical,False,,False,False,False,v4,A,control (original RF),14
+V4D05,heat_transfer,False,,False,False,False,v4,A,control (original RF),14
+V4D05,cooling,True,3.875,False,False,False,v4,A,control (original RF),14
+V4D05,mechanical,True,6.489583333333333,False,False,False,v4,A,control (original RF),14
+V4D05,heat_transfer,False,,False,False,False,v4,A,control (original RF),14
+V4D13,mechanical,True,1.6770833333333333,False,False,False,v4,A,control (original RF),14
+V4D13,cooling,False,,False,False,False,v4,A,control (original RF),14
+V4D13,heat_transfer,False,,False,False,False,v4,A,control (original RF),14
+V4D13,mechanical,True,3.8958333333333335,False,False,False,v4,A,control (original RF),14
+V4D13,cooling,True,5.635416666666667,False,False,False,v4,A,control (original RF),14
+V4D13,heat_transfer,False,,False,False,False,v4,A,control (original RF),14
+V4D13,mechanical,True,5.645833333333333,False,False,False,v4,A,control (original RF),14
+V4D13,cooling,False,,False,False,False,v4,A,control (original RF),14
+V4D15,heat_transfer,False,,False,False,False,v4,A,control (original RF),14
+V4D15,mechanical,True,11.635416666666666,True,True,False,v4,A,control (original RF),14
+V4D15,cooling,True,4.3125,False,False,False,v4,A,control (original RF),14
+V4D15,cooling,True,6.135416666666667,False,False,False,v4,A,control (original RF),14
+V4D15,mechanical,True,10.25,True,True,False,v4,A,control (original RF),14
+V4D15,heat_transfer,False,,False,False,False,v4,A,control (original RF),14
+V4D15,cooling,False,,False,False,True,v4,A,control (original RF),14
+V4D16,mechanical,False,,False,False,False,v4,A,control (original RF),14
+V4D16,heat_transfer,False,,False,False,False,v4,A,control (original RF),14
+V4D16,cooling,True,7.927083333333333,True,False,False,v4,A,control (original RF),14
+V4D16,mechanical,False,,False,False,False,v4,A,control (original RF),14
+V4D16,heat_transfer,False,,False,False,True,v4,A,control (original RF),14
+V4D16,cooling,False,,False,False,False,v4,A,control (original RF),14
+V4D16,cooling,False,,False,False,False,v4,A,control (original RF),14
+V4D16,heat_transfer,False,,False,False,False,v4,A,control (original RF),14
+V4D16,mechanical,True,11.46875,True,True,False,v4,A,control (original RF),14
+V4D19,mechanical,False,,False,False,False,v4,A,control (original RF),14
+V4D19,heat_transfer,False,,False,False,False,v4,A,control (original RF),14
+V4D19,mechanical,True,1.4166666666666667,False,False,False,v4,A,control (original RF),14
+V4D19,cooling,False,,False,False,True,v4,A,control (original RF),14
+V4D19,cooling,True,1.46875,False,False,False,v4,A,control (original RF),14
+V4D19,mechanical,True,12.114583333333334,True,True,False,v4,A,control (original RF),14
+V4D19,heat_transfer,False,,False,False,False,v4,A,control (original RF),14
+V4D19,heat_transfer,False,,False,False,False,v4,A,control (original RF),14
+V4D01,mechanical,False,,False,False,False,v4,A,control (original RF),14
+V4D01,cooling,True,13.5,True,True,False,v4,A,control (original RF),14
+V4D01,mechanical,True,12.84375,True,True,True,v4,A,control (original RF),14
+V4D01,cooling,True,7.177083333333333,True,False,True,v4,A,control (original RF),14
+V4D01,heat_transfer,True,2.5625,False,False,True,v4,A,control (original RF),14
+V4D01,heat_transfer,True,2.6354166666666665,False,False,False,v4,A,control (original RF),14
+V4D08,cooling,True,3.09375,False,False,True,v4,A,control (original RF),14
+V4D08,heat_transfer,True,6.875,False,False,True,v4,A,control (original RF),14
+V4D08,cooling,True,1.34375,False,False,True,v4,A,control (original RF),14
+V4D08,heat_transfer,True,4.229166666666667,False,False,True,v4,A,control (original RF),14
+V4D08,mechanical,True,1.3958333333333333,False,False,True,v4,A,control (original RF),14
+V4D08,cooling,False,,False,False,False,v4,A,control (original RF),14
+V4D09,mechanical,True,6.96875,False,False,False,v4,A,control (original RF),14
+V4D09,heat_transfer,True,1.1041666666666667,False,False,True,v4,A,control (original RF),14
+V4D09,heat_transfer,True,12.333333333333334,True,True,True,v4,A,control (original RF),14
+V4D09,mechanical,True,1.53125,False,False,True,v4,A,control (original RF),14
+V4D09,cooling,True,12.291666666666666,True,True,False,v4,A,control (original RF),14
+V4D09,heat_transfer,True,13.572916666666666,True,True,False,v4,A,control (original RF),14
+V4D11,mechanical,True,2.34375,False,False,True,v4,A,control (original RF),14
+V4D11,cooling,True,6.59375,False,False,True,v4,A,control (original RF),14
+V4D11,mechanical,True,9.854166666666666,True,False,True,v4,A,control (original RF),14
+V4D11,cooling,True,12.177083333333334,True,True,True,v4,A,control (original RF),14
+V4D11,heat_transfer,True,2.8958333333333335,False,False,False,v4,A,control (original RF),14
+V4D11,cooling,True,6.979166666666667,False,False,False,v4,A,control (original RF),14
+V4D18,cooling,True,6.90625,False,False,True,v4,A,control (original RF),14
+V4D18,cooling,True,13.177083333333334,True,True,True,v4,A,control (original RF),14
+V4D18,mechanical,True,13.822916666666666,True,True,True,v4,A,control (original RF),14
+V4D18,heat_transfer,True,0.65625,False,False,True,v4,A,control (original RF),14
+V4D18,cooling,True,4.03125,False,False,True,v4,A,control (original RF),14
+V4D18,heat_transfer,False,,False,False,True,v4,A,control (original RF),14
+V4D20,cooling,True,8.052083333333334,True,False,False,v4,A,control (original RF),14
+V4D20,heat_transfer,False,,False,False,False,v4,A,control (original RF),14
+V4D20,mechanical,True,6.583333333333333,False,False,True,v4,A,control (original RF),14
+V4D20,cooling,True,6.802083333333333,False,False,True,v4,A,control (original RF),14
+V4D20,heat_transfer,True,5.854166666666667,False,False,True,v4,A,control (original RF),14
+V4D20,heat_transfer,True,12.208333333333334,True,True,True,v4,A,control (original RF),14
+V4D02,mechanical,True,12.333333333333334,True,True,False,v4,A,control (original RF),14
+V4D02,cooling,True,7.114583333333333,True,False,False,v4,A,control (original RF),14
+V4D02,heat_transfer,False,,False,False,False,v4,A,control (original RF),14
+V4D02,cooling,True,6.083333333333333,False,False,False,v4,A,control (original RF),14
+V4D06,heat_transfer,False,,False,False,False,v4,A,control (original RF),14
+V4D06,cooling,True,5.1875,False,False,True,v4,A,control (original RF),14
+V4D06,mechanical,True,5.25,False,False,True,v4,A,control (original RF),14
+V4D06,heat_transfer,True,13.46875,True,True,False,v4,A,control (original RF),14
+V4D07,cooling,False,,False,False,False,v4,A,control (original RF),14
+V4D07,mechanical,True,4.135416666666667,False,False,False,v4,A,control (original RF),14
+V4D07,heat_transfer,True,2.09375,False,False,False,v4,A,control (original RF),14
+V4D07,cooling,True,9.25,True,False,True,v4,A,control (original RF),14
+V4D14,heat_transfer,False,,False,False,False,v4,A,control (original RF),14
+V4D14,mechanical,True,0.5520833333333334,False,False,True,v4,A,control (original RF),14
+V4D14,cooling,True,8.875,True,False,False,v4,A,control (original RF),14
+V4D17,cooling,True,1.6041666666666667,False,False,False,v4,A,control (original RF),14
+V4D17,heat_transfer,True,5.291666666666667,False,False,False,v4,A,control (original RF),14
+V4D17,mechanical,False,,False,False,False,v4,A,control (original RF),14
+V4D17,heat_transfer,False,,False,False,False,v4,A,control (original RF),14
+V4D17,mechanical,True,9.927083333333334,True,False,False,v4,A,control (original RF),14
+V4D23,cooling,True,0.21875,False,False,True,v4,A,control (original RF),14
+V4D23,mechanical,True,3.875,False,False,True,v4,A,control (original RF),14
+V4D23,heat_transfer,True,4.083333333333333,False,False,True,v4,A,control (original RF),14
+V4D23,cooling,True,13.9375,True,True,False,v4,A,control (original RF),14
+V4D23,mechanical,True,2.5520833333333335,False,False,True,v4,A,control (original RF),14
+V4D03,heat_transfer,False,,False,False,False,v4,A,control (original RF),14
+V4D03,cooling,True,4.21875,False,False,False,v4,A,control (original RF),14
+V4D10,heat_transfer,True,1.3541666666666667,False,False,False,v4,A,control (original RF),14
+V4D12,cooling,True,9.708333333333334,True,False,False,v4,A,control (original RF),14
+V4D12,heat_transfer,False,,False,False,False,v4,A,control (original RF),14
+V4D21,cooling,True,10.125,True,True,True,v4,A,control (original RF),14
+V4D21,cooling,True,2.9166666666666665,False,False,False,v4,A,control (original RF),14
+V4D22,cooling,True,11.71875,True,True,False,v4,A,control (original RF),14
+V4D22,heat_transfer,True,1.5729166666666667,False,False,False,v4,A,control (original RF),14
+V4D24,heat_transfer,True,9.197916666666666,True,False,False,v4,A,control (original RF),14
+V4D24,heat_transfer,False,,False,False,False,v4,A,control (original RF),14
+V4D24,mechanical,True,10.302083333333334,True,True,True,v4,A,control (original RF),14
+V4D04,mechanical,True,8.125,True,False,False,v4,A,control (original RF),7
+V4D04,cooling,False,,False,False,False,v4,A,control (original RF),7
+V4D04,heat_transfer,False,,False,False,False,v4,A,control (original RF),7
+V4D04,mechanical,True,13.645833333333334,True,True,False,v4,A,control (original RF),7
+V4D04,heat_transfer,False,,False,False,False,v4,A,control (original RF),7
+V4D04,cooling,True,0.46875,False,False,False,v4,A,control (original RF),7
+V4D04,heat_transfer,False,,False,False,False,v4,A,control (original RF),7
+V4D04,cooling,False,,False,False,False,v4,A,control (original RF),7
+V4D05,mechanical,True,3.9791666666666665,False,False,False,v4,A,control (original RF),7
+V4D05,cooling,True,3.3645833333333335,False,False,False,v4,A,control (original RF),7
+V4D05,mechanical,False,,False,False,False,v4,A,control (original RF),7
+V4D05,heat_transfer,False,,False,False,False,v4,A,control (original RF),7
+V4D05,cooling,True,4.510416666666667,False,False,False,v4,A,control (original RF),7
+V4D05,mechanical,True,6.385416666666667,False,False,False,v4,A,control (original RF),7
+V4D05,heat_transfer,False,,False,False,False,v4,A,control (original RF),7
+V4D13,mechanical,True,2.28125,False,False,False,v4,A,control (original RF),7
+V4D13,cooling,False,,False,False,False,v4,A,control (original RF),7
+V4D13,heat_transfer,False,,False,False,False,v4,A,control (original RF),7
+V4D13,mechanical,True,4.4375,False,False,False,v4,A,control (original RF),7
+V4D13,cooling,True,6.239583333333333,False,False,False,v4,A,control (original RF),7
+V4D13,heat_transfer,False,,False,False,False,v4,A,control (original RF),7
+V4D13,mechanical,True,6.21875,False,False,False,v4,A,control (original RF),7
+V4D13,cooling,False,,False,False,False,v4,A,control (original RF),7
+V4D15,heat_transfer,False,,False,False,False,v4,A,control (original RF),7
+V4D15,mechanical,True,12.3125,True,True,False,v4,A,control (original RF),7
+V4D15,cooling,True,4.979166666666667,False,False,False,v4,A,control (original RF),7
+V4D15,cooling,True,6.447916666666667,False,False,False,v4,A,control (original RF),7
+V4D15,mechanical,True,10.802083333333334,True,True,False,v4,A,control (original RF),7
+V4D15,heat_transfer,False,,False,False,False,v4,A,control (original RF),7
+V4D15,cooling,False,,False,False,True,v4,A,control (original RF),7
+V4D16,mechanical,False,,False,False,False,v4,A,control (original RF),7
+V4D16,heat_transfer,True,1.7708333333333333,False,False,False,v4,A,control (original RF),7
+V4D16,cooling,True,8.5625,True,False,False,v4,A,control (original RF),7
+V4D16,mechanical,False,,False,False,False,v4,A,control (original RF),7
+V4D16,heat_transfer,False,,False,False,True,v4,A,control (original RF),7
+V4D16,cooling,False,,False,False,False,v4,A,control (original RF),7
+V4D16,cooling,False,,False,False,False,v4,A,control (original RF),7
+V4D16,heat_transfer,False,,False,False,False,v4,A,control (original RF),7
+V4D16,mechanical,True,11.625,True,True,False,v4,A,control (original RF),7
+V4D19,mechanical,False,,False,False,False,v4,A,control (original RF),7
+V4D19,heat_transfer,False,,False,False,False,v4,A,control (original RF),7
+V4D19,mechanical,True,1.625,False,False,False,v4,A,control (original RF),7
+V4D19,cooling,False,,False,False,True,v4,A,control (original RF),7
+V4D19,cooling,True,2.5416666666666665,False,False,False,v4,A,control (original RF),7
+V4D19,mechanical,True,12.260416666666666,True,True,False,v4,A,control (original RF),7
+V4D19,heat_transfer,False,,False,False,False,v4,A,control (original RF),7
+V4D19,heat_transfer,False,,False,False,False,v4,A,control (original RF),7
+V4D01,mechanical,False,,False,False,False,v4,A,control (original RF),7
+V4D01,cooling,True,13.375,True,True,False,v4,A,control (original RF),7
+V4D01,mechanical,True,12.71875,True,True,True,v4,A,control (original RF),7
+V4D01,cooling,True,7.052083333333333,True,False,True,v4,A,control (original RF),7
+V4D01,heat_transfer,True,9.4375,True,False,True,v4,A,control (original RF),7
+V4D01,heat_transfer,True,2.5104166666666665,False,False,False,v4,A,control (original RF),7
+V4D08,cooling,True,12.71875,True,True,True,v4,A,control (original RF),7
+V4D08,heat_transfer,True,13.75,True,True,True,v4,A,control (original RF),7
+V4D08,cooling,True,1.21875,False,False,True,v4,A,control (original RF),7
+V4D08,heat_transfer,True,11.104166666666666,True,True,True,v4,A,control (original RF),7
+V4D08,mechanical,True,10.25,True,True,True,v4,A,control (original RF),7
+V4D08,cooling,False,,False,False,False,v4,A,control (original RF),7
+V4D09,mechanical,True,6.84375,False,False,False,v4,A,control (original RF),7
+V4D09,heat_transfer,True,7.979166666666667,True,False,True,v4,A,control (original RF),7
+V4D09,heat_transfer,True,12.208333333333334,True,True,True,v4,A,control (original RF),7
+V4D09,mechanical,True,8.40625,True,False,True,v4,A,control (original RF),7
+V4D09,cooling,True,12.166666666666666,True,True,False,v4,A,control (original RF),7
+V4D09,heat_transfer,True,13.447916666666666,True,True,False,v4,A,control (original RF),7
+V4D11,mechanical,True,9.21875,True,False,True,v4,A,control (original RF),7
+V4D11,cooling,True,6.46875,False,False,True,v4,A,control (original RF),7
+V4D11,mechanical,True,13.34375,True,True,True,v4,A,control (original RF),7
+V4D11,cooling,True,12.052083333333334,True,True,True,v4,A,control (original RF),7
+V4D11,heat_transfer,True,1.84375,False,False,False,v4,A,control (original RF),7
+V4D11,cooling,True,6.854166666666667,False,False,False,v4,A,control (original RF),7
+V4D18,cooling,True,13.78125,True,True,True,v4,A,control (original RF),7
+V4D18,cooling,True,13.052083333333334,True,True,True,v4,A,control (original RF),7
+V4D18,mechanical,True,13.697916666666666,True,True,True,v4,A,control (original RF),7
+V4D18,heat_transfer,True,7.53125,True,False,True,v4,A,control (original RF),7
+V4D18,cooling,True,10.90625,True,True,True,v4,A,control (original RF),7
+V4D18,heat_transfer,False,,False,False,True,v4,A,control (original RF),7
+V4D20,cooling,True,7.927083333333333,True,False,False,v4,A,control (original RF),7
+V4D20,heat_transfer,False,,False,False,False,v4,A,control (original RF),7
+V4D20,mechanical,True,13.458333333333334,True,True,True,v4,A,control (original RF),7
+V4D20,cooling,True,6.677083333333333,False,False,True,v4,A,control (original RF),7
+V4D20,heat_transfer,True,5.729166666666667,False,False,True,v4,A,control (original RF),7
+V4D20,heat_transfer,True,12.083333333333334,True,True,True,v4,A,control (original RF),7
+V4D02,mechanical,True,12.416666666666666,True,True,False,v4,A,control (original RF),7
+V4D02,cooling,True,7.354166666666667,True,False,False,v4,A,control (original RF),7
+V4D02,heat_transfer,False,,False,False,False,v4,A,control (original RF),7
+V4D02,cooling,True,6.208333333333333,False,False,False,v4,A,control (original RF),7
+V4D06,heat_transfer,False,,False,False,False,v4,A,control (original RF),7
+V4D06,cooling,True,5.927083333333333,False,False,True,v4,A,control (original RF),7
+V4D06,mechanical,True,5.510416666666667,False,False,True,v4,A,control (original RF),7
+V4D06,heat_transfer,True,7.104166666666667,True,False,True,v4,A,control (original RF),7
+V4D07,cooling,False,,False,False,False,v4,A,control (original RF),7
+V4D07,mechanical,True,4.864583333333333,False,False,False,v4,A,control (original RF),7
+V4D07,heat_transfer,True,4.302083333333333,False,False,False,v4,A,control (original RF),7
+V4D07,cooling,True,9.65625,True,False,True,v4,A,control (original RF),7
+V4D14,heat_transfer,False,,False,False,False,v4,A,control (original RF),7
+V4D14,mechanical,True,0.71875,False,False,True,v4,A,control (original RF),7
+V4D14,cooling,True,9.083333333333334,True,False,False,v4,A,control (original RF),7
+V4D17,cooling,True,1.7708333333333333,False,False,False,v4,A,control (original RF),7
+V4D17,heat_transfer,True,9.395833333333334,True,False,False,v4,A,control (original RF),7
+V4D17,mechanical,False,,False,False,False,v4,A,control (original RF),7
+V4D17,heat_transfer,False,,False,False,False,v4,A,control (original RF),7
+V4D17,mechanical,True,9.604166666666666,True,False,False,v4,A,control (original RF),7
+V4D23,cooling,True,7.21875,True,False,True,v4,A,control (original RF),7
+V4D23,mechanical,True,11.03125,True,True,True,v4,A,control (original RF),7
+V4D23,heat_transfer,True,4.270833333333333,False,False,True,v4,A,control (original RF),7
+V4D23,cooling,True,7.03125,True,False,True,v4,A,control (original RF),7
+V4D23,mechanical,True,2.7395833333333335,False,False,True,v4,A,control (original RF),7
+V4D03,heat_transfer,False,,False,False,False,v4,A,control (original RF),7
+V4D03,cooling,True,4.083333333333333,False,False,False,v4,A,control (original RF),7
+V4D10,heat_transfer,True,1.5208333333333333,False,False,False,v4,A,control (original RF),7
+V4D12,cooling,True,9.625,True,False,False,v4,A,control (original RF),7
+V4D12,heat_transfer,False,,False,False,False,v4,A,control (original RF),7
+V4D21,cooling,True,10.177083333333334,True,True,True,v4,A,control (original RF),7
+V4D21,cooling,True,2.90625,False,False,False,v4,A,control (original RF),7
+V4D22,cooling,True,12.052083333333334,True,True,False,v4,A,control (original RF),7
+V4D22,heat_transfer,True,1.6666666666666667,False,False,True,v4,A,control (original RF),7
+V4D24,heat_transfer,True,9.34375,True,False,False,v4,A,control (original RF),7
+V4D24,heat_transfer,False,,False,False,False,v4,A,control (original RF),7
+V4D24,mechanical,True,9.364583333333334,True,False,True,v4,A,control (original RF),7
+V4D04,mechanical,False,,False,False,False,v4,A,final (RF + degradation features),14
+V4D04,cooling,False,,False,False,True,v4,A,final (RF + degradation features),14
+V4D04,heat_transfer,True,5.645833333333333,False,False,False,v4,A,final (RF + degradation features),14
+V4D04,mechanical,True,12.75,True,True,False,v4,A,final (RF + degradation features),14
+V4D04,heat_transfer,False,,False,False,False,v4,A,final (RF + degradation features),14
+V4D04,cooling,False,,False,False,False,v4,A,final (RF + degradation features),14
+V4D04,heat_transfer,False,,False,False,False,v4,A,final (RF + degradation features),14
+V4D04,cooling,True,0.78125,False,False,False,v4,A,final (RF + degradation features),14
+V4D05,mechanical,True,4.427083333333333,False,False,False,v4,A,final (RF + degradation features),14
+V4D05,cooling,True,3.4479166666666665,False,False,False,v4,A,final (RF + degradation features),14
+V4D05,mechanical,False,,False,False,False,v4,A,final (RF + degradation features),14
+V4D05,heat_transfer,False,,False,False,False,v4,A,final (RF + degradation features),14
+V4D05,cooling,True,5.25,False,False,False,v4,A,final (RF + degradation features),14
+V4D05,mechanical,True,7.229166666666667,True,False,False,v4,A,final (RF + degradation features),14
+V4D05,heat_transfer,False,,False,False,False,v4,A,final (RF + degradation features),14
+V4D13,mechanical,True,3.7395833333333335,False,False,False,v4,A,final (RF + degradation features),14
+V4D13,cooling,True,8.927083333333334,True,False,False,v4,A,final (RF + degradation features),14
+V4D13,heat_transfer,False,,False,False,False,v4,A,final (RF + degradation features),14
+V4D13,mechanical,True,4.5,False,False,False,v4,A,final (RF + degradation features),14
+V4D13,cooling,True,7.6875,True,False,False,v4,A,final (RF + degradation features),14
+V4D13,heat_transfer,False,,False,False,False,v4,A,final (RF + degradation features),14
+V4D13,mechanical,True,6.75,False,False,False,v4,A,final (RF + degradation features),14
+V4D13,cooling,False,,False,False,False,v4,A,final (RF + degradation features),14
+V4D15,heat_transfer,True,9.927083333333334,True,False,False,v4,A,final (RF + degradation features),14
+V4D15,mechanical,True,2.59375,False,False,False,v4,A,final (RF + degradation features),14
+V4D15,cooling,True,3.875,False,False,False,v4,A,final (RF + degradation features),14
+V4D15,cooling,True,2.1458333333333335,False,False,False,v4,A,final (RF + degradation features),14
+V4D15,mechanical,True,8.583333333333334,True,False,False,v4,A,final (RF + degradation features),14
+V4D15,heat_transfer,False,,False,False,False,v4,A,final (RF + degradation features),14
+V4D15,cooling,True,0.09375,False,False,False,v4,A,final (RF + degradation features),14
+V4D16,mechanical,True,0.25,False,False,False,v4,A,final (RF + degradation features),14
+V4D16,heat_transfer,True,0.8020833333333334,False,False,True,v4,A,final (RF + degradation features),14
+V4D16,cooling,True,9.75,True,False,False,v4,A,final (RF + degradation features),14
+V4D16,mechanical,False,,False,False,False,v4,A,final (RF + degradation features),14
+V4D16,heat_transfer,True,4.791666666666667,False,False,False,v4,A,final (RF + degradation features),14
+V4D16,cooling,True,2.9270833333333335,False,False,False,v4,A,final (RF + degradation features),14
+V4D16,cooling,True,1.5729166666666667,False,False,False,v4,A,final (RF + degradation features),14
+V4D16,heat_transfer,False,,False,False,False,v4,A,final (RF + degradation features),14
+V4D16,mechanical,True,9.604166666666666,True,False,False,v4,A,final (RF + degradation features),14
+V4D19,mechanical,False,,False,False,False,v4,A,final (RF + degradation features),14
+V4D19,heat_transfer,True,12.604166666666666,True,True,False,v4,A,final (RF + degradation features),14
+V4D19,mechanical,True,3.7916666666666665,False,False,False,v4,A,final (RF + degradation features),14
+V4D19,cooling,False,,False,False,False,v4,A,final (RF + degradation features),14
+V4D19,cooling,True,6.729166666666667,False,False,False,v4,A,final (RF + degradation features),14
+V4D19,mechanical,True,6.708333333333333,False,False,False,v4,A,final (RF + degradation features),14
+V4D19,heat_transfer,False,,False,False,False,v4,A,final (RF + degradation features),14
+V4D19,heat_transfer,False,,False,False,False,v4,A,final (RF + degradation features),14
+V4D01,mechanical,False,,False,False,True,v4,A,final (RF + degradation features),14
+V4D01,cooling,True,13.791666666666666,True,True,False,v4,A,final (RF + degradation features),14
+V4D01,mechanical,True,1.8645833333333333,False,False,True,v4,A,final (RF + degradation features),14
+V4D01,cooling,True,4.875,False,False,True,v4,A,final (RF + degradation features),14
+V4D01,heat_transfer,True,1.4895833333333333,False,False,True,v4,A,final (RF + degradation features),14
+V4D01,heat_transfer,True,0.5208333333333334,False,False,True,v4,A,final (RF + degradation features),14
+V4D08,cooling,True,2.3125,False,False,True,v4,A,final (RF + degradation features),14
+V4D08,heat_transfer,True,7.041666666666667,True,False,True,v4,A,final (RF + degradation features),14
+V4D08,cooling,True,0.5416666666666666,False,False,True,v4,A,final (RF + degradation features),14
+V4D08,heat_transfer,True,3.9895833333333335,False,False,True,v4,A,final (RF + degradation features),14
+V4D08,mechanical,True,13.125,True,True,True,v4,A,final (RF + degradation features),14
+V4D08,cooling,True,9.8125,True,False,False,v4,A,final (RF + degradation features),14
+V4D09,mechanical,True,6.010416666666667,False,False,False,v4,A,final (RF + degradation features),14
+V4D09,heat_transfer,True,2.625,False,False,True,v4,A,final (RF + degradation features),14
+V4D09,heat_transfer,True,7.822916666666667,True,False,False,v4,A,final (RF + degradation features),14
+V4D09,mechanical,True,12.541666666666666,True,True,False,v4,A,final (RF + degradation features),14
+V4D09,cooling,True,2.3020833333333335,False,False,True,v4,A,final (RF + degradation features),14
+V4D09,heat_transfer,True,9.614583333333334,True,False,True,v4,A,final (RF + degradation features),14
+V4D11,mechanical,True,1.3854166666666667,False,False,True,v4,A,final (RF + degradation features),14
+V4D11,cooling,True,8.96875,True,False,True,v4,A,final (RF + degradation features),14
+V4D11,mechanical,True,6.65625,False,False,True,v4,A,final (RF + degradation features),14
+V4D11,cooling,True,8.5625,True,False,False,v4,A,final (RF + degradation features),14
+V4D11,heat_transfer,True,3.3125,False,False,False,v4,A,final (RF + degradation features),14
+V4D11,cooling,True,7.09375,True,False,False,v4,A,final (RF + degradation features),14
+V4D18,cooling,True,11.010416666666666,True,True,False,v4,A,final (RF + degradation features),14
+V4D18,cooling,True,10.885416666666666,True,True,True,v4,A,final (RF + degradation features),14
+V4D18,mechanical,True,11.03125,True,True,False,v4,A,final (RF + degradation features),14
+V4D18,heat_transfer,True,9.875,True,False,False,v4,A,final (RF + degradation features),14
+V4D18,cooling,True,4.822916666666667,False,False,True,v4,A,final (RF + degradation features),14
+V4D18,heat_transfer,False,,False,False,True,v4,A,final (RF + degradation features),14
+V4D20,cooling,True,7.09375,True,False,False,v4,A,final (RF + degradation features),14
+V4D20,heat_transfer,False,,False,False,False,v4,A,final (RF + degradation features),14
+V4D20,mechanical,True,9.614583333333334,True,False,True,v4,A,final (RF + degradation features),14
+V4D20,cooling,True,9.197916666666666,True,False,True,v4,A,final (RF + degradation features),14
+V4D20,heat_transfer,True,8.458333333333334,True,False,False,v4,A,final (RF + degradation features),14
+V4D20,heat_transfer,True,2.6770833333333335,False,False,True,v4,A,final (RF + degradation features),14
+V4D02,mechanical,True,3.8958333333333335,False,False,True,v4,A,final (RF + degradation features),14
+V4D02,cooling,True,11.864583333333334,True,True,False,v4,A,final (RF + degradation features),14
+V4D02,heat_transfer,False,,False,False,False,v4,A,final (RF + degradation features),14
+V4D02,cooling,True,1.9270833333333333,False,False,True,v4,A,final (RF + degradation features),14
+V4D06,heat_transfer,False,,False,False,True,v4,A,final (RF + degradation features),14
+V4D06,cooling,True,5.385416666666667,False,False,False,v4,A,final (RF + degradation features),14
+V4D06,mechanical,True,0.9479166666666666,False,False,False,v4,A,final (RF + degradation features),14
+V4D06,heat_transfer,True,4.802083333333333,False,False,False,v4,A,final (RF + degradation features),14
+V4D07,cooling,True,0.84375,False,False,True,v4,A,final (RF + degradation features),14
+V4D07,mechanical,True,4.59375,False,False,False,v4,A,final (RF + degradation features),14
+V4D07,heat_transfer,True,9.166666666666666,True,False,False,v4,A,final (RF + degradation features),14
+V4D07,cooling,True,9.645833333333334,True,False,True,v4,A,final (RF + degradation features),14
+V4D14,heat_transfer,True,1.8020833333333333,False,False,False,v4,A,final (RF + degradation features),14
+V4D14,mechanical,False,,False,False,True,v4,A,final (RF + degradation features),14
+V4D14,cooling,True,13.46875,True,True,False,v4,A,final (RF + degradation features),14
+V4D17,cooling,True,1.78125,False,False,False,v4,A,final (RF + degradation features),14
+V4D17,heat_transfer,True,12.208333333333334,True,True,True,v4,A,final (RF + degradation features),14
+V4D17,mechanical,False,,False,False,False,v4,A,final (RF + degradation features),14
+V4D17,heat_transfer,True,0.10416666666666667,False,False,True,v4,A,final (RF + degradation features),14
+V4D17,mechanical,True,10.072916666666666,True,True,False,v4,A,final (RF + degradation features),14
+V4D23,cooling,True,0.6770833333333334,False,False,True,v4,A,final (RF + degradation features),14
+V4D23,mechanical,True,12.229166666666666,True,True,False,v4,A,final (RF + degradation features),14
+V4D23,heat_transfer,True,9.135416666666666,True,False,True,v4,A,final (RF + degradation features),14
+V4D23,cooling,True,12.34375,True,True,False,v4,A,final (RF + degradation features),14
+V4D23,mechanical,True,2.25,False,False,False,v4,A,final (RF + degradation features),14
+V4D03,heat_transfer,True,2.78125,False,False,True,v4,A,final (RF + degradation features),14
+V4D03,cooling,True,4.770833333333333,False,False,False,v4,A,final (RF + degradation features),14
+V4D10,heat_transfer,True,11.510416666666666,True,True,False,v4,A,final (RF + degradation features),14
+V4D12,cooling,True,9.927083333333334,True,False,False,v4,A,final (RF + degradation features),14
+V4D12,heat_transfer,True,1.0,False,False,False,v4,A,final (RF + degradation features),14
+V4D21,cooling,True,5.489583333333333,False,False,True,v4,A,final (RF + degradation features),14
+V4D21,cooling,True,2.40625,False,False,False,v4,A,final (RF + degradation features),14
+V4D22,cooling,True,12.177083333333334,True,True,False,v4,A,final (RF + degradation features),14
+V4D22,heat_transfer,True,2.71875,False,False,True,v4,A,final (RF + degradation features),14
+V4D24,heat_transfer,True,13.927083333333334,True,True,False,v4,A,final (RF + degradation features),14
+V4D24,heat_transfer,False,,False,False,False,v4,A,final (RF + degradation features),14
+V4D24,mechanical,True,5.145833333333333,False,False,True,v4,A,final (RF + degradation features),14
+V4D04,mechanical,True,1.3020833333333333,False,False,False,v4,A,final (RF + degradation features),7
+V4D04,cooling,False,,False,False,True,v4,A,final (RF + degradation features),7
+V4D04,heat_transfer,True,6.520833333333333,False,False,False,v4,A,final (RF + degradation features),7
+V4D04,mechanical,True,12.84375,True,True,False,v4,A,final (RF + degradation features),7
+V4D04,heat_transfer,False,,False,False,False,v4,A,final (RF + degradation features),7
+V4D04,cooling,True,0.14583333333333334,False,False,True,v4,A,final (RF + degradation features),7
+V4D04,heat_transfer,True,0.4895833333333333,False,False,False,v4,A,final (RF + degradation features),7
+V4D04,cooling,True,1.8020833333333333,False,False,False,v4,A,final (RF + degradation features),7
+V4D05,mechanical,True,4.427083333333333,False,False,False,v4,A,final (RF + degradation features),7
+V4D05,cooling,True,4.96875,False,False,False,v4,A,final (RF + degradation features),7
+V4D05,mechanical,False,,False,False,False,v4,A,final (RF + degradation features),7
+V4D05,heat_transfer,False,,False,False,False,v4,A,final (RF + degradation features),7
+V4D05,cooling,True,5.364583333333333,False,False,False,v4,A,final (RF + degradation features),7
+V4D05,mechanical,True,12.208333333333334,True,True,False,v4,A,final (RF + degradation features),7
+V4D05,heat_transfer,False,,False,False,False,v4,A,final (RF + degradation features),7
+V4D13,mechanical,True,3.9166666666666665,False,False,False,v4,A,final (RF + degradation features),7
+V4D13,cooling,True,9.541666666666666,True,False,False,v4,A,final (RF + degradation features),7
+V4D13,heat_transfer,False,,False,False,False,v4,A,final (RF + degradation features),7
+V4D13,mechanical,True,4.75,False,False,False,v4,A,final (RF + degradation features),7
+V4D13,cooling,True,7.885416666666667,True,False,False,v4,A,final (RF + degradation features),7
+V4D13,heat_transfer,True,8.09375,True,False,False,v4,A,final (RF + degradation features),7
+V4D13,mechanical,True,7.885416666666667,True,False,False,v4,A,final (RF + degradation features),7
+V4D13,cooling,False,,False,False,False,v4,A,final (RF + degradation features),7
+V4D15,heat_transfer,True,7.5625,True,False,True,v4,A,final (RF + degradation features),7
+V4D15,mechanical,True,10.114583333333334,True,True,False,v4,A,final (RF + degradation features),7
+V4D15,cooling,True,5.020833333333333,False,False,False,v4,A,final (RF + degradation features),7
+V4D15,cooling,True,5.739583333333333,False,False,True,v4,A,final (RF + degradation features),7
+V4D15,mechanical,True,9.322916666666666,True,False,False,v4,A,final (RF + degradation features),7
+V4D15,heat_transfer,False,,False,False,False,v4,A,final (RF + degradation features),7
+V4D15,cooling,True,0.7916666666666666,False,False,True,v4,A,final (RF + degradation features),7
+V4D16,mechanical,True,0.3958333333333333,False,False,False,v4,A,final (RF + degradation features),7
+V4D16,heat_transfer,True,7.802083333333333,True,False,True,v4,A,final (RF + degradation features),7
+V4D16,cooling,True,10.958333333333334,True,True,False,v4,A,final (RF + degradation features),7
+V4D16,mechanical,False,,False,False,True,v4,A,final (RF + degradation features),7
+V4D16,heat_transfer,True,4.802083333333333,False,False,True,v4,A,final (RF + degradation features),7
+V4D16,cooling,True,4.78125,False,False,False,v4,A,final (RF + degradation features),7
+V4D16,cooling,True,2.1979166666666665,False,False,False,v4,A,final (RF + degradation features),7
+V4D16,heat_transfer,False,,False,False,False,v4,A,final (RF + degradation features),7
+V4D16,mechanical,True,11.0625,True,True,False,v4,A,final (RF + degradation features),7
+V4D19,mechanical,False,,False,False,False,v4,A,final (RF + degradation features),7
+V4D19,heat_transfer,True,10.9375,True,True,True,v4,A,final (RF + degradation features),7
+V4D19,mechanical,True,5.145833333333333,False,False,False,v4,A,final (RF + degradation features),7
+V4D19,cooling,False,,False,False,False,v4,A,final (RF + degradation features),7
+V4D19,cooling,True,7.270833333333333,True,False,False,v4,A,final (RF + degradation features),7
+V4D19,mechanical,True,6.729166666666667,False,False,False,v4,A,final (RF + degradation features),7
+V4D19,heat_transfer,True,0.8333333333333334,False,False,False,v4,A,final (RF + degradation features),7
+V4D19,heat_transfer,False,,False,False,False,v4,A,final (RF + degradation features),7
+V4D01,mechanical,False,,False,False,True,v4,A,final (RF + degradation features),7
+V4D01,cooling,True,13.78125,True,True,False,v4,A,final (RF + degradation features),7
+V4D01,mechanical,True,9.0625,True,False,True,v4,A,final (RF + degradation features),7
+V4D01,cooling,True,11.947916666666666,True,True,True,v4,A,final (RF + degradation features),7
+V4D01,heat_transfer,True,8.447916666666666,True,False,True,v4,A,final (RF + degradation features),7
+V4D01,heat_transfer,True,7.458333333333333,True,False,True,v4,A,final (RF + degradation features),7
+V4D08,cooling,True,12.385416666666666,True,True,True,v4,A,final (RF + degradation features),7
+V4D08,heat_transfer,True,12.166666666666666,True,True,True,v4,A,final (RF + degradation features),7
+V4D08,cooling,True,0.4583333333333333,False,False,True,v4,A,final (RF + degradation features),7
+V4D08,heat_transfer,True,11.114583333333334,True,True,True,v4,A,final (RF + degradation features),7
+V4D08,mechanical,True,12.114583333333334,True,True,True,v4,A,final (RF + degradation features),7
+V4D08,cooling,True,8.916666666666666,True,False,False,v4,A,final (RF + degradation features),7
+V4D09,mechanical,True,6.510416666666667,False,False,False,v4,A,final (RF + degradation features),7
+V4D09,heat_transfer,True,9.760416666666666,True,False,True,v4,A,final (RF + degradation features),7
+V4D09,heat_transfer,True,6.895833333333333,False,False,False,v4,A,final (RF + degradation features),7
+V4D09,mechanical,True,12.791666666666666,True,True,False,v4,A,final (RF + degradation features),7
+V4D09,cooling,True,8.208333333333334,True,False,True,v4,A,final (RF + degradation features),7
+V4D09,heat_transfer,True,13.3125,True,True,True,v4,A,final (RF + degradation features),7
+V4D11,mechanical,True,8.885416666666666,True,False,True,v4,A,final (RF + degradation features),7
+V4D11,cooling,True,8.458333333333334,True,False,True,v4,A,final (RF + degradation features),7
+V4D11,mechanical,True,13.46875,True,True,True,v4,A,final (RF + degradation features),7
+V4D11,cooling,True,8.739583333333334,True,False,False,v4,A,final (RF + degradation features),7
+V4D11,heat_transfer,True,3.6145833333333335,False,False,False,v4,A,final (RF + degradation features),7
+V4D11,cooling,True,7.052083333333333,True,False,False,v4,A,final (RF + degradation features),7
+V4D18,cooling,True,10.46875,True,True,False,v4,A,final (RF + degradation features),7
+V4D18,cooling,True,10.1875,True,True,True,v4,A,final (RF + degradation features),7
+V4D18,mechanical,True,9.416666666666666,True,False,False,v4,A,final (RF + degradation features),7
+V4D18,heat_transfer,True,11.552083333333334,True,True,False,v4,A,final (RF + degradation features),7
+V4D18,cooling,True,11.760416666666666,True,True,True,v4,A,final (RF + degradation features),7
+V4D18,heat_transfer,True,0.041666666666666664,False,False,True,v4,A,final (RF + degradation features),7
+V4D20,cooling,True,7.59375,True,False,False,v4,A,final (RF + degradation features),7
+V4D20,heat_transfer,False,,False,False,False,v4,A,final (RF + degradation features),7
+V4D20,mechanical,True,9.541666666666666,True,False,True,v4,A,final (RF + degradation features),7
+V4D20,cooling,True,9.197916666666666,True,False,True,v4,A,final (RF + degradation features),7
+V4D20,heat_transfer,True,7.40625,True,False,False,v4,A,final (RF + degradation features),7
+V4D20,heat_transfer,True,8.677083333333334,True,False,True,v4,A,final (RF + degradation features),7
+V4D02,mechanical,True,10.729166666666666,True,True,True,v4,A,final (RF + degradation features),7
+V4D02,cooling,True,11.666666666666666,True,True,False,v4,A,final (RF + degradation features),7
+V4D02,heat_transfer,False,,False,False,False,v4,A,final (RF + degradation features),7
+V4D02,cooling,True,8.604166666666666,True,False,True,v4,A,final (RF + degradation features),7
+V4D06,heat_transfer,False,,False,False,True,v4,A,final (RF + degradation features),7
+V4D06,cooling,True,5.489583333333333,False,False,False,v4,A,final (RF + degradation features),7
+V4D06,mechanical,True,1.0,False,False,False,v4,A,final (RF + degradation features),7
+V4D06,heat_transfer,True,5.0,False,False,False,v4,A,final (RF + degradation features),7
+V4D07,cooling,True,1.1145833333333333,False,False,True,v4,A,final (RF + degradation features),7
+V4D07,mechanical,True,4.489583333333333,False,False,False,v4,A,final (RF + degradation features),7
+V4D07,heat_transfer,True,9.114583333333334,True,False,False,v4,A,final (RF + degradation features),7
+V4D07,cooling,True,9.947916666666666,True,False,False,v4,A,final (RF + degradation features),7
+V4D14,heat_transfer,True,1.8958333333333333,False,False,False,v4,A,final (RF + degradation features),7
+V4D14,mechanical,False,,False,False,True,v4,A,final (RF + degradation features),7
+V4D14,cooling,True,11.958333333333334,True,True,False,v4,A,final (RF + degradation features),7
+V4D17,cooling,True,2.09375,False,False,False,v4,A,final (RF + degradation features),7
+V4D17,heat_transfer,True,12.177083333333334,True,True,True,v4,A,final (RF + degradation features),7
+V4D17,mechanical,False,,False,False,False,v4,A,final (RF + degradation features),7
+V4D17,heat_transfer,True,7.291666666666667,True,False,True,v4,A,final (RF + degradation features),7
+V4D17,mechanical,True,10.21875,True,True,False,v4,A,final (RF + degradation features),7
+V4D23,cooling,True,7.552083333333333,True,False,True,v4,A,final (RF + degradation features),7
+V4D23,mechanical,True,11.96875,True,True,False,v4,A,final (RF + degradation features),7
+V4D23,heat_transfer,True,9.197916666666666,True,False,True,v4,A,final (RF + degradation features),7
+V4D23,cooling,True,12.385416666666666,True,True,False,v4,A,final (RF + degradation features),7
+V4D23,mechanical,True,2.4791666666666665,False,False,False,v4,A,final (RF + degradation features),7
+V4D03,heat_transfer,True,9.625,True,False,True,v4,A,final (RF + degradation features),7
+V4D03,cooling,True,4.697916666666667,False,False,False,v4,A,final (RF + degradation features),7
+V4D10,heat_transfer,True,11.427083333333334,True,True,False,v4,A,final (RF + degradation features),7
+V4D12,cooling,True,9.885416666666666,True,False,False,v4,A,final (RF + degradation features),7
+V4D12,heat_transfer,True,0.375,False,False,False,v4,A,final (RF + degradation features),7
+V4D21,cooling,True,4.78125,False,False,True,v4,A,final (RF + degradation features),7
+V4D21,cooling,True,1.3541666666666667,False,False,False,v4,A,final (RF + degradation features),7
+V4D22,cooling,True,12.177083333333334,True,True,False,v4,A,final (RF + degradation features),7
+V4D22,heat_transfer,True,2.6666666666666665,False,False,True,v4,A,final (RF + degradation features),7
+V4D24,heat_transfer,True,13.697916666666666,True,True,False,v4,A,final (RF + degradation features),7
+V4D24,heat_transfer,False,,False,False,False,v4,A,final (RF + degradation features),7
+V4D24,mechanical,True,10.322916666666666,True,True,True,v4,A,final (RF + degradation features),7

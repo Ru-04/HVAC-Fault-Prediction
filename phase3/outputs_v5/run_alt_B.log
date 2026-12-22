@@ -1,0 +1,5 @@
+B plus_degradation__xgb fold 0 2s
+B plus_degradation__xgb fold 1 3s
+B plus_degradation__xgb fold 2 11s
+B plus_degradation__xgb fold 3 14s
+B alternative model evaluated

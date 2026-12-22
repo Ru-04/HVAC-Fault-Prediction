@@ -1,0 +1,13 @@
+variant,system,family,faults,detected,warned_7d,median_lead_days
+A,original Random Forest (Phase 2 frozen),cooling,40,0.95,0.65,8.244791666666666
+A,original Random Forest (Phase 2 frozen),heat_transfer,38,0.6578947368421053,0.23684210526315788,5.072916666666667
+A,original Random Forest (Phase 2 frozen),mechanical,41,0.8048780487804879,0.36585365853658536,6.0
+A,final Random Forest (+ degradation features),cooling,40,0.95,0.65,8.182291666666668
+A,final Random Forest (+ degradation features),heat_transfer,38,0.9736842105263158,0.39473684210526316,5.729166666666667
+A,final Random Forest (+ degradation features),mechanical,41,0.9512195121951219,0.36585365853658536,4.458333333333333
+B,original Random Forest (Phase 2 frozen),cooling,40,0.925,0.55,8.010416666666666
+B,original Random Forest (Phase 2 frozen),heat_transfer,38,0.47368421052631576,0.10526315789473684,4.59375
+B,original Random Forest (Phase 2 frozen),mechanical,41,0.7560975609756098,0.24390243902439024,2.9479166666666665
+B,final Random Forest (+ degradation features),cooling,40,0.975,0.55,7.697916666666667
+B,final Random Forest (+ degradation features),heat_transfer,38,0.7894736842105263,0.21052631578947367,5.125
+B,final Random Forest (+ degradation features),mechanical,41,0.9024390243902439,0.3902439024390244,4.59375

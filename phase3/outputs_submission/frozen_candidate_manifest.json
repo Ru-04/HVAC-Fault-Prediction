@@ -1,0 +1,31 @@
+{
+ "purpose": "frozen Original candidate (A primary, B reported beside it)",
+ "git_head": "afb1a6511b736fa7b49b79e3405ceaa1e112c80d",
+ "files": {
+  "phase3/models/final_rf_A.joblib": "326d3b3af139f1ba6aaccfab45b0d43829cb4c96ed3afadcaf423a895928c596",
+  "phase3/models/final_rf_B.joblib": "d0e4f9365f0f95d77606501586a86da4b96fb0d0f428343046b9ad889df86303",
+  "phase3/models/final_alert_rule_A.json": "3ebb680405c08473956c7fbb7710925f4e76c13873a0c303b48f3943b4b1b8ea",
+  "phase3/models/final_alert_rule_B.json": "cca3ab6a15e1d027e6664442486d987f92bcd4d65164cee2685ccd3132972732",
+  "phase3/models/final_config.json": "ecddab5b5a50cd3e25900c6cabdf93869604c2b5f5d5b369469b68f841e07e46",
+  "phase3/src/final_rf.py": "4c2094aec9cf57ec574ef8f517fc3478bbd1c77707d5deab79de2666844fc684",
+  "phase3/src/p3features.py": "a9ff41c55fbc1c429dbee43164e0a1e3b50233fe821d762f754dacbb943e33b5",
+  "phase3/src/p3run.py": "322d6b4de3aaf075572920c871cda1de24085f14c5ed7d05f9291eabb39b7e9e",
+  "phase3/src/p3common.py": "60840785325519efd6e83c1c6ed2ef3538041a7f2935160e210cda0588fbc437",
+  "phase3/src/p3long.py": "f10fe021d7131b79bb53e32dac97cd7a49c0c2f640ca73cd85817e692f177af7",
+  "phase3/src/p16_alerts.py": "ec92edc363d33742a2e9367769d7404effb91dce44819a0915db937831149bec",
+  "src/generate_fleet.py": "044397772d7a16e7784136dfb92995cb9b9c3e7d512a5858f67adfec99470e22",
+  "src/phase2/feats.py": "98f6f4304eecdfe85d54e11ac619a16f534ceff1ed4f482c7ec1aafec76df624",
+  "src/phase2/models.py": "f1ae249c28df35273c57cb702326de3f51ab153a83bd19098d5cfc1994f34aa8",
+  "src/phase2/alerts.py": "588d6a22ae0242ba85418636ebb2a04835d31fb660c24c87b0ceca873967f341",
+  "src/phase2/fleet.py": "b44cdd301a95aa33227e5af0847a8edc4e090241a6a9d652eebfe56bdfcdbcd3",
+  "src/phase2/fleetio.py": "4bd293378dce3f5aa026c3889aaa53b239f36992c0b7573ba2c36a6cfac6b102",
+  "src/phase2/sealed.py": "bc06b0455a74c387034f79c8c3cbacbc4b1548652d1d68517e1b8510bcfe0064",
+  "experiments/registry/selection.json": "5770cf64fce4f1195008715a66b676a1a92928e3cc79548d286d297f8baf50f7",
+  "experiments/registry/final_freeze.json": "18a7d1eb72b69656c27d8e3e44a4497be76974abfa8b56573b859101c4bb17d0",
+  "experiments/registry/final_seal.json": "8bc5d1ef0052d4c0dcd5f362719e16d012822ad61f6525851a7c0a3871c0d39e",
+  "experiments/registry/final_seal_irregular.json": "744c1b47536192de44bf22ab6275e89c410e358859354212a40fd1340669f221",
+  "requirements.txt": "e10e31a469be8c00a723314110e70d5289929927184de317e94f4b2a60cf6da3",
+  "requirements-lock.txt": "a81d3a35b6b7a5c270306f2f360fcfa906fd80b0e8119205e44d5119720c16a6"
+ },
+ "missing": []
+}

@@ -1,0 +1,35 @@
+   method             issue  injected  removed_or_corrected  flagged_but_kept  missed       total  changed_or_removed
+0      P0            frozen    3969.0                2335.0             657.0   977.0         0.0                 0.0
+1      P0  genuine_readings       0.0                   0.0               0.0     0.0  11221487.0               283.0
+2      P0           invalid     720.0                 720.0               0.0     0.0         0.0                 0.0
+3      P0           missing   33805.0               33805.0               0.0     0.0         0.0                 0.0
+4      P0           outlier    1432.0                1288.0             114.0    30.0         0.0                 0.0
+5      P1            frozen    3969.0                2487.0             818.0   664.0         0.0                 0.0
+6      P1  genuine_readings       0.0                   0.0               0.0     0.0  11221487.0               307.0
+7      P1           invalid     720.0                 720.0               0.0     0.0         0.0                 0.0
+8      P1           missing   33805.0               33805.0               0.0     0.0         0.0                 0.0
+9      P1           outlier    1432.0                1298.0              98.0    36.0         0.0                 0.0
+10     P2            frozen    3969.0                2194.0            1111.0   664.0         0.0                 0.0
+11     P2  genuine_readings       0.0                   0.0               0.0     0.0  11221487.0               307.0
+12     P2           invalid     720.0                 720.0               0.0     0.0         0.0                 0.0
+13     P2           missing   33805.0               33805.0               0.0     0.0         0.0                 0.0
+14     P2           outlier    1432.0                1298.0              98.0    36.0         0.0                 0.0
+15     P3            frozen    3969.0                2194.0            1111.0   664.0         0.0                 0.0
+16     P3  genuine_readings       0.0                   0.0               0.0     0.0  11221487.0               307.0
+17     P3           invalid     720.0                 720.0               0.0     0.0         0.0                 0.0
+18     P3           missing   33805.0               33805.0               0.0     0.0         0.0                 0.0
+19     P3           outlier    1432.0                1298.0              98.0    36.0         0.0                 0.0
+20     P4            frozen    3969.0                2194.0            1111.0   664.0         0.0                 0.0
+21     P4  genuine_readings       0.0                   0.0               0.0     0.0  11221487.0               307.0
+22     P4           invalid     720.0                 720.0               0.0     0.0         0.0                 0.0
+23     P4           missing   33805.0               33805.0               0.0     0.0         0.0                 0.0
+24     P4           outlier    1432.0                1298.0              98.0    36.0         0.0                 0.0
+          mean_abs_error                                                                             
+sensor               COP            Power_kW         Supply_Air_Temp_C         Vibration_mm_s        
+rows_kind    degradation healthy degradation healthy       degradation healthy    degradation healthy
+method                                                                                               
+P0                0.0004  0.0004      0.0503  0.0630            0.0008  0.0007         0.0006  0.0005
+P1                0.0004  0.0004      0.0506  0.0652            0.0008  0.0007         0.0006  0.0005
+P2                0.0004  0.0003      0.0526  0.0511            0.0008  0.0007         0.0005  0.0004
+P3                0.0004  0.0003      0.0526  0.0511            0.0008  0.0007         0.0005  0.0004
+P4                0.0004  0.0003      0.0526  0.0511            0.0008  0.0007         0.0005  0.0004

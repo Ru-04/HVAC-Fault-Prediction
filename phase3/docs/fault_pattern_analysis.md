@@ -1,0 +1,27 @@
+# What the sensors do before a fault (development chillers, both data variants)
+
+Produced by `phase3/src/fault_patterns.py` and `phase3/src/fp_figure.py`; tables in `phase3/outputs/patterns/`; figure `phase3/outputs/report/figures/12_fault_patterns.png`.
+210 labelled faults on the 24 development chillers per variant (faults in a chiller's first 100 days are skipped so that 30 days of history exist). Fault onset times organise the analysis only; they are never a model input.
+
+**What was measured.** The data holds outdoor and indoor temperature, humidity, load, supply and return air temperature, power, COP and vibration. It holds no pressure, flow or current, so those could not be analysed. Every signal is compared with the same chiller's own first 30 healthy days after removing what load and weather explain, so a load change alone does not appear as a pattern. For each signal and each window before onset (30–22, 21–15, 14–8 and 7–1 days) the table gives the AUC of fault windows against healthy windows of the same length (0.5 = no information).
+
+## Findings
+
+1. **Almost nothing is visible more than two weeks ahead.** With all faults pooled, AUC is 0.45–0.59 for every signal at 30–22, 21–15 and 14–8 days, and 0.54–0.76 in the last 7 days. This matches the earlier Phase 3 detectability study (window AUC ≈ .54–.63 at 14 days, .57–.67 at 7 days, .84–.89 at 1 day). The task's "7–30 days ahead" goal is therefore limited by the data itself, not only by the model.
+2. **Precursors depend on the fault family.**
+   - *Mechanical faults (73):* vibration level and vibration variability are the earliest and strongest signal. AUC is 0.56–0.59 at 30–22 days, 0.63–0.64 at 21–15, 0.70–0.72 at 14–8 and 0.95–0.96 in the last 7 days. In 70 % of mechanical faults vibration rises gradually. In 88 % of chillers with a mechanical fault the median vibration over the last 7 days exceeds the 90th percentile of healthy weeks. Temperatures barely move.
+   - *Cooling faults (68):* indoor temperature (0.66 at 21–15 days, 0.78 at 14–8, 0.97 in the last 7) and supply air temperature (0.57, 0.69, 0.89) rise gradually in 78 % (indoor) and 69 % (supply) of events. Capacity drop is strong in variant A (0.74 at 14–8, 0.96 last 7 days) but not in variant B (about 0.5), so it is not a consistent precursor.
+   - *Heat-transfer faults (73):* efficiency loss (COP below expectation) and capacity/power excess. Efficiency loss reaches 0.59–0.60 at 14–8 days and 0.85–0.86 in the last 7. Their precursors are shorter and weaker than the other two families.
+3. **Where each signal first helps (AUC ≥ 0.60 continuously back from day −7).** Vibration level and variability in mechanical faults and indoor temperature in cooling faults reach back to the 21–15 day window. Supply temperature in cooling faults reaches back to 14–8 days (it fails the 0.60 criterion at 21–15). Everything else (efficiency loss, power, capacity, vibration in the other families) helps only in the last 7 days.
+4. **Gradual or sudden.** For the family's own main signal, 50–70 % of faults show a gradual rise over 30 days. A late jump (large change only in the final 7 days) is less common (3–18 %). Capacity drop is flat before mechanical faults.
+5. **Instability.** Vibration variability rises together with vibration level before mechanical faults (similar AUC), so it adds confirmation but little extra lead time.
+6. **Co-movement.** On average 2.5–3.7 of the nine signals sit more than one healthy standard deviation above normal in the last 14 days before a fault, rising to 3.2–4.4 in the last 7 days; cooling faults show the most agreement. The model can therefore use agreement between signals (count and sum of elevated signals).
+7. **Consistency across chillers.** In the last 7 days the family's main signal is elevated above the healthy 90th percentile in the median chiller for 88 % (vibration, mechanical), 100 % (indoor temperature, cooling), 71 % (supply temperature, cooling), 62 % (efficiency loss, heat transfer). At 14–8 days these shares fall to 46 %, 67 %, 29 % and 17 %: the early pattern appears in some chillers only.
+8. **What load alone does.** The raw supply–return temperature difference goes the wrong way before faults (AUC 0.40–0.45 in the last 7 days; it falls as load falls). Load-adjusted, it is a weak signal (0.54–0.67). Raw supply–return difference is therefore not used as a feature; only the load-adjusted residual is.
+9. **Variants.** The A and B data differ only in how load is generated. Conclusions are the same except for capacity drop (A only) and power excess (stronger in B for heat-transfer faults).
+
+## What this means for the Random Forest
+
+- Windows longer than 7 days can only help for vibration (mechanical) and indoor / supply temperature (cooling). Rolling 14- and 30-day means, variability, upper tail, slope, recent-versus-long-run difference and signal agreement are added for the eight evidence-supported signals (not for the raw dT, humidity or outdoor temperature, which showed no early change).
+- Expectations: a gain in early warning for mechanical and cooling faults, little for heat-transfer faults, and no gain beyond 14 days. The figure for the model is in `phase3/docs/final_comparison.md`.
+- Limits of this analysis: it uses the 210 development faults; AUCs at 30–22 days sit near chance, so small differences between signals there are noise; healthy comparison windows include harmless disturbances that imitate faults (kept on purpose, because a deployed model sees them).

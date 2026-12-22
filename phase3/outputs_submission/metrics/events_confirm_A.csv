@@ -1,0 +1,436 @@
+chiller,type,detected,lead_days,early7,lead_ge10,alert_30d_before_ge14,system,split,alert_expiry_days,threshold_source,set,group,variant
+IRD01,cooling,True,13.15625,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD01,mechanical,True,11.5625,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD01,heat_transfer,True,4.03125,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD01,cooling,True,7.625,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD01,mechanical,True,10.291666666666666,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD01,heat_transfer,True,0.3958333333333333,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD01,mechanical,True,10.03125,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD02,mechanical,True,2.4791666666666665,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD02,heat_transfer,False,,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD02,cooling,True,7.46875,True,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD02,heat_transfer,True,10.354166666666666,True,True,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD02,mechanical,True,9.229166666666666,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD02,cooling,True,3.2083333333333335,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD02,heat_transfer,True,1.9895833333333333,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD02,mechanical,True,2.3958333333333335,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD02,cooling,True,12.739583333333334,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD02,heat_transfer,True,11.302083333333334,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD02,cooling,True,7.364583333333333,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD03,mechanical,True,11.291666666666666,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD03,cooling,True,6.104166666666667,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD03,heat_transfer,True,4.510416666666667,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD03,mechanical,True,11.302083333333334,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD03,cooling,True,7.5,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD03,heat_transfer,True,2.34375,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD04,mechanical,True,13.635416666666666,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD04,cooling,True,7.135416666666667,True,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD04,heat_transfer,True,6.833333333333333,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD04,mechanical,True,3.5520833333333335,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD04,heat_transfer,False,,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD04,cooling,True,8.5,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD04,cooling,True,9.197916666666666,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD05,mechanical,True,13.083333333333334,True,True,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD05,heat_transfer,True,9.864583333333334,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD05,cooling,True,11.072916666666666,True,True,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD05,mechanical,True,8.864583333333334,True,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD05,heat_transfer,True,13.34375,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD05,cooling,True,3.1354166666666665,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD06,mechanical,True,4.75,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD06,cooling,True,5.083333333333333,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD06,heat_transfer,True,5.416666666666667,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD06,heat_transfer,True,7.989583333333333,True,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD06,cooling,True,4.458333333333333,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD06,mechanical,True,6.041666666666667,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD06,cooling,True,10.010416666666666,True,True,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD06,heat_transfer,True,12.333333333333334,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD07,cooling,True,0.65625,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD07,mechanical,True,5.302083333333333,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD07,heat_transfer,True,9.541666666666666,True,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD07,heat_transfer,True,3.5625,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD07,cooling,False,,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD07,mechanical,True,11.40625,True,True,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD07,cooling,True,4.989583333333333,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD08,mechanical,True,8.09375,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD08,cooling,True,11.21875,True,True,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD08,heat_transfer,True,9.375,True,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD08,mechanical,True,11.583333333333334,True,True,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+IRD08,heat_transfer,True,5.489583333333333,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,irregular_dev,irregular schedule,A
+MEM01,heat_transfer,False,,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM01,mechanical,True,2.3854166666666665,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM01,cooling,True,13.979166666666666,True,True,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM01,cooling,True,4.104166666666667,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM01,heat_transfer,True,5.177083333333333,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM01,mechanical,True,6.770833333333333,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM01,mechanical,True,8.3125,True,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM01,heat_transfer,True,5.572916666666667,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM01,cooling,True,6.96875,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM01,cooling,True,12.8125,True,True,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM01,mechanical,True,3.0104166666666665,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM01,heat_transfer,False,,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM02,cooling,True,7.135416666666667,True,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM02,heat_transfer,True,5.354166666666667,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM02,mechanical,True,11.75,True,True,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM02,heat_transfer,False,,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM02,mechanical,True,8.15625,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM02,cooling,True,8.302083333333334,True,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM02,mechanical,True,8.739583333333334,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM02,cooling,True,8.572916666666666,True,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM03,heat_transfer,True,13.729166666666666,True,True,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM03,mechanical,True,10.645833333333334,True,True,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM03,cooling,True,1.9375,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM03,mechanical,True,13.458333333333334,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM03,heat_transfer,True,0.7291666666666666,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM03,cooling,True,6.375,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM03,cooling,False,,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM04,heat_transfer,True,8.34375,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM04,mechanical,True,5.395833333333333,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM04,cooling,True,2.2604166666666665,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM04,mechanical,True,8.697916666666666,True,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM04,heat_transfer,True,5.864583333333333,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM04,cooling,True,12.645833333333334,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM04,mechanical,True,3.2395833333333335,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM04,heat_transfer,True,12.760416666666666,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM04,cooling,True,1.6979166666666667,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM04,heat_transfer,True,9.15625,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM04,mechanical,True,7.072916666666667,True,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM04,cooling,True,2.1041666666666665,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM04,cooling,True,5.635416666666667,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM05,cooling,True,7.177083333333333,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM05,heat_transfer,True,6.072916666666667,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM05,mechanical,True,0.5625,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM05,heat_transfer,True,1.7291666666666667,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM05,cooling,True,7.760416666666667,True,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM05,cooling,True,2.9791666666666665,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM05,heat_transfer,True,1.3333333333333333,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM05,mechanical,True,8.739583333333334,True,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM05,mechanical,True,5.447916666666667,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM05,cooling,True,12.354166666666666,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM05,heat_transfer,True,7.114583333333333,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM05,cooling,True,4.354166666666667,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM06,mechanical,True,11.59375,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM06,heat_transfer,True,9.770833333333334,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM06,cooling,True,13.510416666666666,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM06,heat_transfer,True,6.145833333333333,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM06,cooling,True,12.114583333333334,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM06,mechanical,True,4.5,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM06,mechanical,True,7.15625,True,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM06,cooling,True,7.083333333333333,True,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+MEM06,heat_transfer,False,,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,memoryless,memoryless schedule,A
+PIL01,mechanical,True,8.864583333333334,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,pilot,regular schedule,A
+PIL01,heat_transfer,False,,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,pilot,regular schedule,A
+PIL01,cooling,True,1.9791666666666667,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,pilot,regular schedule,A
+PIL01,cooling,True,11.166666666666666,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,pilot,regular schedule,A
+PIL01,heat_transfer,True,5.197916666666667,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,pilot,regular schedule,A
+PIL01,mechanical,True,8.6875,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,pilot,regular schedule,A
+PIL02,heat_transfer,True,6.96875,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,pilot,regular schedule,A
+PIL02,cooling,True,2.09375,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,pilot,regular schedule,A
+PIL02,mechanical,True,9.21875,True,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,pilot,regular schedule,A
+PIL02,heat_transfer,True,9.21875,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,pilot,regular schedule,A
+PIL02,mechanical,True,8.802083333333334,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,pilot,regular schedule,A
+PIL02,cooling,True,6.458333333333333,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,pilot,regular schedule,A
+PIL03,mechanical,True,11.083333333333334,True,True,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,pilot,regular schedule,A
+PIL03,heat_transfer,True,12.010416666666666,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,pilot,regular schedule,A
+PIL03,cooling,True,1.1666666666666667,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,pilot,regular schedule,A
+PIL03,heat_transfer,True,0.7395833333333334,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,pilot,regular schedule,A
+PIL03,cooling,True,8.03125,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,pilot,regular schedule,A
+PIL03,mechanical,True,13.260416666666666,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,pilot,regular schedule,A
+PIL03,cooling,True,8.65625,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,pilot,regular schedule,A
+PIL04,cooling,True,0.19791666666666666,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,pilot,regular schedule,A
+PIL04,heat_transfer,True,8.65625,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,pilot,regular schedule,A
+PIL04,mechanical,True,13.052083333333334,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,pilot,regular schedule,A
+PIL04,cooling,True,7.28125,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,pilot,regular schedule,A
+PIL04,mechanical,True,10.614583333333334,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,pilot,regular schedule,A
+PIL04,heat_transfer,True,2.96875,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,pilot,regular schedule,A
+PIL04,mechanical,True,11.958333333333334,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,pilot,regular schedule,A
+PIL05,cooling,True,3.2395833333333335,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,pilot,regular schedule,A
+PIL05,mechanical,True,3.1041666666666665,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,pilot,regular schedule,A
+PIL05,heat_transfer,True,1.21875,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,pilot,regular schedule,A
+PIL05,mechanical,True,10.385416666666666,True,True,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,pilot,regular schedule,A
+PIL05,heat_transfer,True,5.510416666666667,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,pilot,regular schedule,A
+PIL05,cooling,True,6.052083333333333,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,pilot,regular schedule,A
+PIL06,mechanical,True,8.635416666666666,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,pilot,regular schedule,A
+PIL06,heat_transfer,True,9.604166666666666,True,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,pilot,regular schedule,A
+PIL06,cooling,True,7.104166666666667,True,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,pilot,regular schedule,A
+PIL06,mechanical,True,8.072916666666666,True,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,pilot,regular schedule,A
+PIL06,heat_transfer,False,,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,pilot,regular schedule,A
+PIL06,cooling,True,10.65625,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,pilot,regular schedule,A
+PIL06,mechanical,True,13.645833333333334,True,True,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,pilot,regular schedule,A
+RPA01,cooling,True,11.9375,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA01,heat_transfer,True,6.34375,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA01,mechanical,True,10.3125,True,True,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA01,cooling,True,3.9166666666666665,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA01,mechanical,True,11.614583333333334,True,True,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA01,heat_transfer,True,10.520833333333334,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA01,mechanical,True,2.6875,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA01,heat_transfer,True,12.479166666666666,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA01,cooling,True,7.583333333333333,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA02,mechanical,True,5.104166666666667,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA02,cooling,True,4.71875,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA02,heat_transfer,True,3.0104166666666665,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA02,heat_transfer,True,6.020833333333333,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA02,mechanical,True,3.3020833333333335,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA02,cooling,True,7.677083333333333,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA02,mechanical,True,6.010416666666667,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA02,heat_transfer,True,12.177083333333334,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA02,cooling,True,7.75,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA03,mechanical,True,8.71875,True,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA03,cooling,True,10.635416666666666,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA03,heat_transfer,True,8.34375,True,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA03,mechanical,True,7.145833333333333,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA03,cooling,True,7.510416666666667,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA03,heat_transfer,True,2.8645833333333335,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA03,heat_transfer,False,,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA03,cooling,True,7.4375,True,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA03,mechanical,True,11.854166666666666,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA03,heat_transfer,True,4.072916666666667,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA04,heat_transfer,True,4.1875,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA04,cooling,True,12.604166666666666,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA04,heat_transfer,True,3.15625,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA04,mechanical,True,11.708333333333334,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA04,cooling,True,12.895833333333334,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA04,cooling,True,10.5625,True,True,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA04,mechanical,True,9.604166666666666,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA04,heat_transfer,True,9.135416666666666,True,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA04,mechanical,True,7.354166666666667,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA05,heat_transfer,True,5.4375,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA05,cooling,True,9.5625,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA05,mechanical,True,12.072916666666666,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA05,heat_transfer,True,6.333333333333333,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA05,cooling,True,9.03125,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA05,mechanical,True,13.458333333333334,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA05,cooling,True,5.802083333333333,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA05,heat_transfer,True,6.104166666666667,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA05,mechanical,True,13.333333333333334,True,True,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA05,mechanical,True,12.989583333333334,True,True,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA06,heat_transfer,True,8.3125,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA06,cooling,True,13.0625,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA06,mechanical,True,1.0833333333333333,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA06,mechanical,True,10.041666666666666,True,True,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA06,cooling,True,0.2604166666666667,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA06,heat_transfer,True,2.5833333333333335,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA06,cooling,True,8.21875,True,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA06,mechanical,True,1.8020833333333333,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA06,heat_transfer,True,9.927083333333334,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA06,mechanical,True,2.1875,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA07,mechanical,True,7.760416666666667,True,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA07,cooling,False,,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA07,heat_transfer,True,1.84375,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA07,heat_transfer,True,2.6979166666666665,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA07,cooling,True,13.427083333333334,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA07,mechanical,True,13.177083333333334,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA07,mechanical,True,10.75,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA07,cooling,True,8.9375,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA07,heat_transfer,True,3.9375,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA08,mechanical,True,3.96875,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA08,cooling,True,3.78125,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA08,heat_transfer,True,1.9583333333333333,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA08,mechanical,True,6.59375,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA08,heat_transfer,True,4.447916666666667,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA08,cooling,True,4.989583333333333,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA08,heat_transfer,False,,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA08,mechanical,True,6.625,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPA08,cooling,True,12.864583333333334,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep1,regular schedule,A
+RPB01,heat_transfer,True,7.510416666666667,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB01,mechanical,True,0.9479166666666666,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB01,cooling,True,7.09375,True,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB01,mechanical,True,0.9479166666666666,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB01,heat_transfer,False,,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB01,cooling,True,9.791666666666666,True,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB01,mechanical,True,1.28125,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB01,cooling,True,5.90625,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB01,heat_transfer,True,2.4583333333333335,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB01,mechanical,True,13.333333333333334,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB01,heat_transfer,True,12.041666666666666,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB02,mechanical,True,9.145833333333334,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB02,heat_transfer,True,0.8020833333333334,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB02,cooling,True,10.229166666666666,True,True,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB02,heat_transfer,True,2.1041666666666665,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB02,cooling,False,,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB02,mechanical,True,9.083333333333334,True,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB02,mechanical,True,8.947916666666666,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB02,cooling,True,9.645833333333334,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB02,heat_transfer,True,0.3229166666666667,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB03,mechanical,True,12.229166666666666,True,True,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB03,heat_transfer,True,11.572916666666666,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB03,cooling,True,3.1354166666666665,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB03,cooling,True,5.177083333333333,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB03,heat_transfer,True,0.7083333333333334,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB03,mechanical,True,10.208333333333334,True,True,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB03,heat_transfer,True,13.09375,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB03,cooling,True,4.135416666666667,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB03,mechanical,True,5.333333333333333,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB04,cooling,False,,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB04,heat_transfer,True,12.729166666666666,True,True,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB04,mechanical,True,3.1145833333333335,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB04,cooling,True,11.614583333333334,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB04,mechanical,True,10.3125,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB04,heat_transfer,True,3.2291666666666665,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB04,heat_transfer,True,11.166666666666666,True,True,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB04,cooling,True,4.739583333333333,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB04,mechanical,True,2.375,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB04,heat_transfer,True,12.302083333333334,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB04,cooling,True,4.989583333333333,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB05,cooling,True,12.177083333333334,True,True,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB05,heat_transfer,True,10.5625,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB05,mechanical,True,7.708333333333333,True,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB05,mechanical,True,9.447916666666666,True,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB05,cooling,True,3.0104166666666665,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB05,heat_transfer,True,9.541666666666666,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB05,heat_transfer,True,6.572916666666667,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB05,cooling,True,11.083333333333334,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB05,mechanical,True,13.8125,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB05,cooling,True,7.208333333333333,True,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB06,cooling,True,9.541666666666666,True,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB06,mechanical,True,11.875,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB06,heat_transfer,True,10.635416666666666,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB06,cooling,True,6.947916666666667,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB06,mechanical,True,7.104166666666667,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB06,heat_transfer,True,4.34375,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB06,cooling,True,5.739583333333333,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB06,mechanical,True,2.7291666666666665,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB06,heat_transfer,True,11.364583333333334,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB06,cooling,True,5.322916666666667,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB07,heat_transfer,True,5.510416666666667,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB07,cooling,True,6.010416666666667,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB07,mechanical,True,2.78125,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB07,mechanical,True,9.9375,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB07,cooling,True,9.84375,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB07,heat_transfer,True,0.9270833333333334,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB07,cooling,True,9.645833333333334,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB07,mechanical,True,2.5104166666666665,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB07,heat_transfer,True,10.083333333333334,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB07,heat_transfer,False,,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB07,mechanical,True,9.479166666666666,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB07,cooling,True,6.125,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB08,mechanical,True,6.645833333333333,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB08,heat_transfer,True,6.520833333333333,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB08,cooling,True,12.46875,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB08,heat_transfer,True,3.8229166666666665,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB08,cooling,True,12.604166666666666,True,True,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB08,mechanical,True,8.291666666666666,True,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB08,heat_transfer,True,8.020833333333334,True,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB08,mechanical,True,1.625,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB08,cooling,True,10.552083333333334,True,True,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPB08,mechanical,True,7.479166666666667,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep2,regular schedule,A
+RPC01,mechanical,True,5.927083333333333,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC01,heat_transfer,True,2.71875,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC01,cooling,False,,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC01,cooling,False,,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC01,mechanical,True,8.0,True,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC01,heat_transfer,False,,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC01,cooling,False,,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC01,heat_transfer,False,,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC01,mechanical,True,11.885416666666666,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC01,cooling,True,3.5833333333333335,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC01,heat_transfer,True,7.020833333333333,True,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC02,heat_transfer,True,2.8854166666666665,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC02,mechanical,True,4.6875,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC02,cooling,True,11.885416666666666,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC02,cooling,True,4.791666666666667,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC02,heat_transfer,True,8.989583333333334,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC02,mechanical,True,6.75,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC02,mechanical,True,5.802083333333333,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC02,heat_transfer,True,12.666666666666666,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC02,cooling,True,1.6770833333333333,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC02,heat_transfer,True,1.2916666666666667,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC03,heat_transfer,True,5.5,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC03,cooling,True,0.3333333333333333,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC03,mechanical,True,2.7916666666666665,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC03,mechanical,True,8.71875,True,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC03,heat_transfer,False,,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC03,cooling,True,11.3125,True,True,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC03,mechanical,True,7.197916666666667,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC03,heat_transfer,True,1.59375,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC03,cooling,True,10.5,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC03,heat_transfer,False,,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC03,cooling,True,11.03125,True,True,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC04,cooling,True,8.677083333333334,True,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC04,mechanical,True,3.5416666666666665,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC04,heat_transfer,True,11.479166666666666,True,True,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC04,cooling,True,2.8229166666666665,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC04,heat_transfer,True,4.708333333333333,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC04,mechanical,True,3.4375,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC04,heat_transfer,True,8.864583333333334,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC04,cooling,True,10.333333333333334,True,True,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC04,mechanical,True,12.53125,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC05,cooling,True,13.0625,True,True,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC05,mechanical,True,6.145833333333333,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC05,heat_transfer,True,3.6354166666666665,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC05,cooling,True,1.90625,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC05,mechanical,True,12.625,True,True,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC05,heat_transfer,True,5.583333333333333,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC05,heat_transfer,True,4.104166666666667,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC05,cooling,False,,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC05,mechanical,True,10.9375,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC05,heat_transfer,True,0.4375,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC06,heat_transfer,True,4.135416666666667,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC06,mechanical,True,7.041666666666667,True,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC06,cooling,True,3.3229166666666665,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC06,mechanical,True,1.0729166666666667,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC06,heat_transfer,True,2.6041666666666665,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC06,mechanical,True,6.822916666666667,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC06,cooling,True,7.458333333333333,True,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC06,heat_transfer,True,0.17708333333333334,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC06,heat_transfer,True,0.14583333333333334,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC07,mechanical,True,6.791666666666667,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC07,cooling,True,3.0520833333333335,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC07,heat_transfer,True,9.21875,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC07,cooling,True,12.770833333333334,True,True,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC07,mechanical,True,9.4375,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC07,heat_transfer,True,0.7708333333333334,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC07,heat_transfer,True,1.96875,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC07,cooling,True,13.84375,True,True,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC07,mechanical,True,3.3229166666666665,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC07,cooling,True,7.927083333333333,True,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC07,heat_transfer,True,2.5416666666666665,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC08,mechanical,True,7.614583333333333,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC08,cooling,True,5.489583333333333,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC08,heat_transfer,True,8.802083333333334,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC08,heat_transfer,True,5.197916666666667,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC08,mechanical,True,5.53125,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC08,cooling,True,9.770833333333334,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC08,mechanical,True,3.1770833333333335,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC08,heat_transfer,True,2.5833333333333335,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+RPC08,cooling,True,8.697916666666666,True,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,rep3,regular schedule,A
+STR01,cooling,True,10.052083333333334,True,True,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,stress,stress,A
+STR01,heat_transfer,True,2.4895833333333335,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,stress,stress,A
+STR01,mechanical,True,7.166666666666667,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,stress,stress,A
+STR01,cooling,True,11.59375,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,stress,stress,A
+STR01,mechanical,True,9.333333333333334,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,stress,stress,A
+STR01,heat_transfer,True,1.8020833333333333,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,stress,stress,A
+STR01,mechanical,True,1.9791666666666667,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,stress,stress,A
+STR01,heat_transfer,True,2.5625,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,stress,stress,A
+STR01,cooling,True,1.2708333333333333,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,stress,stress,A
+STR01,cooling,True,0.6145833333333334,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,stress,stress,A
+STR01,heat_transfer,False,,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,stress,stress,A
+STR02,mechanical,True,11.520833333333334,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,stress,stress,A
+STR02,heat_transfer,True,3.6666666666666665,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,stress,stress,A
+STR02,cooling,True,8.385416666666666,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,stress,stress,A
+STR02,cooling,True,4.458333333333333,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,stress,stress,A
+STR02,mechanical,True,5.916666666666667,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,stress,stress,A
+STR02,heat_transfer,False,,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,stress,stress,A
+STR02,cooling,False,,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,stress,stress,A
+STR02,mechanical,False,,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,stress,stress,A
+STR02,heat_transfer,True,2.4270833333333335,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,stress,stress,A
+STR02,mechanical,True,5.072916666666667,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,stress,stress,A
+STR03,heat_transfer,True,5.270833333333333,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,stress,stress,A
+STR03,mechanical,True,10.739583333333334,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,stress,stress,A
+STR03,cooling,False,,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,stress,stress,A
+STR03,mechanical,True,4.708333333333333,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,stress,stress,A
+STR03,cooling,True,10.697916666666666,True,True,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,stress,stress,A
+STR03,heat_transfer,False,,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,stress,stress,A
+STR03,cooling,True,6.1875,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,stress,stress,A
+STR03,mechanical,True,7.395833333333333,True,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,stress,stress,A
+STR03,heat_transfer,False,,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,stress,stress,A
+STR03,mechanical,True,3.71875,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,stress,stress,A
+STR04,mechanical,False,,False,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,stress,stress,A
+STR04,cooling,True,1.1458333333333333,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,stress,stress,A
+STR04,mechanical,True,9.072916666666666,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,stress,stress,A
+STR04,cooling,True,0.8541666666666666,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,stress,stress,A
+STR04,heat_transfer,True,8.90625,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,stress,stress,A
+STR04,cooling,True,9.010416666666666,True,False,True,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,stress,stress,A
+STR04,mechanical,True,12.916666666666666,True,True,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,stress,stress,A
+STR04,heat_transfer,False,,False,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,stress,stress,A
+STR04,cooling,True,7.25,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,stress,stress,A
+STR04,heat_transfer,True,8.78125,True,False,False,final (RF + degradation features),confirmation fleets (not untouched),7,frozen rule,stress,stress,A

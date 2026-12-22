@@ -1,0 +1,19 @@
+OWNER APPROVAL: sealed final-test evaluation of the frozen Original candidate
+
+Written authorization given by the project owner in the session of 2026-12-22 (message "I approve the following decisions and authorize the final evaluation process"),
+recorded here as instructed ("Create OWNER_APPROVAL.txt using this written authorization").
+
+I approve one scoring run of the frozen Original candidate (variants A and B, saved forests and alert rules,
+manifest SHA-256 98db35a14e3f3260ca4c0aa3357df0a8e516bded8b76533409affc284cea9d5e) on the sealed sets
+final_test and final_test_irregular, as described in phase3/docs/sealed_final_test_procedure.md.
+
+Quoted from the owner's authorization:
+  "I explicitly authorize opening and evaluating both sealed datasets: final_test, final_test_irregular.
+   Evaluate the frozen Original model for variants A and B using the prepared sealed evaluation runner.
+   The authorization is restricted to one planned scoring run."
+  "Do not: retrain the model; modify its hyperparameters; modify the feature set; refit preprocessing or calibration; change the alert thresholds or expiry;
+   select or reject individual test records based on results; optimize the model using final-test performance."
+  "If an execution failure occurs, preserve the logs and explain whether a rerun is technically necessary before proceeding."
+  "If the final-test results are weaker than expected, report them honestly. Do not begin another optimization phase."
+
+Recorded by Claude Code on the owner's instruction. Date: 2026-12-22.

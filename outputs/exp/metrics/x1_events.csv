@@ -1,0 +1,15 @@
+event_id,type,degradation_days,severity,shape,residual,split,days_degradation_labelled_negative,days_label_positive_without_degradation
+E01,mechanical,21.0,0.88,1.511,0.006,train,7.0,0.0
+E02,heat_transfer,12.0,0.937,1.095,0.016,train,0.0,2.0
+E03,cooling,30.0,0.852,1.51,0.032,train,16.0,0.0
+E04,mechanical,6.0,0.886,1.135,0.01,train,0.0,8.0
+E05,heat_transfer,18.0,0.751,1.645,0.025,train,4.0,0.0
+E06,mechanical,25.0,0.804,1.911,0.016,train,11.0,0.0
+E07,cooling,14.0,0.983,1.652,0.008,train,0.0,0.0
+E08,heat_transfer,28.0,0.754,1.527,0.066,train,14.0,0.0
+E09,mechanical,10.0,0.79,1.882,0.066,val,0.0,4.0
+E10,heat_transfer,22.0,0.774,2.066,0.065,val,8.0,0.0
+E11,cooling,17.0,0.967,1.409,0.022,val,3.0,0.0
+E12,mechanical,16.0,0.807,2.176,0.018,test,2.0,0.0
+E13,cooling,11.0,0.858,1.651,0.046,test,0.0,3.0
+E14,heat_transfer,22.0,0.891,1.084,0.022,test,8.0,0.0

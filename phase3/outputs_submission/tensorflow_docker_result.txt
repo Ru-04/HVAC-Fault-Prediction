@@ -1,0 +1,12 @@
+TensorFlow compatibility check of tests/test_environment.py::test_keras_lstm_fit_save_load, 2026-12-23
+
+Result: PASSED in a Linux container (python:3.12-slim, Python 3.12.15, Docker on WSL2, CPU only).
+The same test fails on the Windows development PC because Windows Smart App Control blocks TensorFlow's unsigned files; no security setting was changed or disabled, and the test was not edited or skipped.
+
+Installed with pip from pinned wheels (numpy 2.5.5, pandas 3.1.2, pytest 9.2.0, tensorflow 2.22.0, keras 3.16.0, with their dependencies; each wheel checked against the SHA-256 published on PyPI). Only the test file was copied into the container (file hash prefix on the project side 31afe0dcd15ea399, in the container 31afe0dcd15ea399); no project data was mounted.
+
+Step-by-step check (tf_check.py): installation OK, import tensorflow 2.22.0 OK, model fit OK, save OK (31,927 bytes), load OK; maximum difference between predictions before and after reload 0.0.
+pytest test_environment.py -k keras_lstm: 1 passed, 3 deselected in 23.19 s.
+The other tests of that file were not run in the container (they need libraries that were not installed there); they pass on the Windows PC.
+
+History: two earlier attempts on 2026-12-22 did not finish because the TensorFlow download was too slow on this network (pip timeout; then about 407 MB in 75 minutes). On 2026-12-23 the TensorFlow wheel and its dependencies were downloaded in parallel range requests and installed offline inside the container.

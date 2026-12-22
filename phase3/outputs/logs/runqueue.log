@@ -1,0 +1,46 @@
+21:14:29 start p06b p06b_norm.py A
+21:58:24 start p03_tables p03_detect.py A
+21:59:32 start p03_tables p03_detect.py B
+22:00:45 start p03_tables p03_summary.py
+22:01:09 done p03_tables
+22:01:12 start p07b_detect p07b_physics.py detect A
+22:02:20 start p07b_detect p07b_physics.py detect B
+22:04:02 done p07b_detect
+22:04:31 start lstm_1 p10_lstm.py A L01 L03
+22:10:37 done lstm_1
+22:10:40 start noise noise.py A
+22:38:42 start p06b p06b_norm.py B
+22:41:51 start noise noise.py B
+23:09:17 start p06fix p06_rerun_xgb.py
+23:20:19 done noise
+23:20:24 start p08_p12 p08_p12.py A
+23:56:15 done p06fix
+23:56:46 start lstm_2 p10_lstm.py A C48 D72 E7d
+00:12:17 start p06b p06b_norm.py decide
+00:12:42 done p06b
+00:15:21 start p07b p07b_physics.py A
+00:18:34 done lstm_2
+00:19:03 start p13 p13_two_stage.py A
+00:29:23 start p08_p12 p08_p12.py B
+00:37:07 start p13 p13_two_stage.py B
+01:39:05 start p07b p07b_physics.py B
+01:43:43 start p13 p13_two_stage.py decide
+01:44:08 done p13
+01:44:14 start lstm_3 p10_lstm.py A MR L02 L04
+02:08:01 done lstm_3
+02:08:06 start p14 p14_horizons.py A
+02:15:20 start p07b p07b_physics.py decide
+02:15:44 done p07b
+02:15:49 start audit audit_ceiling.py A
+02:31:16 start audit audit_ceiling.py B
+02:31:41 start p08_p12 p08_p12.py decide
+02:32:06 done p08_p12
+02:32:11 start lstm_4 p10_lstm.py A U32 TWO DROP SLOW CLIP FOCAL EVENT B128
+03:01:07 done audit
+03:01:12 start hpo_xgb hpo.py A xgb
+03:08:40 done lstm_4
+03:08:43 start hpo_rf hpo.py A rf
+03:15:45 start p14 p14_horizons.py B
+03:49:14 start hpo_xgb hpo.py B xgb
+04:04:35 start p14 p14_horizons.py decide
+04:05:00 done p14

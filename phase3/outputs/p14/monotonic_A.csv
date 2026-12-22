@@ -1,0 +1,5 @@
+variant,model,method,share_of_rows_with_a_shorter_horizon_more_likely
+A,rf,independent,0.07324280718808646
+A,rf,hazard,0.0
+A,xgb,independent,0.7509180876773732
+A,xgb,hazard,0.0

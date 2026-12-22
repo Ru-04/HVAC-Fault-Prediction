@@ -1,0 +1,12 @@
+{
+ "raw_files": 112,
+ "raw_files_with_unexpected_columns": [],
+ "v5_chillers": 56,
+ "v5_seed_duplicates_within": 0,
+ "v5_seed_collisions_with_original_or_v4": [],
+ "healthy_mean_ratio_range": [
+  0.8607979707412985,
+  1.0214684870009798
+ ],
+ "fault_state_effect_range_ok": true
+}

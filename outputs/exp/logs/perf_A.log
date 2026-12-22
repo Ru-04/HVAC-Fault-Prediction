@@ -1,0 +1,67 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797853610.595997   92028 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797853618.083966   92028 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+fold 0 training items built
+fold 1 training items built
+fold 2 training items built
+fold 3 training items built
+operating points done
+fold 0 lr h14 6s  AP saved 0.5461 refit 0.5461
+fold 0 lr h7 7s  AP saved 0.4735 refit 0.4735
+fold 0 lr h3 7s  AP saved 0.3533 refit 0.3533
+fold 0 rf h14 49s  AP saved 0.6009 refit 0.6009
+fold 0 rf h7 48s  AP saved 0.4759 refit 0.4759
+fold 0 rf h3 47s  AP saved 0.3192 refit 0.3192
+fold 0 xgb h14 6s  AP saved 0.5565 refit 0.5565
+fold 0 xgb h7 6s  AP saved 0.4189 refit 0.4189
+fold 0 xgb h3 8s  AP saved 0.2987 refit 0.2987
+I0000 00:00:1797855039.231492   92028 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+fold 0 lstm h14 36s  AP saved 0.5333 refit 0.5333
+fold 0 lstm h7 34s  AP saved 0.3944 refit 0.3944
+fold 0 lstm h3 38s  AP saved 0.2381 refit 0.2381
+fold 1 lr h14 6s  AP saved 0.6357 refit 0.6357
+fold 1 lr h7 6s  AP saved 0.5120 refit 0.5120
+fold 1 lr h3 6s  AP saved 0.3682 refit 0.3682
+fold 1 rf h14 80s  AP saved 0.6831 refit 0.6831
+fold 1 rf h7 84s  AP saved 0.5364 refit 0.5364
+fold 1 rf h3 97s  AP saved 0.3876 refit 0.3876
+fold 1 xgb h14 8s  AP saved 0.6437 refit 0.6437
+fold 1 xgb h7 13s  AP saved 0.4871 refit 0.4871
+fold 1 xgb h3 7s  AP saved 0.2605 refit 0.2605
+fold 1 lstm h14 36s  AP saved 0.5739 refit 0.5739
+fold 1 lstm h7 43s  AP saved 0.4763 refit 0.4763
+fold 1 lstm h3 55s  AP saved 0.3763 refit 0.3763
+fold 2 lr h14 8s  AP saved 0.6541 refit 0.6541
+fold 2 lr h7 7s  AP saved 0.6235 refit 0.6235
+fold 2 lr h3 7s  AP saved 0.5868 refit 0.5868
+fold 2 rf h14 126s  AP saved 0.7020 refit 0.7020
+fold 2 rf h7 130s  AP saved 0.6188 refit 0.6188
+fold 2 rf h3 142s  AP saved 0.5565 refit 0.5565
+fold 2 xgb h14 19s  AP saved 0.7009 refit 0.7009
+fold 2 xgb h7 24s  AP saved 0.6014 refit 0.6014
+fold 2 xgb h3 15s  AP saved 0.5513 refit 0.5513
+fold 2 lstm h14 51s  AP saved 0.6096 refit 0.6096
+fold 2 lstm h7 39s  AP saved 0.5879 refit 0.5879
+fold 2 lstm h3 42s  AP saved 0.4538 refit 0.4538
+fold 3 lr h14 7s  AP saved 0.6085 refit 0.6085
+fold 3 lr h7 9s  AP saved 0.6171 refit 0.6171
+fold 3 lr h3 8s  AP saved 0.5287 refit 0.5287
+fold 3 rf h14 153s  AP saved 0.6823 refit 0.6823
+fold 3 rf h7 156s  AP saved 0.6496 refit 0.6496
+fold 3 rf h3 146s  AP saved 0.4852 refit 0.4852
+fold 3 xgb h14 22s  AP saved 0.6956 refit 0.6956
+fold 3 xgb h7 9s  AP saved 0.6106 refit 0.6106
+fold 3 xgb h3 13s  AP saved 0.5120 refit 0.5120
+fold 3 lstm h14 35s  AP saved 0.6321 refit 0.6321
+fold 3 lstm h7 44s  AP saved 0.5811 refit 0.5811
+fold 3 lstm h3 39s  AP saved 0.4381 refit 0.4381
+fleet pilot done
+fleet rep1 done
+fleet rep2 done
+fleet rep3 done
+fleet stress done
+fleet memoryless done
+fleet irregular_dev done
+DONE A

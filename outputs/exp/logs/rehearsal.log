@@ -1,0 +1,58 @@
+
+### 1 injected failure while scoring
+I0000 00:00:1797842141.512406   71776 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1797842142.826948   71776 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1797842143.538186   71776 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+scored pilot A in 47.6 s
+FAILED in phase 'scoring': RuntimeError at final_test.py:136
+exit 2
+
+### 2 rerun without a reason must be refused
+ABORT: an earlier attempt exists; repeat it only with --retry "reason" (allowed because no result was published)
+exit 1
+
+### 3 retry, injected failure while computing metrics
+I0000 00:00:1797842188.326586   72412 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1797842189.647227   72412 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1797842190.341924   72412 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+scored pilot A in 45.0 s
+scored pilot B in 47.5 s
+scored irregular_dev A in 97.2 s
+scored irregular_dev B in 98.7 s
+computed pilot_A in 366.8 s
+FAILED in phase 'metrics': RuntimeError at final_test.py:145
+exit 2
+
+### 4 retry and complete
+I0000 00:00:1797842844.959110   72768 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1797842846.235413   72768 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1797842846.901141   72768 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+scored pilot A in 44.4 s
+scored pilot B in 44.2 s
+scored irregular_dev A in 93.8 s
+scored irregular_dev B in 95.4 s
+computed pilot_A in 365.4 s
+computed pilot_B in 361.9 s
+computed irregular_dev_A in 841.9 s
+computed irregular_dev_B in 2152.9 s
+finished: 20 result files; peak memory 0.96 GB
+exit 0
+
+### 5 second full run must be refused
+ABORT: results of an earlier run were already published: the evaluation is not repeated
+exit 1
+
+### 6 independent recomputation
+verified pilot_A.joblib
+verified pilot_B.joblib
+verified irregular_dev_A.joblib
+verified irregular_dev_B.joblib
+{
+ "checked_values": 2408,
+ "problems": [],
+ "problem_count": 0
+}
+exit 0

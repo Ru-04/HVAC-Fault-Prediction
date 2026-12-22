@@ -1,0 +1,123 @@
+DEV01
+DEV02
+DEV03
+DEV04
+DEV05
+DEV06
+DEV07
+DEV08
+DEV09
+DEV10
+DEV11
+DEV12
+DEV13
+DEV14
+DEV15
+DEV16
+DEV17
+DEV18
+DEV19
+DEV20
+DEV21
+DEV22
+DEV23
+DEV24
+commissioning events 214 of 245 | healthy windows 472 quiet 103 mimic 324
+DEV01
+DEV02
+DEV03
+DEV04
+DEV05
+DEV06
+DEV07
+DEV08
+DEV09
+DEV10
+DEV11
+DEV12
+DEV13
+DEV14
+DEV15
+DEV16
+DEV17
+DEV18
+DEV19
+DEV20
+DEV21
+DEV22
+DEV23
+DEV24
+D:\HVAC Fault prediction\phase3\src\p03_detect.py:78: Pandas4Warning: DatetimeIndex.dayofyear is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_year instead.
+  year = 2 * np.pi * idx.dayofyear.to_numpy() / 365.25
+recent events 214 of 245 | healthy windows 472 quiet 103 mimic 324
+DEV01
+D:\HVAC Fault prediction\phase3\src\p03_detect.py:78: Pandas4Warning: DatetimeIndex.dayofyear is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_year instead.
+  year = 2 * np.pi * idx.dayofyear.to_numpy() / 365.25
+DEV02
+D:\HVAC Fault prediction\phase3\src\p03_detect.py:78: Pandas4Warning: DatetimeIndex.dayofyear is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_year instead.
+  year = 2 * np.pi * idx.dayofyear.to_numpy() / 365.25
+DEV03
+D:\HVAC Fault prediction\phase3\src\p03_detect.py:78: Pandas4Warning: DatetimeIndex.dayofyear is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_year instead.
+  year = 2 * np.pi * idx.dayofyear.to_numpy() / 365.25
+DEV04
+D:\HVAC Fault prediction\phase3\src\p03_detect.py:78: Pandas4Warning: DatetimeIndex.dayofyear is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_year instead.
+  year = 2 * np.pi * idx.dayofyear.to_numpy() / 365.25
+DEV05
+D:\HVAC Fault prediction\phase3\src\p03_detect.py:78: Pandas4Warning: DatetimeIndex.dayofyear is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_year instead.
+  year = 2 * np.pi * idx.dayofyear.to_numpy() / 365.25
+DEV06
+D:\HVAC Fault prediction\phase3\src\p03_detect.py:78: Pandas4Warning: DatetimeIndex.dayofyear is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_year instead.
+  year = 2 * np.pi * idx.dayofyear.to_numpy() / 365.25
+DEV07
+D:\HVAC Fault prediction\phase3\src\p03_detect.py:78: Pandas4Warning: DatetimeIndex.dayofyear is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_year instead.
+  year = 2 * np.pi * idx.dayofyear.to_numpy() / 365.25
+DEV08
+D:\HVAC Fault prediction\phase3\src\p03_detect.py:78: Pandas4Warning: DatetimeIndex.dayofyear is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_year instead.
+  year = 2 * np.pi * idx.dayofyear.to_numpy() / 365.25
+DEV09
+D:\HVAC Fault prediction\phase3\src\p03_detect.py:78: Pandas4Warning: DatetimeIndex.dayofyear is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_year instead.
+  year = 2 * np.pi * idx.dayofyear.to_numpy() / 365.25
+DEV10
+D:\HVAC Fault prediction\phase3\src\p03_detect.py:78: Pandas4Warning: DatetimeIndex.dayofyear is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_year instead.
+  year = 2 * np.pi * idx.dayofyear.to_numpy() / 365.25
+DEV11
+D:\HVAC Fault prediction\phase3\src\p03_detect.py:78: Pandas4Warning: DatetimeIndex.dayofyear is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_year instead.
+  year = 2 * np.pi * idx.dayofyear.to_numpy() / 365.25
+DEV12
+D:\HVAC Fault prediction\phase3\src\p03_detect.py:78: Pandas4Warning: DatetimeIndex.dayofyear is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_year instead.
+  year = 2 * np.pi * idx.dayofyear.to_numpy() / 365.25
+DEV13
+D:\HVAC Fault prediction\phase3\src\p03_detect.py:78: Pandas4Warning: DatetimeIndex.dayofyear is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_year instead.
+  year = 2 * np.pi * idx.dayofyear.to_numpy() / 365.25
+DEV14
+D:\HVAC Fault prediction\phase3\src\p03_detect.py:78: Pandas4Warning: DatetimeIndex.dayofyear is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_year instead.
+  year = 2 * np.pi * idx.dayofyear.to_numpy() / 365.25
+DEV15
+D:\HVAC Fault prediction\phase3\src\p03_detect.py:78: Pandas4Warning: DatetimeIndex.dayofyear is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_year instead.
+  year = 2 * np.pi * idx.dayofyear.to_numpy() / 365.25
+DEV16
+D:\HVAC Fault prediction\phase3\src\p03_detect.py:78: Pandas4Warning: DatetimeIndex.dayofyear is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_year instead.
+  year = 2 * np.pi * idx.dayofyear.to_numpy() / 365.25
+DEV17
+D:\HVAC Fault prediction\phase3\src\p03_detect.py:78: Pandas4Warning: DatetimeIndex.dayofyear is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_year instead.
+  year = 2 * np.pi * idx.dayofyear.to_numpy() / 365.25
+DEV18
+D:\HVAC Fault prediction\phase3\src\p03_detect.py:78: Pandas4Warning: DatetimeIndex.dayofyear is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_year instead.
+  year = 2 * np.pi * idx.dayofyear.to_numpy() / 365.25
+DEV19
+D:\HVAC Fault prediction\phase3\src\p03_detect.py:78: Pandas4Warning: DatetimeIndex.dayofyear is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_year instead.
+  year = 2 * np.pi * idx.dayofyear.to_numpy() / 365.25
+DEV20
+D:\HVAC Fault prediction\phase3\src\p03_detect.py:78: Pandas4Warning: DatetimeIndex.dayofyear is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_year instead.
+  year = 2 * np.pi * idx.dayofyear.to_numpy() / 365.25
+DEV21
+D:\HVAC Fault prediction\phase3\src\p03_detect.py:78: Pandas4Warning: DatetimeIndex.dayofyear is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_year instead.
+  year = 2 * np.pi * idx.dayofyear.to_numpy() / 365.25
+DEV22
+D:\HVAC Fault prediction\phase3\src\p03_detect.py:78: Pandas4Warning: DatetimeIndex.dayofyear is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_year instead.
+  year = 2 * np.pi * idx.dayofyear.to_numpy() / 365.25
+DEV23
+D:\HVAC Fault prediction\phase3\src\p03_detect.py:78: Pandas4Warning: DatetimeIndex.dayofyear is deprecated and will be removed in a future version. Use DatetimeIndex.day_of_year instead.
+  year = 2 * np.pi * idx.dayofyear.to_numpy() / 365.25
+DEV24
+ideal events 214 of 245 | healthy windows 472 quiet 103 mimic 324

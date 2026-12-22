@@ -1,0 +1,26 @@
+[S2L B P0 fold0] 6/6 jobs to run
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797809670.584886   43312 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797809672.274431   43312 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1797809673.368811   43312 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+  done lstm__F3_historical__cwTrue_dropout0.0_epochs12_lr0.003_units16_window_h24__h14 9s
+  done lstm__F3_historical__cwTrue_dropout0.0_epochs12_lr0.003_units16_window_h48__h14 8s
+  done lstm__F3_historical__cwTrue_dropout0.0_epochs12_lr0.003_units16_window_h72__h14 11s
+  done lstm__F3_historical__cwTrue_dropout0.0_epochs12_lr0.003_units32_window_h48__h14 15s
+  done lstm__F3_historical__cwTrue_dropout0.3_epochs12_lr0.003_units32_window_h48__h14 12s
+FAILED lstm__F3_historical__cwTrue_dropout0.3_epochs12_lr0.003_units32_window_h72__h14 Unable to allocate 2.03 MiB for an array with shape (59184, 9) and data type float32
+[S2L B P0 fold2] 6/6 jobs to run
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797809737.229370   34344 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797809739.347993   34344 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1797809740.576360   34344 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+  done lstm__F3_historical__cwTrue_dropout0.0_epochs12_lr0.003_units16_window_h24__h14 11s
+  done lstm__F3_historical__cwTrue_dropout0.0_epochs12_lr0.003_units16_window_h48__h14 12s
+  done lstm__F3_historical__cwTrue_dropout0.0_epochs12_lr0.003_units16_window_h72__h14 18s
+  done lstm__F3_historical__cwTrue_dropout0.0_epochs12_lr0.003_units32_window_h48__h14 26s
+  done lstm__F3_historical__cwTrue_dropout0.3_epochs12_lr0.003_units32_window_h48__h14 19s
+  done lstm__F3_historical__cwTrue_dropout0.3_epochs12_lr0.003_units32_window_h72__h14 28s

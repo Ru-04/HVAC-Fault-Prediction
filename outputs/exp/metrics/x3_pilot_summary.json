@@ -1,0 +1,78 @@
+{
+ "set": "pilot",
+ "chillers": 6,
+ "events": 39,
+ "types": {
+  "mechanical": 14,
+  "cooling": 13,
+  "heat_transfer": 12
+ },
+ "unique_seeds": true,
+ "max_abs_outdoor_anomaly_corr_between_chillers": 0.23489810990819554,
+ "mean_abs_outdoor_anomaly_corr": 0.09613024803484113,
+ "power_cop_identity_max_rel_err": 8.478875987893986e-05,
+ "cooling_over_capacity_max": 1.0,
+ "lifecycle_overlaps": 0,
+ "min_onset_gap_days": 31.625,
+ "load_range": [
+  21.157,
+  100.0
+ ],
+ "cop_range": [
+  3.4127,
+  6.4549
+ ],
+ "supply_range": [
+  12.933,
+  17.044
+ ],
+ "indoor_range": [
+  22.672,
+  25.434
+ ],
+ "max_single_signal_auc_24h_truth": {
+  "vibration": 0.8225047986354508,
+  "cop": 0.7189275383779498,
+  "supply_temp": 0.6577801295420412,
+  "power_per_load": 0.592608002698815,
+  "output_per_load_A": 0.7375801640294343
+ },
+ "output_per_load": {
+  "corr_with_true_capacity_variant_A_mean": 0.7199976206151032,
+  "corr_variant_B_mean": -0.0016382270223401412,
+  "cv_A_mean": 0.06439131101144886,
+  "cv_B_mean": 0.04455783279038958
+ },
+ "degradation_rows_with_eff_loss_in_dip_range": 0.28626738041093136,
+ "degradation_rows_below_dip_range": 0.7099123657688149,
+ "degradation_days": {
+  "count": 39.0,
+  "mean": 21.1,
+  "std": 8.8,
+  "min": 6.0,
+  "25%": 14.0,
+  "50%": 21.0,
+  "75%": 29.5,
+  "max": 34.0
+ },
+ "severity": {
+  "count": 39.0,
+  "mean": 0.75,
+  "std": 0.11,
+  "min": 0.52,
+  "25%": 0.69,
+  "50%": 0.75,
+  "75%": 0.83,
+  "max": 0.94
+ },
+ "shape": {
+  "count": 39.0,
+  "mean": 1.64,
+  "std": 0.61,
+  "min": 0.61,
+  "25%": 1.0,
+  "50%": 1.86,
+  "75%": 2.15,
+  "max": 2.46
+ }
+}

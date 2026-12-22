@@ -1,0 +1,4 @@
+model,max_score_difference
+rf,0.0
+xgb,0.2936449348926544
+lr,0.0

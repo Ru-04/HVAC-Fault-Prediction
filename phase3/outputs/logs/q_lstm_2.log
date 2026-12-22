@@ -1,0 +1,21 @@
+
+=== 23:56:46 p10_lstm.py A C48 D72 E7d
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797877663.394103   89316 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797877678.351632   89316 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1797877714.915710   89316 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+C48 fold 0 trained 19s epochs 5 features 53
+D72 fold 0 trained 23s epochs 5 features 53
+E7d fold 0 trained 53s epochs 5 features 53
+C48 fold 1 trained 27s epochs 4 features 53
+D72 fold 1 trained 45s epochs 4 features 53
+E7d fold 1 trained 79s epochs 4 features 53
+C48 fold 2 trained 38s epochs 4 features 53
+D72 fold 2 trained 47s epochs 5 features 53
+E7d fold 2 trained 118s epochs 4 features 53
+C48 fold 3 trained 62s epochs 4 features 53
+D72 fold 3 trained 73s epochs 5 features 53
+E7d fold 3 trained 220s epochs 4 features 53
+scored A

@@ -1,0 +1,25 @@
+
+=== 02:08:06 p14_horizons.py A
+A fold 0 done
+A fold 1 done
+A fold 2 done
+A fold 3 done
+scored
+
+=== 03:15:45 p14_horizons.py B
+B fold 0 done
+B fold 1 done
+B fold 2 done
+B fold 3 done
+scored
+
+=== 04:04:35 p14_horizons.py decide
+experiment    change model variant  ap_gain  folds_up  early7_change  detected_change  kept_v1
+       P15  hazard14    rf       A    0.001         3         -0.092            0.025    False
+       P15  hazard14    rf       B    0.003         3          0.084            0.059    False
+       P15  hazard14   xgb       A    0.009         2          0.076            0.109    False
+       P15  hazard14   xgb       B    0.002         1          0.076            0.092    False
+       P14 stacked14    rf       A    0.004         2          0.000            0.034    False
+       P14 stacked14    rf       B    0.005         3          0.109            0.101    False
+       P14 stacked14   xgb       A    0.012         3          0.076            0.126     True
+       P14 stacked14   xgb       B    0.013         4         -0.025           -0.067     True

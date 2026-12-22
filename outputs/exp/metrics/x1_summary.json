@@ -1,0 +1,26 @@
+{
+ "blocked_adversarial_auc": {
+  "train_vs_val": 0.6475063966040988,
+  "train_vs_test": 0.46531984329252574,
+  "val_vs_test": 0.5631420334299484
+ },
+ "output_per_load": {
+  "identity": "Power*COP/Load == cooling_kw/load == available capacity/100 (src/generate_data.py:360-367)",
+  "healthy_cv_of_output_per_load": 0.062290335305771605,
+  "single_feature_auc_test_scored": {
+   "output_per_load": 0.4036898327128675,
+   "output_per_load_mean_24h": 0.39577037054082803,
+   "vibration_mean_24h": 0.5332250447877461,
+   "cop_dev_mean_24h": 0.5146469193616021,
+   "supply_dev_mean_24h": 0.651225627752891
+  },
+  "single_feature_auc_val_scored": {
+   "output_per_load": 0.299430196986495,
+   "output_per_load_mean_24h": 0.26174495872979997,
+   "vibration_mean_24h": 0.6445537306431011,
+   "cop_dev_mean_24h": 0.298522309767789,
+   "supply_dev_mean_24h": 0.6341881920225896
+  }
+ },
+ "note_30d": "On the existing scored rows a 30-day window labels ~83% (train) and ~98% (val, test) positive; the earlier '~80%' statement was wrong for val/test."
+}

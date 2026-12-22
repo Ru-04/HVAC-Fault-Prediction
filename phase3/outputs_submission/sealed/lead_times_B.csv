@@ -1,0 +1,4 @@
+system,split,alert_expiry_days,group,chillers,faults,detected,lead_mean_days,lead_median_days,lead_mean_lo,lead_mean_hi,lead_median_lo,lead_median_hi,variant
+final (RF + degradation features),sealed final test (untouched),7,all,16,144,129,7.746689276485787,7.885416666666667,7.165485327903091,8.30706807724627,7.0625,8.682291666666668,B
+final (RF + degradation features),sealed final test (untouched),7,irregular schedule,8,64,55,7.08125,6.875,6.285256761695906,8.19516369047619,5.348958333333334,8.166666666666666,B
+final (RF + degradation features),sealed final test (untouched),7,regular schedule,8,80,74,8.241272522522522,8.588541666666668,7.904369067728443,8.621601055194805,7.90625,9.657031249999996,B

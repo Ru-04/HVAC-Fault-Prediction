@@ -1,0 +1,41 @@
+data,variant,system,split,alert_expiry_days,threshold_kind,rows,positives,negatives,TP,TN,FP,FN
+original,A,control (original RF),development OOF,7,alert threshold (nested),536673,156944,379729,72360,346236,33493,84584
+original,A,control (original RF),development OOF,7,F1-maximising threshold (nested),536673,156944,379729,108576,296702,83027,48368
+original,A,control (original RF),development OOF,14,alert threshold (nested),536673,156944,379729,74297,344264,35465,82647
+original,A,final (RF + degradation features),development OOF,7,alert threshold (nested),536673,156944,379729,75910,352684,27045,81034
+original,A,final (RF + degradation features),development OOF,7,F1-maximising threshold (nested),536673,156944,379729,103036,311024,68705,53908
+original,A,final (RF + degradation features),development OOF,14,alert threshold (nested),536673,156944,379729,75671,353266,26463,81273
+original,B,control (original RF),development OOF,7,alert threshold (nested),536673,156944,379729,74895,344506,35223,82049
+original,B,control (original RF),development OOF,7,F1-maximising threshold (nested),536673,156944,379729,106567,296194,83535,50377
+original,B,control (original RF),development OOF,14,alert threshold (nested),536673,156944,379729,59798,355151,24578,97146
+original,B,final (RF + degradation features),development OOF,7,alert threshold (nested),536673,156944,379729,70259,354540,25189,86685
+original,B,final (RF + degradation features),development OOF,7,F1-maximising threshold (nested),536673,156944,379729,110121,288929,90800,46823
+original,B,final (RF + degradation features),development OOF,14,alert threshold (nested),536673,156944,379729,71718,354192,25537,85226
+v4,A,control (original RF),development OOF,7,alert threshold (nested),538435,156281,382154,66312,350895,31259,89969
+v4,A,control (original RF),development OOF,7,F1-maximising threshold (nested),538435,156281,382154,91329,292884,89270,64952
+v4,A,control (original RF),development OOF,14,alert threshold (nested),538435,156281,382154,63944,352530,29624,92337
+v4,A,final (RF + degradation features),development OOF,7,alert threshold (nested),538435,156281,382154,82281,351298,30856,74000
+v4,A,final (RF + degradation features),development OOF,7,F1-maximising threshold (nested),538435,156281,382154,95336,328512,53642,60945
+v4,A,final (RF + degradation features),development OOF,14,alert threshold (nested),538435,156281,382154,80709,347248,34906,75572
+v4,B,control (original RF),development OOF,7,alert threshold (nested),538435,156281,382154,69334,344958,37196,86947
+v4,B,control (original RF),development OOF,7,F1-maximising threshold (nested),538435,156281,382154,87957,297438,84716,68324
+v4,B,control (original RF),development OOF,14,alert threshold (nested),538435,156281,382154,68662,344391,37763,87619
+v4,B,final (RF + degradation features),development OOF,7,alert threshold (nested),538435,156281,382154,75883,353700,28454,80398
+v4,B,final (RF + degradation features),development OOF,7,F1-maximising threshold (nested),538435,156281,382154,99961,322748,59406,56320
+v4,B,final (RF + degradation features),development OOF,14,alert threshold (nested),538435,156281,382154,80934,351306,30848,75347
+v4,A,control (original RF),v4 holdout,7,alert threshold (from development OOF),913520,241148,672372,124872,616266,56106,116276
+v4,A,control (original RF),v4 holdout,7,F1-maximising threshold (from development OOF),913520,241148,672372,177269,521742,150630,63879
+v4,A,control (original RF),v4 holdout,14,alert threshold (from development OOF),913520,241148,672372,125950,616329,56043,115198
+v4,A,final (RF + degradation features),v4 holdout,7,alert threshold (from development OOF),913520,241148,672372,144545,616104,56268,96603
+v4,A,final (RF + degradation features),v4 holdout,7,F1-maximising threshold (from development OOF),913520,241148,672372,175698,559427,112945,65450
+v4,A,final (RF + degradation features),v4 holdout,14,alert threshold (from development OOF),913520,241148,672372,158691,592653,79719,82457
+v4,B,control (original RF),v4 holdout,7,alert threshold (from development OOF),913520,241148,672372,120838,619148,53224,120310
+v4,B,control (original RF),v4 holdout,7,F1-maximising threshold (from development OOF),913520,241148,672372,171252,535802,136570,69896
+v4,B,control (original RF),v4 holdout,14,alert threshold (from development OOF),913520,241148,672372,120838,619148,53224,120310
+v4,B,final (RF + degradation features),v4 holdout,7,alert threshold (from development OOF),913520,241148,672372,140713,614055,58317,100435
+v4,B,final (RF + degradation features),v4 holdout,7,F1-maximising threshold (from development OOF),913520,241148,672372,173529,563552,108820,67619
+v4,B,final (RF + degradation features),v4 holdout,14,alert threshold (from development OOF),913520,241148,672372,144834,606335,66037,96314
+original,A,final (RF + degradation features),original confirmation fleets,7,alert threshold (from development OOF),2085503,574544,1510959,290482,1405692,105267,284062
+original,A,final (RF + degradation features),original confirmation fleets,7,F1-maximising threshold (from development OOF),2085503,574544,1510959,357005,1314326,196633,217539
+original,B,final (RF + degradation features),original confirmation fleets,7,alert threshold (from development OOF),2085503,574544,1510959,274770,1411505,99454,299774
+original,B,final (RF + degradation features),original confirmation fleets,7,F1-maximising threshold (from development OOF),2085503,574544,1510959,371591,1274710,236249,202953

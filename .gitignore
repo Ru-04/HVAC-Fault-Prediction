@@ -10,3 +10,26 @@ data/scenarios/
 
 # Local review packages
 dist/
+
+# Environments, caches and local archives
+.pytest_cache/
+cache/
+cache_phase2/
+*.egg-info/
+
+# Generated data and large intermediate files: kept in the private submission archive
+data/fleet_v3/
+outputs/exp/oof/
+outputs/exp/oof_seeds/
+outputs/exp/models/
+outputs/exp/rehearsal/
+outputs/exp/superseded/
+phase3/outputs/oof/
+phase3/outputs/predictions/
+phase3/outputs_submission/rehearsal/
+phase3/outputs_submission/sealed/scored_*.joblib
+
+# Confidential and private material
+*.docx
+*.env
+.env*

@@ -1,0 +1,4 @@
+B fitted control__rf 53 features
+B fitted plus_degradation__rf 92 features
+B fitted plus_v5__rf 98 features
+validation B scored {'control__rf': 12, 'plus_degradation__rf': 12, 'plus_v5__rf': 12}

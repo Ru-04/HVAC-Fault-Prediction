@@ -1,0 +1,17 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797862196.145991   77384 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797862202.256611   77384 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+trees A one_chiller DEV01 264s
+trees A one_chiller DEV03 321s
+trees A one_chiller DEV05 279s
+trees A one_chiller DEV07 300s
+trees A one_chiller DEV09 226s
+trees A one_chiller DEV11 229s
+trees A one_chiller DEV13 249s
+trees A one_chiller DEV15 271s
+trees A one_chiller DEV17 346s
+trees A one_chiller DEV19 301s
+trees A one_chiller DEV21 260s
+trees A one_chiller DEV23 218s
+trees A all24 all 3007s

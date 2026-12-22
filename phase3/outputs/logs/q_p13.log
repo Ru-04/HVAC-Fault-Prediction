@@ -1,0 +1,29 @@
+
+=== 00:19:03 p13_two_stage.py A
+A fold 0 done
+A fold 1 done
+A fold 2 done
+A fold 3 done
+scored
+
+=== 00:37:07 p13_two_stage.py B
+B fold 0 done
+B fold 1 done
+B fold 2 done
+B fold 3 done
+scored
+
+=== 01:43:43 p13_two_stage.py decide
+experiment          change model variant  ap_gain  folds_up  early7_change  detected_change  kept_v1
+       P13    anomaly_only    rf       A   -0.222         0         -0.235           -0.218    False
+       P13    anomaly_only    rf       B   -0.224         0         -0.076           -0.050    False
+       P13    anomaly_only   xgb       A   -0.204         0         -0.109           -0.084    False
+       P13    anomaly_only   xgb       B   -0.198         0         -0.034            0.025    False
+       P13 anomaly_feature    rf       A   -0.004         1         -0.025           -0.008    False
+       P13 anomaly_feature    rf       B   -0.007         0          0.109            0.126    False
+       P13 anomaly_feature   xgb       A   -0.008         2          0.059            0.134    False
+       P13 anomaly_feature   xgb       B   -0.034         1         -0.008           -0.101    False
+       P13       two_stage    rf       A   -0.104         0         -0.034            0.042    False
+       P13       two_stage    rf       B   -0.115         0          0.076            0.109    False
+       P13       two_stage   xgb       A   -0.090         0          0.059            0.109    False
+       P13       two_stage   xgb       B   -0.113         0          0.101            0.034    False

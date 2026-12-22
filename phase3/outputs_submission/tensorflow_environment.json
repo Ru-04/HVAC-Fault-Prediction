@@ -1,0 +1,28 @@
+{
+ "tensorflow_import": {
+  "returncode": 1,
+  "last_error_line": "ImportError: DLL load failed while importing _proto_comparators: An Application Control policy has blocked this file."
+ },
+ "smart_app_control": {
+  "VerifiedAndReputablePolicyState": 1,
+  "meaning": "enforcement"
+ },
+ "event_log": {
+  "blocked_tensorflow_files_in_recent_log": [
+   "tensorflow\\compiler\\mlir\\lite\\python\\_pywrap_converter_api.pyd",
+   "tensorflow\\python\\client\\_pywrap_device_lib.pyd",
+   "tensorflow\\python\\client\\_pywrap_tf_session.pyd",
+   "tensorflow\\python\\lib\\io\\_pywrap_record_io.pyd",
+   "tensorflow\\python\\platform\\_pywrap_stacktrace_handler.pyd",
+   "tensorflow\\python\\platform\\_pywrap_tf2.pyd",
+   "tensorflow\\python\\profiler\\internal\\_pywrap_profiler.pyd",
+   "tensorflow\\python\\util\\_pywrap_nest.pyd"
+  ],
+  "count": 8
+ },
+ "example_file_signature": {
+  "tensorflow/python/util/_pywrap_nest.pyd": "NotSigned"
+ },
+ "frozen_candidate_files_importing_tensorflow_or_keras": {},
+ "conclusion": "TensorFlow's compiled extension modules are unsigned; Smart App Control (enforcement) refuses to load them, a different one on each attempt. Whether another TensorFlow release is signed was not tested (it would need a new download and would not change the policy). The frozen Random Forest candidate does not import TensorFlow or Keras, so it is unaffected. Only the Phase 1 LSTM can neither be retrained nor scored here; its saved predictions and metrics are unchanged."
+}

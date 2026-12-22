@@ -1,0 +1,20 @@
+observability done
+lr done
+rf done
+xgb done
+lstm done
+hybrid_rf_calendar done
+rule_vibration done
+rule_calendar done
+
+events 245 | degrading >=7 d before onset: 0.959 | visible at 7 d (5% false rate): 0.156 | (1%): 0.038
+               degrading_7d visible95_14d visible95_7d visible95_3d visible95_1d visible99_7d
+type                                                                                         
+cooling               0.976        0.0625     0.139241     0.303797     0.345679     0.025316
+heat_transfer         0.962      0.025316     0.038961     0.088608     0.164557     0.012987
+mechanical            0.940      0.103896     0.283951     0.378049     0.542169     0.074074
+     visible95_7d visible95_3d visible99_7d
+sev                                        
+low          0.15        0.275        0.025
+mid      0.189873       0.3125     0.050633
+high     0.128205       0.1875     0.038462

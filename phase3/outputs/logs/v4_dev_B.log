@@ -1,0 +1,9 @@
+B control__rf fold 0 13s
+B plus_degradation__rf fold 0 15s
+B control__rf fold 1 30s
+B plus_degradation__rf fold 1 33s
+B control__rf fold 2 44s
+B plus_degradation__rf fold 2 56s
+B control__rf fold 3 64s
+B plus_degradation__rf fold 3 82s
+B done

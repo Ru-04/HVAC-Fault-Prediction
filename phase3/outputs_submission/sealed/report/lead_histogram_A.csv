@@ -1,0 +1,46 @@
+group,lead_from_days,faults
+all,0,6
+all,1,6
+all,2,5
+all,3,10
+all,4,10
+all,5,5
+all,6,12
+all,7,14
+all,8,13
+all,9,11
+all,10,13
+all,11,6
+all,12,15
+all,13,7
+all,14,0
+regular schedule,0,4
+regular schedule,1,3
+regular schedule,2,3
+regular schedule,3,4
+regular schedule,4,4
+regular schedule,5,3
+regular schedule,6,6
+regular schedule,7,7
+regular schedule,8,10
+regular schedule,9,6
+regular schedule,10,10
+regular schedule,11,4
+regular schedule,12,9
+regular schedule,13,4
+regular schedule,14,0
+irregular schedule,0,2
+irregular schedule,1,3
+irregular schedule,2,2
+irregular schedule,3,6
+irregular schedule,4,6
+irregular schedule,5,2
+irregular schedule,6,6
+irregular schedule,7,7
+irregular schedule,8,3
+irregular schedule,9,5
+irregular schedule,10,3
+irregular schedule,11,2
+irregular schedule,12,6
+irregular schedule,13,3
+irregular schedule,14,0

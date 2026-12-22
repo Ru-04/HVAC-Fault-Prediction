@@ -1,0 +1,35 @@
+fold 0 training items built
+fold 1 training items built
+fold 2 training items built
+fold 3 training items built
+operating points done
+fold 0 lr h14 3s  AP saved 0.5567 refit 0.5567
+fold 0 lr h7 4s  AP saved 0.4794 refit 0.4794
+fold 0 lr h3 4s  AP saved 0.3470 refit 0.3470
+fold 0 rf h14 36s  AP saved 0.5951 refit 0.5951
+fold 0 rf h7 46s  AP saved 0.4530 refit 0.4530
+fold 0 rf h3 43s  AP saved 0.3108 refit 0.3108
+fold 0 xgb h14 5s  AP saved 0.5437 refit 0.5437
+fold 0 xgb h7 5s  AP saved 0.3871 refit 0.3871
+fold 0 xgb h3 5s  AP saved 0.2851 refit 0.2851
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797852949.979044   93456 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Traceback (most recent call last):
+  File "D:\HVAC Fault prediction\experiments\diagnostics\performance_report.py", line 301, in <module>
+    main(sys.argv[1])
+  File "D:\HVAC Fault prediction\experiments\diagnostics\performance_report.py", line 293, in main
+    thr_all, chillers, folds, train_items = development(variant, sel, rows, events, checks)
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\HVAC Fault prediction\experiments\diagnostics\performance_report.py", line 160, in development
+    model, info = models.fit_model(kind, cfg, f, cols, h=h, seed=42, n_jobs=2)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\HVAC Fault prediction\src\phase2\models.py", line 66, in fit_model
+    return lstm_fit(cfg, fold, cols, h, seed)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\HVAC Fault prediction\src\phase2\models.py", line 100, in lstm_fit
+    import tensorflow as tf, keras
+  File "D:\HVAC Fault prediction\.venv\Lib\site-packages\tensorflow\__init__.py", line 46, in <module>
+    from tensorflow.python import tf2 as _tf2
+  File "D:\HVAC Fault prediction\.venv\Lib\site-packages\tensorflow\python\tf2.py", line 21, in <module>
+    from tensorflow.python.platform import _pywrap_tf2
+ImportError: DLL load failed while importing _pywrap_tf2: An Application Control policy has blocked this file.

@@ -1,0 +1,42 @@
+rf 42 0 0.3168
+rf 43 0 0.3173
+rf 44 0 0.3194
+xgb 42 0 0.2724
+xgb 43 0 0.2611
+xgb 44 0 0.2749
+lstm 42 0 0.2473
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797835747.503196   90876 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797835749.197519   90876 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1797835750.122458   90876 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+lstm 43 0 0.2223
+lstm 44 0 0.2097
+rf 42 1 0.3893
+rf 43 1 0.3935
+rf 44 1 0.3925
+xgb 42 1 0.3498
+xgb 43 1 0.3532
+xgb 44 1 0.3614
+lstm 42 1 0.2819
+lstm 43 1 0.2821
+lstm 44 1 0.283
+rf 42 2 0.4047
+rf 43 2 0.406
+rf 44 2 0.4073
+xgb 42 2 0.4036
+xgb 43 2 0.3585
+xgb 44 2 0.3896
+lstm 42 2 0.3103
+lstm 43 2 0.2861
+lstm 44 2 0.2441
+rf 42 3 0.3729
+rf 43 3 0.3799
+rf 44 3 0.3727
+xgb 42 3 0.3862
+xgb 43 3 0.3835
+xgb 44 3 0.396
+lstm 42 3 0.3197
+lstm 43 3 0.2598
+lstm 44 3 0.3156

@@ -1,0 +1,154 @@
+A control__rf fold 0 20s
+A control__xgb fold 0 2s
+A control__lr fold 0 1s
+A plus_comm__rf fold 0 30s
+A plus_comm__xgb fold 0 3s
+A plus_comm__lr fold 0 3s
+A plus_recent__rf fold 0 31s
+A plus_recent__xgb fold 0 4s
+A plus_recent__lr fold 0 3s
+A raw_recent__rf fold 0 21s
+A raw_recent__xgb fold 0 2s
+A raw_recent__lr fold 0 1s
+A plus_comm_recent__rf fold 0 34s
+A plus_comm_recent__xgb fold 0 4s
+A plus_comm_recent__lr fold 0 3s
+A plus_degradation__rf fold 0 25s
+A plus_degradation__xgb fold 0 4s
+A plus_degradation__lr fold 0 4s
+A plus_recent_degradation__rf fold 0 31s
+A plus_recent_degradation__xgb fold 0 10s
+A plus_recent_degradation__lr fold 0 4s
+A plus_history__rf fold 0 22s
+A plus_history__xgb fold 0 3s
+A plus_history__lr fold 0 2s
+A plus_recent_degradation_history__rf fold 0 33s
+A plus_recent_degradation_history__xgb fold 0 4s
+A plus_recent_degradation_history__lr fold 0 5s
+A history_only__rf fold 0 4s
+A history_only__xgb fold 0 1s
+A history_only__lr fold 0 0s
+A control__rf fold 1 47s
+A control__xgb fold 1 6s
+A control__lr fold 1 3s
+A plus_comm__rf fold 1 70s
+A plus_comm__xgb fold 1 5s
+A plus_comm__lr fold 1 4s
+A plus_recent__rf fold 1 50s
+A plus_recent__xgb fold 1 10s
+A plus_recent__lr fold 1 3s
+A raw_recent__rf fold 1 36s
+A raw_recent__xgb fold 1 3s
+A raw_recent__lr fold 1 1s
+A plus_comm_recent__rf fold 1 63s
+A plus_comm_recent__xgb fold 1 7s
+A plus_comm_recent__lr fold 1 7s
+A plus_degradation__rf fold 1 58s
+A plus_degradation__xgb fold 1 13s
+A plus_degradation__lr fold 1 5s
+A plus_recent_degradation__rf fold 1 65s
+A plus_recent_degradation__xgb fold 1 11s
+A plus_recent_degradation__lr fold 1 5s
+A plus_history__rf fold 1 40s
+A plus_history__xgb fold 1 3s
+A plus_history__lr fold 1 2s
+A plus_recent_degradation_history__rf fold 1 66s
+A plus_recent_degradation_history__xgb fold 1 4s
+A plus_recent_degradation_history__lr fold 1 4s
+A history_only__rf fold 1 6s
+A history_only__xgb fold 1 1s
+A history_only__lr fold 1 0s
+A control__rf fold 2 54s
+A control__xgb fold 2 8s
+A control__lr fold 2 2s
+A plus_comm__rf fold 2 74s
+A plus_comm__xgb fold 2 5s
+A plus_comm__lr fold 2 4s
+A plus_recent__rf fold 2 70s
+A plus_recent__xgb fold 2 13s
+A plus_recent__lr fold 2 4s
+A raw_recent__rf fold 2 53s
+A raw_recent__xgb fold 2 6s
+A raw_recent__lr fold 2 1s
+A plus_comm_recent__rf fold 2 92s
+A plus_comm_recent__xgb fold 2 19s
+A plus_comm_recent__lr fold 2 6s
+A plus_degradation__rf fold 2 72s
+A plus_degradation__xgb fold 2 7s
+A plus_degradation__lr fold 2 5s
+A plus_recent_degradation__rf fold 2 85s
+A plus_recent_degradation__xgb fold 2 10s
+A plus_recent_degradation__lr fold 2 6s
+A plus_history__rf fold 2 58s
+A plus_history__xgb fold 2 4s
+A plus_history__lr fold 2 2s
+A plus_recent_degradation_history__rf fold 2 95s
+A plus_recent_degradation_history__xgb fold 2 14s
+A plus_recent_degradation_history__lr fold 2 6s
+A history_only__rf fold 2 10s
+A history_only__xgb fold 2 1s
+A history_only__lr fold 2 0s
+A control__rf fold 3 83s
+A control__xgb fold 3 16s
+A control__lr fold 3 5s
+A plus_comm__rf fold 3 130s
+A plus_comm__xgb fold 3 25s
+A plus_comm__lr fold 3 10s
+A plus_recent__rf fold 3 141s
+A plus_recent__xgb fold 3 22s
+A plus_recent__lr fold 3 9s
+A raw_recent__rf fold 3 92s
+A raw_recent__xgb fold 3 6s
+A raw_recent__lr fold 3 4s
+A plus_comm_recent__rf fold 3 160s
+A plus_comm_recent__xgb fold 3 26s
+A plus_comm_recent__lr fold 3 11s
+A plus_degradation__rf fold 3 107s
+A plus_degradation__xgb fold 3 24s
+A plus_degradation__lr fold 3 7s
+A plus_recent_degradation__rf fold 3 129s
+A plus_recent_degradation__xgb fold 3 21s
+A plus_recent_degradation__lr fold 3 9s
+A plus_history__rf fold 3 79s
+A plus_history__xgb fold 3 7s
+A plus_history__lr fold 3 3s
+A plus_recent_degradation_history__rf fold 3 118s
+A plus_recent_degradation_history__xgb fold 3 15s
+A plus_recent_degradation_history__lr fold 3 6s
+A history_only__rf fold 3 10s
+A history_only__xgb fold 3 2s
+A history_only__lr fold 3 0s
+model  max_score_difference
+   rf              0.000000
+  xgb              0.293645
+   lr              0.000000
+scored control__rf
+scored control__xgb
+scored control__lr
+scored plus_comm__rf
+scored plus_comm__xgb
+scored plus_comm__lr
+scored plus_recent__rf
+scored plus_recent__xgb
+scored plus_recent__lr
+scored raw_recent__rf
+scored raw_recent__xgb
+scored raw_recent__lr
+scored plus_comm_recent__rf
+scored plus_comm_recent__xgb
+scored plus_comm_recent__lr
+scored plus_degradation__rf
+scored plus_degradation__xgb
+scored plus_degradation__lr
+scored plus_recent_degradation__rf
+scored plus_recent_degradation__xgb
+scored plus_recent_degradation__lr
+scored plus_history__rf
+scored plus_history__xgb
+scored plus_history__lr
+scored plus_recent_degradation_history__rf
+scored plus_recent_degradation_history__xgb
+scored plus_recent_degradation_history__lr
+scored history_only__rf
+scored history_only__xgb
+scored history_only__lr

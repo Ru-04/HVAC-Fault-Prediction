@@ -1,0 +1,1 @@
+B submitted model scored on the V5 holdout: {'fault_detection': 0.94, 'early_warning_ge7d': 0.486, 'alert_precision': 0.62, 'false_alerts_per_chiller_month': 0.508}

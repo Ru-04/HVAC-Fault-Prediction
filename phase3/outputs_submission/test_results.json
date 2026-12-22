@@ -1,0 +1,73 @@
+{
+ "repository tests (Phase 1 and 2)": {
+  "path": "tests",
+  "exit_code": 1,
+  "summary": "1 failed, 104 passed in 185.05s (0:03:05)",
+  "counts": {
+   "failed": 1,
+   "passed": 104
+  },
+  "seconds": 188,
+  "failed_tests": [
+   "tests/test_environment.py::test_keras_lstm_fit_save_load"
+  ],
+  "skipped": []
+ },
+ "Phase 3 tests": {
+  "path": "phase3/tests",
+  "exit_code": 1,
+  "summary": "1 failed, 25 passed in 66.85s (0:01:06)",
+  "counts": {
+   "failed": 1,
+   "passed": 25
+  },
+  "seconds": 69,
+  "failed_tests": [
+   "phase3/tests/test_phase3_core.py::test_no_pre_existing_file_changed"
+  ],
+  "skipped": []
+ },
+ "V5 tests": {
+  "path": "phase3/tests_v5",
+  "exit_code": 0,
+  "summary": "13 passed, 6 skipped in 9.04s",
+  "counts": {
+   "passed": 13,
+   "skipped": 6
+  },
+  "seconds": 11,
+  "failed_tests": [],
+  "skipped": [
+   "SKIPPED [1] phase3\\tests_v5\\test_v5_pipeline.py:80: V5 data not generated",
+   "SKIPPED [1] phase3\\tests_v5\\test_v5_pipeline.py:91: V5 data not generated",
+   "SKIPPED [1] phase3\\tests_v5\\test_v5_pipeline.py:103: V5 data not generated",
+   "SKIPPED [1] phase3\\tests_v5\\test_v5_pipeline.py:111: V5 data not generated",
+   "SKIPPED [1] phase3\\tests_v5\\test_v5_pipeline.py:130: V5 development cache not built",
+   "SKIPPED [1] phase3\\tests_v5\\test_v5_pipeline.py:139: V5 development cache not built"
+  ]
+ },
+ "submission-readiness tests": {
+  "path": "phase3/tests_submission",
+  "exit_code": 0,
+  "summary": "16 passed, 2 skipped in 39.93s",
+  "counts": {
+   "passed": 16,
+   "skipped": 2
+  },
+  "seconds": 42,
+  "failed_tests": [],
+  "skipped": [
+   "SKIPPED [1] phase3\\tests_submission\\test_submission_readiness.py:30: owner approval file exists: the real run is allowed",
+   "SKIPPED [1] phase3\\tests_submission\\test_submission_readiness.py:154: report/final_report.pdf has not been supplied yet"
+  ]
+ },
+ "experiment training smoke scripts (run as scripts)": {
+  "path": "experiments/training/test_prep.py, experiments/training/test_feats.py, experiments/training/test_fold.py",
+  "exit_code": 0,
+  "counts": {},
+  "failed_tests": [],
+  "skipped": [],
+  "seconds": 33,
+  "summary": "3 of 3 scripts ran without error"
+ }
+}

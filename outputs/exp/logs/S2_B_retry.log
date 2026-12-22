@@ -1,0 +1,7 @@
+[S2 B P0 fold0] 0/26 jobs to run
+[S2 B P0 fold1] 0/26 jobs to run
+[S2 B P0 fold2] 0/26 jobs to run
+[S2 B P0 fold3] 3/26 jobs to run
+  done rf__F3_historical__cwTrue_depth14_leaf200_trees200__h14 72s
+  done rf__F3_historical__cwTrue_depth14_leaf500_trees200__h14 65s
+  done xgb__F3_historical__cwTrue_depth2_lr0.03_mcw5_trees600__h14 8s

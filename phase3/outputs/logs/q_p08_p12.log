@@ -1,0 +1,199 @@
+
+=== 23:20:24 p08_p12.py A
+A w_episode__rf fold 0 30s
+A w_episode__xgb fold 0 2s
+A w_episode__lr fold 0 2s
+A w_chiller__rf fold 0 30s
+A w_chiller__xgb fold 0 3s
+A w_chiller__lr fold 0 2s
+A w_type__rf fold 0 30s
+A w_type__xgb fold 0 3s
+A w_type__lr fold 0 2s
+A w_hard__rf fold 0 87s
+A w_hard__xgb fold 0 10s
+A w_hard__lr fold 0 4s
+A family__rf fold 0 31s
+A family__xgb fold 0 2s
+A family__lr fold 0 1s
+A specific__rf fold 0 46s
+A specific__xgb fold 0 5s
+A specific__lr fold 0 2s
+A w_episode__rf fold 1 62s
+A w_episode__xgb fold 1 5s
+A w_episode__lr fold 1 2s
+A w_chiller__rf fold 1 58s
+A w_chiller__xgb fold 1 3s
+A w_chiller__lr fold 1 2s
+A w_type__rf fold 1 58s
+A w_type__xgb fold 1 4s
+A w_type__lr fold 1 2s
+A w_hard__rf fold 1 175s
+A w_hard__xgb fold 1 13s
+A w_hard__lr fold 1 5s
+A family__rf fold 1 62s
+A family__xgb fold 1 5s
+A family__lr fold 1 3s
+A specific__rf fold 1 91s
+A specific__xgb fold 1 8s
+A specific__lr fold 1 3s
+A w_episode__rf fold 2 118s
+A w_episode__xgb fold 2 16s
+A w_episode__lr fold 2 5s
+A w_chiller__rf fold 2 103s
+A w_chiller__xgb fold 2 13s
+A w_chiller__lr fold 2 4s
+A w_type__rf fold 2 99s
+A w_type__xgb fold 2 12s
+A w_type__lr fold 2 3s
+A w_hard__rf fold 2 274s
+A w_hard__xgb fold 2 35s
+A w_hard__lr fold 2 10s
+A family__rf fold 2 107s
+A family__xgb fold 2 12s
+A family__lr fold 2 4s
+A specific__rf fold 2 167s
+A specific__xgb fold 2 14s
+A specific__lr fold 2 4s
+A w_episode__rf fold 3 162s
+A w_episode__xgb fold 3 22s
+A w_episode__lr fold 3 6s
+A w_chiller__rf fold 3 166s
+A w_chiller__xgb fold 3 17s
+A w_chiller__lr fold 3 5s
+A w_type__rf fold 3 154s
+A w_type__xgb fold 3 25s
+A w_type__lr fold 3 6s
+A w_hard__rf fold 3 454s
+A w_hard__xgb fold 3 47s
+A w_hard__lr fold 3 16s
+A family__rf fold 3 154s
+A family__xgb fold 3 18s
+A family__lr fold 3 5s
+A specific__rf fold 3 209s
+A specific__xgb fold 3 13s
+A specific__lr fold 3 3s
+scored rf
+scored xgb
+scored lr
+
+=== 00:29:23 p08_p12.py B
+B w_episode__rf fold 0 43s
+B w_episode__xgb fold 0 4s
+B w_episode__lr fold 0 3s
+B w_chiller__rf fold 0 39s
+B w_chiller__xgb fold 0 8s
+B w_chiller__lr fold 0 2s
+B w_type__rf fold 0 34s
+B w_type__xgb fold 0 5s
+B w_type__lr fold 0 2s
+B w_hard__rf fold 0 96s
+B w_hard__xgb fold 0 17s
+B w_hard__lr fold 0 5s
+B family__rf fold 0 38s
+B family__xgb fold 0 5s
+B family__lr fold 0 2s
+B specific__rf fold 0 54s
+B specific__xgb fold 0 11s
+B specific__lr fold 0 2s
+B w_episode__rf fold 1 75s
+B w_episode__xgb fold 1 4s
+B w_episode__lr fold 1 3s
+B w_chiller__rf fold 1 74s
+B w_chiller__xgb fold 1 9s
+B w_chiller__lr fold 1 4s
+B w_type__rf fold 1 78s
+B w_type__xgb fold 1 13s
+B w_type__lr fold 1 4s
+B w_hard__rf fold 1 229s
+B w_hard__xgb fold 1 29s
+B w_hard__lr fold 1 6s
+B family__rf fold 1 2889s
+B family__xgb fold 1 15s
+B family__lr fold 1 6s
+B specific__rf fold 1 126s
+B specific__xgb fold 1 11s
+B specific__lr fold 1 3s
+B w_episode__rf fold 2 135s
+B w_episode__xgb fold 2 24s
+B w_episode__lr fold 2 7s
+B w_chiller__rf fold 2 123s
+B w_chiller__xgb fold 2 14s
+B w_chiller__lr fold 2 4s
+B w_type__rf fold 2 123s
+B w_type__xgb fold 2 13s
+B w_type__lr fold 2 4s
+B w_hard__rf fold 2 347s
+B w_hard__xgb fold 2 41s
+B w_hard__lr fold 2 11s
+B family__rf fold 2 122s
+B family__xgb fold 2 14s
+B family__lr fold 2 4s
+B specific__rf fold 2 178s
+B specific__xgb fold 2 25s
+B specific__lr fold 2 4s
+B w_episode__rf fold 3 179s
+B w_episode__xgb fold 3 27s
+B w_episode__lr fold 3 7s
+B w_chiller__rf fold 3 181s
+B w_chiller__xgb fold 3 27s
+B w_chiller__lr fold 3 5s
+B w_type__rf fold 3 152s
+B w_type__xgb fold 3 20s
+B w_type__lr fold 3 4s
+B w_hard__rf fold 3 411s
+B w_hard__xgb fold 3 42s
+B w_hard__lr fold 3 11s
+B family__rf fold 3 141s
+B family__xgb fold 3 20s
+B family__lr fold 3 4s
+B specific__rf fold 3 189s
+B specific__xgb fold 3 27s
+B specific__lr fold 3 3s
+scored rf
+scored xgb
+scored lr
+
+=== 02:31:41 p08_p12.py decide
+experiment       change model variant  ap_gain  folds_up  early7_change  detected_change  kept
+       P12       family    lr       A   -0.000         0          0.000            0.000 False
+       P12       family    lr       B    0.000         0          0.000            0.000 False
+       P12       family    rf       A   -0.001         1         -0.042            0.042 False
+       P12       family    rf       B   -0.003         1          0.008            0.042 False
+       P12       family   xgb       A   -0.004         2          0.109            0.050 False
+       P12       family   xgb       B   -0.010         1         -0.025            0.008 False
+       P12 specific_max    lr       A    0.006         2         -0.017           -0.008 False
+       P12 specific_max    lr       B   -0.004         2         -0.050           -0.025 False
+       P12 specific_max    rf       A   -0.029         0         -0.050           -0.059 False
+       P12 specific_max    rf       B   -0.032         0          0.025           -0.025 False
+       P12 specific_max   xgb       A   -0.027         1         -0.008            0.000 False
+       P12 specific_max   xgb       B   -0.008         2          0.084            0.118 False
+       P12  specific_or    lr       A    0.016         3          0.042            0.017  True
+       P12  specific_or    lr       B    0.012         3         -0.050            0.017  True
+       P12  specific_or    rf       A   -0.021         0         -0.042           -0.008 False
+       P12  specific_or    rf       B   -0.020         1          0.034            0.025 False
+       P12  specific_or   xgb       A   -0.025         1          0.042            0.118 False
+       P12  specific_or   xgb       B   -0.008         2          0.092            0.109 False
+       P08    w_chiller    lr       A   -0.001         1          0.017           -0.017 False
+       P08    w_chiller    lr       B   -0.001         2         -0.050            0.008 False
+       P08    w_chiller    rf       A    0.000         3         -0.025            0.017 False
+       P08    w_chiller    rf       B   -0.002         2          0.017            0.076 False
+       P08    w_chiller   xgb       A   -0.006         1          0.101            0.034 False
+       P08    w_chiller   xgb       B   -0.004         2         -0.008            0.034 False
+       P08    w_episode    lr       A    0.007         4          0.008           -0.034 False
+       P08    w_episode    lr       B    0.006         4         -0.050            0.025 False
+       P08    w_episode    rf       A    0.004         4         -0.092            0.000 False
+       P08    w_episode    rf       B   -0.002         1          0.000            0.050 False
+       P08    w_episode   xgb       A   -0.011         1         -0.008           -0.008 False
+       P08    w_episode   xgb       B   -0.012         1          0.017            0.008 False
+       P08       w_hard    lr       A   -0.012         1         -0.017           -0.025 False
+       P08       w_hard    lr       B   -0.012         1         -0.017            0.025 False
+       P08       w_hard    rf       A   -0.007         1         -0.118           -0.059 False
+       P08       w_hard    rf       B   -0.013         1          0.017            0.000 False
+       P08       w_hard   xgb       A   -0.005         1          0.042           -0.025 False
+       P08       w_hard   xgb       B   -0.012         2         -0.034           -0.084 False
+       P08       w_type    lr       A   -0.000         2          0.025            0.017 False
+       P08       w_type    lr       B    0.000         3         -0.008            0.000 False
+       P08       w_type    rf       A    0.001         2         -0.034            0.025 False
+       P08       w_type    rf       B    0.000         1          0.059            0.042 False
+       P08       w_type   xgb       A   -0.003         1         -0.050           -0.076 False
+       P08       w_type   xgb       B   -0.009         1          0.008            0.008 False

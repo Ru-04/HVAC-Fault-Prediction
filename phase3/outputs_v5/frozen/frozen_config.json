@@ -1,0 +1,266 @@
+{
+ "frozen_at": "2026-12-22 13:38:42",
+ "decision_rule": {
+  "ap_gain_min": 0.005,
+  "early7_loss_max": 0.01,
+  "detection_loss_max": 0.02
+ },
+ "development_numbers": {
+  "A": {
+   "plus_degradation__rf": {
+    "ap_fold_mean": 0.6906465621866101,
+    "early7": 0.4358974358974359,
+    "detection": 0.7948717948717948
+   },
+   "plus_v5__rf": {
+    "ap_fold_mean": 0.6901628257084443,
+    "early7": 0.41025641025641024,
+    "detection": 0.7948717948717948
+   }
+  },
+  "B": {
+   "plus_degradation__rf": {
+    "ap_fold_mean": 0.673314643422503,
+    "early7": 0.4188034188034188,
+    "detection": 0.7692307692307693
+   },
+   "plus_v5__rf": {
+    "ap_fold_mean": 0.6744665824280622,
+    "early7": 0.4358974358974359,
+    "detection": 0.811965811965812
+   }
+  }
+ },
+ "rule_verdicts": {
+  "A": {
+   "ap_gain": -0.0004837364781657971,
+   "early7_change": -0.02564102564102566,
+   "detection_change": 0.0,
+   "passes": false
+  },
+  "B": {
+   "ap_gain": 0.0011519390055592105,
+   "early7_change": 0.01709401709401709,
+   "detection_change": 0.042735042735042694,
+   "passes": false
+  }
+ },
+ "v5_features_adopted": false,
+ "v5_model": "plus_degradation__rf",
+ "model_sha256": {
+  "control__rf_A": "75a531def216afbcde2edd228848be1c8f85faca71b0345fda321b8f2da6b3d1",
+  "plus_degradation__rf_A": "eaa856f7e3f8ed76fce11afeea177bcf5ac0ab56e4358f6f7aa8c675c588fb0a",
+  "plus_v5__rf_A": "653138aea945ac2cc2bf7786f485c095dddb52a838f0ae677560b25326740ea4",
+  "control__rf_B": "cda39b2cef1a50fa075d044a3eeaa1c310469837cd15eebeac3854224f3b608e",
+  "plus_degradation__rf_B": "8efd54ed2aa18c4f4e1ae7727087e6a786ff368f2465d964f98b5e9921121ef2",
+  "plus_v5__rf_B": "ab247317ac8ba12280c57ad2cbcec50140a25547d871a2ef000317e9260c25eb"
+ },
+ "operating_points": {
+  "A": {
+   "validation": {
+    "control__rf": {
+     "7": {
+      "smoothing": "none",
+      "threshold": 0.43562907042174503,
+      "consecutive_rows": 96,
+      "close_hours": 24.0,
+      "expiry_days": 7
+     },
+     "14": {
+      "smoothing": "ewma6h",
+      "threshold": 0.43456015747168963,
+      "consecutive_rows": 96,
+      "close_hours": 24.0,
+      "expiry_days": 14
+     }
+    },
+    "plus_degradation__rf": {
+     "7": {
+      "smoothing": "none",
+      "threshold": 0.4439027280026468,
+      "consecutive_rows": 48,
+      "close_hours": 24.0,
+      "expiry_days": 7
+     },
+     "14": {
+      "smoothing": "ewma24h",
+      "threshold": 0.4370961014772283,
+      "consecutive_rows": 4,
+      "close_hours": 24.0,
+      "expiry_days": 14
+     }
+    },
+    "plus_v5__rf": {
+     "7": {
+      "smoothing": "ewma6h",
+      "threshold": 0.46647659408635106,
+      "consecutive_rows": 16,
+      "close_hours": 24.0,
+      "expiry_days": 7
+     },
+     "14": {
+      "smoothing": "ewma6h",
+      "threshold": 0.46647659408635106,
+      "consecutive_rows": 4,
+      "close_hours": 24.0,
+      "expiry_days": 14
+     }
+    }
+   },
+   "development_oof": {
+    "control__rf": {
+     "7": {
+      "smoothing": "ewma6h",
+      "threshold": 0.5222177782963062,
+      "consecutive_rows": 4,
+      "close_hours": 48.0,
+      "expiry_days": 7
+     },
+     "14": {
+      "smoothing": "ewma6h",
+      "threshold": 0.5455675637310948,
+      "consecutive_rows": 4,
+      "close_hours": 24.0,
+      "expiry_days": 14
+     }
+    },
+    "plus_degradation__rf": {
+     "7": {
+      "smoothing": "none",
+      "threshold": 0.477357319490663,
+      "consecutive_rows": 16,
+      "close_hours": 48.0,
+      "expiry_days": 7
+     },
+     "14": {
+      "smoothing": "none",
+      "threshold": 0.40948566264119646,
+      "consecutive_rows": 96,
+      "close_hours": 24.0,
+      "expiry_days": 14
+     }
+    },
+    "plus_v5__rf": {
+     "7": {
+      "smoothing": "none",
+      "threshold": 0.42994563012287523,
+      "consecutive_rows": 96,
+      "close_hours": 48.0,
+      "expiry_days": 7
+     },
+     "14": {
+      "smoothing": "ewma6h",
+      "threshold": 0.4513672332105965,
+      "consecutive_rows": 48,
+      "close_hours": 48.0,
+      "expiry_days": 14
+     }
+    }
+   }
+  },
+  "B": {
+   "validation": {
+    "control__rf": {
+     "7": {
+      "smoothing": "ewma6h",
+      "threshold": 0.46626531441663877,
+      "consecutive_rows": 48,
+      "close_hours": 48.0,
+      "expiry_days": 7
+     },
+     "14": {
+      "smoothing": "ewma6h",
+      "threshold": 0.46626531441663877,
+      "consecutive_rows": 48,
+      "close_hours": 24.0,
+      "expiry_days": 14
+     }
+    },
+    "plus_degradation__rf": {
+     "7": {
+      "smoothing": "none",
+      "threshold": 0.4636448060541317,
+      "consecutive_rows": 48,
+      "close_hours": 24.0,
+      "expiry_days": 7
+     },
+     "14": {
+      "smoothing": "none",
+      "threshold": 0.4438359383262437,
+      "consecutive_rows": 48,
+      "close_hours": 24.0,
+      "expiry_days": 14
+     }
+    },
+    "plus_v5__rf": {
+     "7": {
+      "smoothing": "ewma6h",
+      "threshold": 0.4381843091907172,
+      "consecutive_rows": 96,
+      "close_hours": 24.0,
+      "expiry_days": 7
+     },
+     "14": {
+      "smoothing": "none",
+      "threshold": 0.4389314241244875,
+      "consecutive_rows": 48,
+      "close_hours": 24.0,
+      "expiry_days": 14
+     }
+    }
+   },
+   "development_oof": {
+    "control__rf": {
+     "7": {
+      "smoothing": "ewma24h",
+      "threshold": 0.4983694294403339,
+      "consecutive_rows": 4,
+      "close_hours": 48.0,
+      "expiry_days": 7
+     },
+     "14": {
+      "smoothing": "none",
+      "threshold": 0.5287067424839941,
+      "consecutive_rows": 4,
+      "close_hours": 48.0,
+      "expiry_days": 14
+     }
+    },
+    "plus_degradation__rf": {
+     "7": {
+      "smoothing": "none",
+      "threshold": 0.49536289922122295,
+      "consecutive_rows": 4,
+      "close_hours": 48.0,
+      "expiry_days": 7
+     },
+     "14": {
+      "smoothing": "none",
+      "threshold": 0.49536289922122295,
+      "consecutive_rows": 4,
+      "close_hours": 48.0,
+      "expiry_days": 14
+     }
+    },
+    "plus_v5__rf": {
+     "7": {
+      "smoothing": "none",
+      "threshold": 0.4949152625840285,
+      "consecutive_rows": 4,
+      "close_hours": 48.0,
+      "expiry_days": 7
+     },
+     "14": {
+      "smoothing": "none",
+      "threshold": 0.4709807068315046,
+      "consecutive_rows": 16,
+      "close_hours": 24.0,
+      "expiry_days": 14
+     }
+    }
+   }
+  }
+ },
+ "generator_sha256": "4f6818ea6b6afcff77c94a650b00ca13420e7830ad0ac02a4e9eeb099d71bea2",
+ "false_alert_budget_per_chiller_month": 0.5
+}

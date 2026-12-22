@@ -1,0 +1,26 @@
+{'run': 'xgb_registered', 'fold': 0, 'ap': 0.5564993130259056, 'lift': 0.2724096881441612, 'auc': 0.7769365570287712, 'train_s': 1.3762757999975292, 'n_train': 42235, 'wall_s': 1.7217926979064941}
+{'run': 'xgb_all', 'fold': 0, 'ap': 0.5488813784073175, 'lift': 0.26479175352557316, 'auc': 0.7716335627492369, 'train_s': 0.7192177772521973, 'n_train': 42235, 'wall_s': 1.0850262641906738}
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797834394.828821   84988 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797834397.423308   84988 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1797834398.757317   84988 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+{'run': 'lstm_registered', 'fold': 0, 'ap': 0.5333475228959039, 'lift': 0.2472956535035089, 'auc': 0.7010540778841843, 'train_s': 6.668998900000588, 'n_train': 16867, 'wall_s': 13.850520372390747}
+{'run': 'lstm_full', 'fold': 0, 'ap': 0.541172043082004, 'lift': 0.25512017368960893, 'auc': 0.7286812096879449, 'train_s': 6.679439600000478, 'n_train': 33891, 'wall_s': 9.751150131225586}
+{'run': 'lstm_all', 'fold': 0, 'ap': 0.5405929110193771, 'lift': 0.2545410416269821, 'auc': 0.7087295582622384, 'train_s': 5.256455000002461, 'n_train': 41366, 'wall_s': 8.253817319869995}
+{'run': 'xgb_registered', 'fold': 1, 'ap': 0.6436679600288491, 'lift': 0.34983142600556416, 'auc': 0.8226300237821133, 'train_s': 3.1754714000016975, 'n_train': 79245, 'wall_s': 3.412313938140869}
+{'run': 'xgb_all', 'fold': 1, 'ap': 0.6766827756379687, 'lift': 0.38284624161468384, 'auc': 0.8351373481885664, 'train_s': 1.0394017696380615, 'n_train': 79245, 'wall_s': 1.2854230403900146}
+{'run': 'lstm_registered', 'fold': 1, 'ap': 0.5738820070146907, 'lift': 0.2819378608583797, 'auc': 0.7540196182088161, 'train_s': 6.608881600001041, 'n_train': 31858, 'wall_s': 8.952186822891235}
+{'run': 'lstm_full', 'fold': 1, 'ap': 0.569782480406071, 'lift': 0.27783833424976, 'auc': 0.730718394523028, 'train_s': 13.423455999996804, 'n_train': 64048, 'wall_s': 15.670318603515625}
+{'run': 'lstm_all', 'fold': 1, 'ap': 0.6068429675068936, 'lift': 0.31489882135058256, 'auc': 0.7653619472566541, 'train_s': 4.108097399999679, 'n_train': 77238, 'wall_s': 6.7554075717926025}
+{'run': 'xgb_registered', 'fold': 2, 'ap': 0.7009269985425989, 'lift': 0.40361348717098633, 'auc': 0.8074273227724, 'train_s': 8.005061600000772, 'n_train': 116419, 'wall_s': 8.296501398086548}
+{'run': 'xgb_all', 'fold': 2, 'ap': 0.6966824107216578, 'lift': 0.39936889935004527, 'auc': 0.804867866257903, 'train_s': 3.0334858894348145, 'n_train': 116419, 'wall_s': 3.2804458141326904}
+{'run': 'lstm_registered', 'fold': 2, 'ap': 0.6096145673096188, 'lift': 0.31033487752080047, 'auc': 0.7561990584668044, 'train_s': 10.136007000000973, 'n_train': 46964, 'wall_s': 12.128600358963013}
+{'run': 'lstm_full', 'fold': 2, 'ap': 0.5581916017703886, 'lift': 0.25891191198157026, 'auc': 0.7168718948954819, 'train_s': 18.994386999998824, 'n_train': 94411, 'wall_s': 20.992674589157104}
+{'run': 'lstm_all', 'fold': 2, 'ap': 0.5952822073055967, 'lift': 0.2960025175167783, 'auc': 0.7167771167449333, 'train_s': 7.964557199997216, 'n_train': 113285, 'wall_s': 9.929491758346558}
+{'run': 'xgb_registered', 'fold': 3, 'ap': 0.695576208333112, 'lift': 0.3861760968962681, 'auc': 0.8247201479930957, 'train_s': 11.850988700000016, 'n_train': 154157, 'wall_s': 11.993834972381592}
+{'run': 'xgb_all', 'fold': 3, 'ap': 0.7023910766567649, 'lift': 0.39299096521992105, 'auc': 0.8174329031715055, 'train_s': 3.8642544746398926, 'n_train': 154157, 'wall_s': 4.014179706573486}
+{'run': 'lstm_registered', 'fold': 3, 'ap': 0.6321354121505512, 'lift': 0.3197379321395649, 'auc': 0.7650015609224771, 'train_s': 8.30993369999851, 'n_train': 62146, 'wall_s': 9.189997434616089}
+{'run': 'lstm_full', 'fold': 3, 'ap': 0.6076420367991517, 'lift': 0.2952445567881654, 'auc': 0.7531522055866129, 'train_s': 12.120371699998941, 'n_train': 124852, 'wall_s': 12.954039096832275}
+{'run': 'lstm_all', 'fold': 3, 'ap': 0.6266785825383097, 'lift': 0.31428110252732333, 'auc': 0.7507797925979027, 'train_s': 4.683676199998445, 'n_train': 150391, 'wall_s': 5.530492544174194}

@@ -1,0 +1,182 @@
+[
+ {
+  "check": "frozen candidate identical to its hash manifest and to the pre-V5 baseline (24 files)",
+  "status": "PASS",
+  "detail": "files_checked: 24; changed_vs_manifest: 0; changed_vs_baseline_before_v5: 0; missing: 0"
+ },
+ {
+  "check": "final model files named in the manifest (sha256 prefix)",
+  "status": "INFO",
+  "detail": "{\"phase3/models/final_rf_A.joblib\": \"326d3b3af139f1ba\", \"phase3/models/final_rf_B.joblib\": \"d0e4f9365f0f95d7\"}"
+ },
+ {
+  "check": "sealed final test scored exactly once, no failure, no retry",
+  "status": "PASS",
+  "detail": "real starts=1, failures=0, events=['started', 'scores_saved', 'finished']"
+ },
+ {
+  "check": "owner approval file present",
+  "status": "PASS",
+  "detail": "phase3/outputs_submission/sealed/OWNER_APPROVAL.txt"
+ },
+ {
+  "check": "prediction file predictions_final_test_A.csv.gz",
+  "status": "PASS",
+  "detail": "396,288 rows, 8 chillers, 365,189 scored rows; columns as documented=True; percent = 100 x score=True; a missing score only where scored=0=True; one row per timestamp=True"
+ },
+ {
+  "check": "prediction file predictions_final_test_irregular_A.csv.gz",
+  "status": "PASS",
+  "detail": "396,288 rows, 8 chillers, 368,601 scored rows; columns as documented=True; percent = 100 x score=True; a missing score only where scored=0=True; one row per timestamp=True"
+ },
+ {
+  "check": "prediction file predictions_final_test_B.csv.gz",
+  "status": "PASS",
+  "detail": "396,288 rows, 8 chillers, 365,189 scored rows; columns as documented=True; percent = 100 x score=True; a missing score only where scored=0=True; one row per timestamp=True"
+ },
+ {
+  "check": "prediction file predictions_final_test_irregular_B.csv.gz",
+  "status": "PASS",
+  "detail": "396,288 rows, 8 chillers, 368,601 scored rows; columns as documented=True; percent = 100 x score=True; a missing score only where scored=0=True; one row per timestamp=True"
+ },
+ {
+  "check": "prediction file sha256 (recorded; compare with MANIFEST.csv)",
+  "status": "INFO",
+  "detail": "{\"predictions_final_test_A.csv.gz\": \"8226c5b7f561f1c4\", \"predictions_final_test_irregular_A.csv.gz\": \"34b522616bb1eadb\", \"predictions_final_test_B.csv.gz\": \"42681d88a4fff04d\", \"predictions_final_test_irregular_B.csv.gz\": \"69aa3a8aa43d160b\"}"
+ },
+ {
+  "check": "final-test metrics recomputed from the prediction files equal the saved result tables (A, B; regular, irregular, pooled)",
+  "status": "PASS",
+  "detail": "largest absolute difference 1.11e-16"
+ },
+ {
+  "check": "original assignment: average precision recomputed from outputs/predictions/test_predictions.csv equals the reported values",
+  "status": "PASS",
+  "detail": "recomputed {'LSTM': 0.635, 'Random Forest': 0.562, 'XGBoost': 0.527}; differences: {}; percent column = 100 x score: True"
+ },
+ {
+  "check": "final two-page report present and at most 2 pages",
+  "status": "NOT RUN",
+  "detail": "report/final_report.pdf has not been supplied yet (the owner's own report)"
+ },
+ {
+  "check": "no hard-coded credentials or environment files",
+  "status": "PASS",
+  "detail": "1104 text files scanned for 8 credential patterns: 0 findings; environment files: []"
+ },
+ {
+  "check": "network libraries imported by project code",
+  "status": "PASS",
+  "detail": "0 imports"
+ },
+ {
+  "check": "unsafe calls (eval/exec/pickle.load/os.system/shell=True) in project code",
+  "status": "INFO",
+  "detail": "24 calls, e.g. ['__import__', 'compile', 'exec', 'subprocess.Popen', 'subprocess.run', 'subprocess.run shell=True']; subprocess calls use argument lists; joblib loads of project-local files: 50"
+ },
+ {
+  "check": "known-vulnerability scan of the pinned dependencies (pip-audit run separately; result recorded in dependency_audit.txt)",
+  "status": "INFO",
+  "detail": "Found 1 known vulnerability in 1 package - pillow 13.0.0 (CVE-2026-137940, no fixed version listed); pins are frozen and unchanged"
+ },
+ {
+  "check": "installed packages equal the pins in requirements.txt",
+  "status": "PASS",
+  "detail": "13 pins; mismatches=[]; not installed=[]; python 3.12.10"
+ },
+ {
+  "check": "dependency versions recorded",
+  "status": "PASS",
+  "detail": "requirements.txt (13 direct pins, all with ==) and requirements-lock.txt (139 lines)"
+ },
+ {
+  "check": "README covers setup, data generation, evaluation, predictions, tests, versions and the known failure",
+  "status": "PASS",
+  "detail": "README.md; missing: []"
+ },
+ {
+  "check": "files named in README.md exist in the working tree",
+  "status": "PASS",
+  "detail": "46 paths found; missing: []; archive-only and not present: ['report/final_report.pdf']"
+ },
+ {
+  "check": "files named in AI_USAGE.md exist in the working tree",
+  "status": "PASS",
+  "detail": "5 paths found; missing: []; archive-only and not present: []"
+ },
+ {
+  "check": "every Python file parses",
+  "status": "PASS",
+  "detail": "198 files; syntax errors: []"
+ },
+ {
+  "check": "core libraries import (the Random Forest path needs no TensorFlow)",
+  "status": "PASS",
+  "detail": "ok"
+ },
+ {
+  "check": "pip check (installed packages have compatible dependencies)",
+  "status": "PASS",
+  "detail": "No broken requirements found."
+ },
+ {
+  "check": "generator reproduces the saved pilot fleet (src/generate_fleet.py --set pilot --n 6 --months 12; uncompressed content compared)",
+  "status": "PASS",
+  "detail": "12 of 12 chiller files identical"
+ },
+ {
+  "check": "protected-file inventory taken before V5: no unauthorised change or removal",
+  "status": "PASS",
+  "detail": "{'protected': 5595, 'changed': 4, 'removed': 908, 'removed_unauthorised': 0, 'new_outside_v5': 121, 'append_only_registries_extended': ['phase3/registry/experiments.jsonl', 'phase3/registry/decisions.jsonl', 'phase3/registry/ai_activity.jsonl']} | changed: ['.gitignore', 'README.md', 'outputs/exp/cache/clean_pilot_A_P0.joblib', 'phase3/tests/test_phase3_core.py']; unexpected: []; allowed changes: {'.gitignore': 'extended in the final clean-up so that caches, large data and credentials stay out of the repository', 'outputs/exp/cache/clean_pilot_A_P0.joblib': 'regenerable cache file, rebuilt when the tests ran; ignored by git', 'README.md': 'rewritten by the owner on 2026-12-22 and completed in the final clean-up', 'phase3/tests/test_phase3_core.py': \"changed earlier with the owner's authorisation (V5 clean-up)\"}"
+ },
+ {
+  "check": "snapshot taken before Phase 3 (Phase 1 and 2 files): every removal is in the authorised log, every change is an allowed one",
+  "status": "PASS",
+  "detail": "removed without authorisation: 0; unexpected changes: []. The older test phase3/tests::test_no_pre_existing_file_changed does not know the allowed README change and reports it as a failure"
+ },
+ {
+  "check": "Phase 2 integrity check: every removed file is in the authorised-removal log, every change is allowed",
+  "status": "PASS",
+  "detail": "verified 162 protected files | changed 2 | removed 11 | new-outside-phase2 1996 | removed files not in the authorised log: []. The tool itself exits 1 because it knows nothing about authorised removals"
+ },
+ {
+  "check": "tracked files changed relative to the last commit (expected: README.md only, then committed)",
+  "status": "INFO",
+  "detail": "1056 modified/deleted tracked files; first: ['M  .gitignore', 'A  AI_USAGE.md', 'M  README.md', 'D  docs/G2_review.md', 'D  docs/G2_review_v1.md', 'D  docs/G3_verification.md']"
+ },
+ {
+  "check": "discarded V4/V5 experiments are recorded as rejected and not presented as the selected model",
+  "status": "PASS",
+  "detail": "v5_report/decision D21 rejection recorded=True; selected-claims in README=False"
+ },
+ {
+  "check": "TensorFlow LSTM save/load test in a compatible environment (Linux container)",
+  "status": "INFO",
+  "detail": "TensorFlow compatibility check of tests/test_environment.py::test_keras_lstm_fit_save_load, 2026-12-23\n\nResult: PASSED in a Linux container (python:3.12-slim, Python 3.12.15, Docker on WSL2, CPU only).\nThe same test fails on the Windows development PC because Windows Smart App Control blocks TensorFlow's unsigned files; no security setting was changed or disabled, and the test was not edited or skipped.\n\nInstalled with pip from pinned wheels (numpy 2.5.5, pandas 3.1.2, pytest 9.2.0, tensorflow 2.22.0, keras 3.16.0, with their dependencies; each wheel checked against the SHA-256 published on PyPI). Only the test file was copied into the container (file hash prefix on the project side 31afe0dc"
+ },
+ {
+  "check": "tests: repository tests (Phase 1 and 2)",
+  "status": "FAIL (known, documented)",
+  "detail": "1 failed, 104 passed in 185.05s (0:03:05); failed: ['tests/test_environment.py::test_keras_lstm_fit_save_load']"
+ },
+ {
+  "check": "tests: Phase 3 tests",
+  "status": "FAIL (known, documented)",
+  "detail": "1 failed, 25 passed in 66.85s (0:01:06); failed: ['phase3/tests/test_phase3_core.py::test_no_pre_existing_file_changed']"
+ },
+ {
+  "check": "tests: V5 tests",
+  "status": "PASS",
+  "detail": "13 passed, 6 skipped in 9.04s; failed: []"
+ },
+ {
+  "check": "tests: submission-readiness tests",
+  "status": "PASS",
+  "detail": "16 passed, 2 skipped in 39.93s; failed: []"
+ },
+ {
+  "check": "tests: experiment training smoke scripts (run as scripts)",
+  "status": "PASS",
+  "detail": "3 of 3 scripts ran without error; failed: []"
+ }
+]
